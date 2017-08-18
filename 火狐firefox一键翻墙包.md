@@ -1,7 +1,7 @@
 ﻿<div class="markdown-body">
       <h2>火狐firefox一键翻墙包</h2>
 <h3>更新日志：</h3>
-<li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Firefox浏览器到最新版。</li>
+<li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Firefox浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 <li><strong>2017年7月3日</strong> 更新firefox，更新蓝灯，删除Firefly翻墙（杀毒软件误报严重）。</li>
 <li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
 
