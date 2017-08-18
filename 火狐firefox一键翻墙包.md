@@ -1,7 +1,7 @@
 ﻿<div class="markdown-body">
       <h2>火狐firefox一键翻墙包</h2>
 <h3>更新日志：</h3>
-<li><strong>2017年8月16日</strong> 更新蓝灯。</li>
+<li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Firefox浏览器到最新版。</li>
 <li><strong>2017年7月3日</strong> 更新firefox，更新蓝灯，删除Firefly翻墙（杀毒软件误报严重）。</li>
 <li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
 
@@ -32,11 +32,11 @@
 <li>
 <b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
 <li>
-<b>mega网盘下载</b>：<a href="https://mega.nz/#!759RUTiC!eHeSDxo70EpDNTI-A0uH3AQDU6fzAY_XqdQ-Qfm1Ko0" target="_blank">FirefoxFQ.7z</a></li>
+<b>mega网盘下载</b>：<a href="https://mega.nz/#!b8MW2bqZ!rNerlGTfqlt8OG_Bd0jtJ1fq8dycdpyh4I4kaXHVTe4" target="_blank">FirefoxFQ.7z</a></li>
 <li>
 <b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFRDF2RWJEQl95eXM/view?usp=sharing" target="_blank">FirefoxFQ.7z</a><br></li>
 <li>
-<b>文件信息：</b>文件名：FirefoxFQ.7z md5: 6c477873d2d93895733cf5a309cee77d，文件大小：83,348,125 字节
+<b>文件信息：</b>文件名：FirefoxFQ.7z md5: d866f31062ca21f6f804bcb2f9f6a374，79,057,110 字节
 </li>
 
 <li>
