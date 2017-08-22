@@ -32,10 +32,10 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!uwtk1QQC!xZYF63voqlnpk2-6444y-Gtg6dJPx_n5ZFo9NfiJ8bc" target="_blank">ChromeGo-lite.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!D08mzLwS!4PyuFOu6dx0KRtLBSnMM5k2YIF_VDntNf5abMq2QKP0" target="_blank">ChromeGo-lite.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：28,097,048 字节 MD5: 2f6cdab64f29c09c41c552a313aaf978
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：28,096,969 字节 MD5: 6abeca4d991b15c62ab357b7873c5a30
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
@@ -44,17 +44,17 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 </blockquote>
 
 
-<h3>完整版下载地址</h3>完整版已包含Chrome绿色版器版本 58.0.3029.110,支持win7以上操作系统，不支持xp。下载解压后请务必阅读其中的使用说明文档。
+<h3>完整版下载地址</h3>完整版已包含Chrome绿色版器,支持win7以上操作系统，不支持xp。下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!i0EjhDgT!_tqbKwj1z45uDhGF-q8j58jmU8bkyVeDKX0_Lme11go" target="_blank">ChromeGo.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!C8s0iAjR!Nd9azFR83DG-3oW7JHl9iH1torp0GdhdUWlhFDDb3Ek" target="_blank">ChromeGo.7z</a>
 </li>
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFUFFWOWtiWmN4VU0/view?usp=sharing" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：70,352,928 字节  MD5: a7cf199d616073e54ea22e67441bd555
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：70,349,497 字节  MD5: 0336f4264d4f6ae3e0d7ff3e4da8ea71
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
@@ -67,13 +67,13 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!Hw9lGChY!L-rRfRDMq4UpXPh6I_We4yQKUn0bFIarMFcLVwTx00U" target="_blank">ChromeGo-XP.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!z1VgCYoI!_qMWglxJEpreadvoKfUAjXEDWDlQKRUP8i8gKe9Nmfk" target="_blank">ChromeGo-XP.7z</a>
 </li>
 
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvUnMxYW5mWXNHUTA/view?usp=sharing" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：64,543,889 字节  MD5：a9578bd313e6faf089f6d283de98e7bd
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：64,542,927 字节  MD5：93e2bd44e7e7b600c59a5e387d8b7f3b
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
