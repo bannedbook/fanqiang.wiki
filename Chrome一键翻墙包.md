@@ -72,6 +72,8 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <li>
  <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：64,543,889 字节  MD5：a9578bd313e6faf089f6d283de98e7bd
 </li>
+<li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvUnMxYW5mWXNHUTA/view?usp=sharing" target="_blank">ChromeGo-XP.7z</a>
+</li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
 </li>
