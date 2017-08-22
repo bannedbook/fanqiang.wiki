@@ -34,6 +34,8 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
 <li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!uwtk1QQC!xZYF63voqlnpk2-6444y-Gtg6dJPx_n5ZFo9NfiJ8bc" target="_blank">ChromeGo-lite.7z</a>
 </li>
+<li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvOGhsaUh1SXFock0/view?usp=sharing" target="_blank">ChromeGo-lite.7z</a>
+</li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：28,097,048 字节 MD5: 2f6cdab64f29c09c41c552a313aaf978
 </li>
