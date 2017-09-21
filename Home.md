@@ -110,10 +110,6 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
       <strong>网门安卓版：</strong> &nbsp;&nbsp;&nbsp;<a href="https://git.io/ogatea">https://git.io/ogatea</a>
     </li> 
  <li>
-      <strong>Greatfire自由浏览：</strong> &nbsp;&nbsp;&nbsp;<a href="https://github.com/greatfire/z/raw/master/FreeBrowser.apk">APK下载</a>&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=org.greatfire.freebrowser&hl=zh-CN">Google安卓市场下载</a>
-    </li> 
-
- <li>
       <strong><a href="https://git.io/fgma" target="_blank">最新自由门安卓版</a></strong> 
     </li> 
  <li>
