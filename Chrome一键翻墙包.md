@@ -67,7 +67,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/Chrome61_GP_Quic.7z" target="_blank">Chrome61_GP_Quic.7z</a></li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!D08mzLwS!4PyuFOu6dx0KRtLBSnMM5k2YIF_VDntNf5abMq2QKP0" target="_blank">ChromeGo-lite.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!z4c1WJwJ!rYy-YLpbmQuseSgfxS4y6ecZQ7U9fiEklvbMNtQRvqI" target="_blank">Chrome61_GP_Quic.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：Chrome61_GP_Quic.7z  ，文件大小：78,951,188 字节 MD5: e8579ce86a44e8ba6b5104816d95a2e9
