@@ -5,12 +5,12 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <h3>更新日志：</h3>
 <ul class="task-list">
 <li>本页软件如需解压密码，一律为：jww</li>
-<li><strong>2017年9月30日</strong> 更新蓝灯，添加GoProxy Quic版，适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。。</li>
+<li><strong>2017年9月30日</strong> 更新蓝灯，添加<a href="#chrome-Quci" >GoProxy Quic版</a>，适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。。</li>
 <li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Chrome浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 <li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
 <li><strong>2017年5月12日</strong> 更新ChromeGo完整版和轻便版，升级chrome到58.0.3029.110版，解决<a href="https://github.com/bannedbook/fanqiang/issues/123">goagent在chrome 58.0.3029.110版下的证书问题</a>。</li>
 
-<li><strong>2016年8月20日</strong> 发布Chrome浏览器升级包，如需升级Chrome，请查看<a href="#chromeupdate" target="_blank">Chrome升级方法</a></li>
+<li><strong>2016年8月20日</strong> 发布Chrome浏览器升级包，如需升级Chrome，请查看<a href="#chromeupdate" >Chrome升级方法</a></li>
 <li><strong>2016年8月16日</strong> 更新，增加第4个翻墙方法，本翻墙包携带4种翻墙工具，翻墙无忧。</li>
 <li><strong>2016年5月20 </strong>  Chrome一键翻墙包添加蓝灯，GoAgent和蓝灯哪个好用用哪个，启动GoAgent请右键点击GoAgent翻墙.cmd，然后再点“以管理员身份运行”。 </li>
 <li>推荐更好用的翻墙软件：<strong><a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">禁闻代理</a></strong>,这是一种非常简单的翻墙方法。网友反馈：速度确实非常快，个人觉得比蓝灯要好。</li>
@@ -68,7 +68,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 </ul>
 </blockquote>
 
-
+<a name="chrome-Quci"></a>
 <h3>Chrome-GoProxy Quci版 </h3> GoProxy Quic版适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。
 <blockquote>
 <ul class="task-list">
