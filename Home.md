@@ -2,7 +2,7 @@
 
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>2017年9月30日</strong>更新<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>/<a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐firefox一键翻墙包</a>(for PC)，添加 <a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85#chrome-Quci">Chrome-GoProxy Quci版</a>, GoProxy Quic版适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。</li>
+<li><strong>2017年9月30日</strong>更新<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>/<a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐firefox一键翻墙包</a>(for PC)，添加 <a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85#chrome-Quci">Chrome-GoProxy Quci版</a>， GoProxy Quic版适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。</li>
 <li><strong>2017年8月16日</strong>更新<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>/<a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐firefox一键翻墙包</a>(for PC)，更新Agent、Agent2、蓝灯以及浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 
 <li><strong>2017年4月25日</strong>更新 <a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.apk">禁闻浏览器</a>(for 安卓，无需重新下载)和<a href="/bannedbook/fanqiang/wiki/pacfq" class="wiki-page-link">PAC翻墙</a>(安卓、iphone、电脑多平台翻墙),解决翻墙失效问题。</li>
