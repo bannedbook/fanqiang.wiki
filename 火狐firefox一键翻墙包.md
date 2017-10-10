@@ -33,7 +33,7 @@
 <li>
 <b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
 <li>
-<b>mega网盘下载</b>：<a href="https://mega.nz/#!LttAjJhC!LFK_BYOs1rrSaBhn5u5WIyUNZqEi5_dMpGfbb_HOMjA" target="_blank">FirefoxFQ.7z</a></li>
+<b>mega网盘下载</b>：<a href="https://mega.nz/#!eplRjbKD!s_zPEpa7UANYbi-1hilNt6ijaCzFZUsCZfvn71FF26c" target="_blank">FirefoxFQ.7z</a></li>
 <li>
 <b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFRDF2RWJEQl95eXM/view?usp=sharing" target="_blank">FirefoxFQ.7z</a><br></li>
 <li>
