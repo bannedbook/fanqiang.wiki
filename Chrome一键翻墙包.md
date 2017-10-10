@@ -55,7 +55,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!CxkUSZQJ!jmYXhyH65Z6PDddr3SNmC3RiVMmTRR-jb7i0Qp0QMOM" target="_blank">ChromeGo.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!XwdkyQ6S!bC4pLo0zoCl3wXrNpuSmD7vvFt35Ogca74sZin43Ub4" target="_blank">ChromeGo.7z</a>
 </li>
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFUFFWOWtiWmN4VU0/view?usp=sharing" target="_blank">ChromeGo.7z</a>
 </li>
@@ -92,7 +92,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!nx8zUKBJ!FU9aOAmQhVo1RpTfSwTlzwWPuSU6JcDNSnCAVpVkNMc" target="_blank">ChromeGo-XP.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!ft8XhTrA!8FM-N_55BZVgx5_ygf_DKVGMKYIq2fsoXVIvk_EVsHM" target="_blank">ChromeGo-XP.7z</a>
 </li>
 
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvSEJocGREVXlNNmc/view?usp=sharing" target="_blank">ChromeGo-XP.7z</a>
