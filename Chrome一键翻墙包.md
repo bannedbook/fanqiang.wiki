@@ -35,7 +35,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!z4EwSBYa!zGZUiyR-SBqGXkbwoUjW7ddxPaOzmr2k6cF5CFQG1P0" target="_blank">ChromeGo-lite.7z</a>
+<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!j5tA1T7C!PMyI24nDXBMNnez4MQ8Wn7kA5SYAdUnCPfLvdnYS4ts" target="_blank">ChromeGo-lite.7z</a>
 </li>
 <li><b>google网盘下载(已墙)</b>：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvZjItNFR5TzZXLUE/view?usp=sharing" target="_blank">ChromeGo-lite.7z</a>
 </li>
