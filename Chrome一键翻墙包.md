@@ -42,7 +42,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 </li>
 
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：28,127,524 字节 MD5: 0f4dc360a1a31396985e3dec9d6454fa
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：35,623,830 字节 MD5: fc9176630a2d173514d8bd333b84f77c
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
@@ -61,7 +61,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFUFFWOWtiWmN4VU0/view?usp=sharing" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：70,378,096 字节  MD5: 1f272615c95627f7e9ad6bd5c190d9a6
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：78,672,280 字节  MD5: bc875154799ee59d108f8b9c2898a35e
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
@@ -99,7 +99,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvSEJocGREVXlNNmc/view?usp=sharing" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：64,571,158 字节  MD5：2b408030201560ad91cd955b46c46683
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：72,740,664 字节  MD5：9fde54c448964fe2f37864a484407c04
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
