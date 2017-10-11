@@ -15,8 +15,10 @@
 <li><strong>2017年1月14日</strong>更新<a href="https://github.com/bannedbook/fanqiang/wiki/hosts%E7%BF%BB%E5%A2%99">hosts翻墙</a>，解决hosts文件下载失败问题。</li>
 </ul>
 
-<strong>请将当前页面网址放入您的浏览器收藏夹、书签栏等 
-<br>收藏方法：电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏</strong>
+<strong>如果你喜欢本项目，请将当前页面网址放入您的浏览器收藏夹、书签栏等 
+<br>收藏方法：电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏
+如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。
+</strong>
 <br>本页二维码、短网址： <br>
 <img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
 https://bit.ly/jinnews 或 https://git.io/jww 或 https://x.co/bnews<br>
