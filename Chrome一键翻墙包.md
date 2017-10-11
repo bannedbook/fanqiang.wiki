@@ -4,6 +4,7 @@
 Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99">iPhone翻墙</a>。
 <h3>更新日志：</h3>
 <ul class="task-list">
+<li><strong>2017年10月11日</strong>：更新GoProxy Quic版（Agent0）1900+高质量谷歌ip，可以进入Agent0\ip_Update文件夹运行一键更新ip文件来同步到最新的云端配置。</li>
 <li>本页软件如需解压密码，一律为：jww</li>
 <li><strong>2017年10月10日</strong>全面升级，集成N种翻墙软件，欢迎下载。</li>
 <li><strong>2017年9月30日</strong> 更新蓝灯，添加<a href="#chrome-Quci" >GoProxy Quic版</a>，适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。。</li>
