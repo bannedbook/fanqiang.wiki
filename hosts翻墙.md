@@ -1,6 +1,5 @@
 本页面长期更新提供海外主流禁网、海外主流新闻网站的hosts翻墙，以及最新Google、谷歌学术、维基百科、ccFox.info、ProjectH、Battle.NET 、WordPress、Microsoft Live、GitHub、Amazon、Archive、Box.com、Disqus、SoundCloud、inoreader、Feedly、FlipBoard、Twitter、Tumblr、Facebook、Flickr、imgur、Instagram、DuckDuckGo、Ixquick、Yahoo、Google Services、Google apis、Android、Youtube、Google Drive、UpLoad、Appspot、Googl eusercontent、Gstatic、Gmail、Google other、Google Play等hosts。<br>
 
-原始hosts文件来源： https://github.com/googlehosts/hosts<br>
 本页面短网址：https://bit.ly/hostsfq   https://git.io/vMCSz
 
 <img src="https://github.com/bannedbook/fanqiang/blob/master/hosts/hostsites.jpg?raw=true" /><br>
@@ -26,7 +25,7 @@
 <br/><br/>
 </li>
 <li>
- <b>方法二</b>：<strong><a href="https://github.com/bannedbook/fanqiang/raw/master/hosts/hosts.zip">hosts文件下载</a></strong>
+ <b>方法二</b>：<strong><a href="https://github.com/bannedbook/fanqiang/raw/master/hosts/hosts.zip">hosts文件下载</a>,原始hosts文件来源： https://github.com/googlehosts/hosts<br></strong> 
 
 里面包含Windows &amp; Android/Linux版请对号入座, 下载后解压出来，然后替换自己的hosts文件即可。windows版可以直接运行解压出来的批处理程序，hosts文件会被自动替换（如果无法自动替换，请用管理员身份权限手动修改）。 <br/>
 注意：批处理命令会直接覆盖现有hosts，如现有hosts内容重要的话请备份后再使用，或者手动修改！
