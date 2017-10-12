@@ -4,7 +4,9 @@
 Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99">iPhone翻墙</a>。
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>重要通告，解压密码，一律为：jww，下载解压后进入Agent0\ip_Update文件夹运行一键更新ip文件来同步Agent0到最新的云端配置，其它Agent2、Agent3、GoProxy Quic版也需类似操作，建议不好用时即可尝试更新IP试试。Agent1和Agent4自动扫描IP无须手工更新。</strong></li>
+<li><strong>重要通告，解压密码，一律为：jww，下载解压后进入Agent0\ip_Update文件夹运行一键更新ip文件来同步Agent0到最新的云端配置，其它Agent2、Agent3、GoProxy Quic版也需类似操作，建议不好用时即可尝试更新IP试试。Agent1和Agent4自动扫描IP无须手工更新。<br>
+第一次启动时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。
+</strong></li>
 <li><strong>2017年10月11日</strong>：更新GoProxy Quic版（Agent0）1900+高质量谷歌ip，可以进入Agent0\ip_Update文件夹运行一键更新ip文件来同步到最新的云端配置。</li>
 
 <li><strong>2017年10月10日</strong>全面升级，集成N种翻墙软件，欢迎下载。</li>
