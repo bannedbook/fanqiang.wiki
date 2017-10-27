@@ -4,9 +4,11 @@
 Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99">iPhone翻墙</a>。
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>10月27日更新,ChromeGo、ChromeGo轻便版和xp版增加了2个ipv6版的翻墙方法，以及v2ray翻墙，适合锁严重的地区。下载后请查看ipv6-Agent0翻墙.使用说明（必看）.rtf和ipv6-Agent1翻墙.使用说明（必看）.rtf和v2ray翻墙.使用说明（必看）.rtf。<br>
+<li><strong>10月27日更新,ChromeGo、ChromeGo轻便版和xp版增加了2个ipv6版的翻墙方法，以及v2ray翻墙，适合锁严重的地区。下载后请查看ipv6-Agent0翻墙.使用说明（必看）.rtf和ipv6-Agent1翻墙.使用说明（必看）.rtf和v2ray翻墙.使用说明（必看）.rtf。<br><br>
 重要通告，解压密码，一律为：jww，下载解压后进入Agent0\ip_Update文件夹运行一键更新ip文件来同步Agent0到最新的云端配置，其它Agent2、Agent3、GoProxy Quic版、ipv6-Agent0、ipv6-Agent1也需类似操作，建议不好用时即可尝试更新IP试试。Agent1和Agent4自动扫描IP无须手工更新。<br>
 第一次启动时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。
+<br><br>
+特别注意：软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与防火墙还有千丝万缕的关系。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。如果翻墙插件被杀毒软件“误删”了或者默默地删掉了，是不能翻墙的，退出杀毒软件，重新解压下载的压缩包。
 </strong></li>
 <li><strong>2017年10月11日</strong>：更新GoProxy Quic版（Agent0）1900+高质量谷歌ip，可以进入Agent0\ip_Update文件夹运行一键更新ip文件来同步到最新的云端配置。</li>
 
