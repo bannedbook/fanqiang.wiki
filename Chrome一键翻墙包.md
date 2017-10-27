@@ -4,7 +4,7 @@
 Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99">iPhone翻墙</a>。
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>10月27日更新,ChromeGo、ChromeGo轻便版和xp版增加了2个ipv6版的翻墙方法，以及v2ray翻墙，下载后请查看ipv6-Agent0翻墙.使用说明（必看）.rtf和ipv6-Agent1翻墙.使用说明（必看）.rtf和v2ray翻墙.使用说明（必看）.rtf。<br>
+<li><strong>10月27日更新,ChromeGo、ChromeGo轻便版和xp版增加了2个ipv6版的翻墙方法，以及v2ray翻墙，适合锁严重的地区。下载后请查看ipv6-Agent0翻墙.使用说明（必看）.rtf和ipv6-Agent1翻墙.使用说明（必看）.rtf和v2ray翻墙.使用说明（必看）.rtf。<br>
 重要通告，解压密码，一律为：jww，下载解压后进入Agent0\ip_Update文件夹运行一键更新ip文件来同步Agent0到最新的云端配置，其它Agent2、Agent3、GoProxy Quic版、ipv6-Agent0、ipv6-Agent1也需类似操作，建议不好用时即可尝试更新IP试试。Agent1和Agent4自动扫描IP无须手工更新。<br>
 第一次启动时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。
 </strong></li>
