@@ -100,9 +100,10 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!usMWxRDJ!LLaXkKhgjh-ltRvO2UZ9-0BXvmUfokOqfbSJUYhoHiM" target="_blank">ChromeGo-XP.7z</a>
+<li><b>国外网盘1</b>：<a href="https://mega.nz/#!usMWxRDJ!LLaXkKhgjh-ltRvO2UZ9-0BXvmUfokOqfbSJUYhoHiM" target="_blank">ChromeGo-XP.7z</a>
 </li>
-
+<li><b>国外网盘2</b>：<a href="https://nofile.io/f/wryY4PS7Eem/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
+</li>
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvSEJocGREVXlNNmc/view?usp=sharing" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
