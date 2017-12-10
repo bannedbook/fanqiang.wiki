@@ -1,5 +1,5 @@
 <h1>PAC翻墙</h1>
-该方法可能已失效，推荐使用其它方法吧。谢谢！[一键翻墙包](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)
+该方法可能已失效，推荐使用其它方法吧。谢谢！推荐：<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">一键翻墙包</a>
 
 
 <h2>pac翻墙优点：无需客户端软件、插件，直接在浏览器或手机中做简单设置就可自由翻墙，非常方便。设置好后（注意：配置好代理后，需要重启浏览器使之生效），在浏览器地址栏输入 pac.dtwang.org 即可翻墙了。</h2>
