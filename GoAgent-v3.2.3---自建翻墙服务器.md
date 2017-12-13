@@ -17,7 +17,9 @@
 
 <h3>
 <a id="user-content-第一部分自建appid教程" class="anchor" href="#%E7%AC%AC%E4%B8%80%E9%83%A8%E5%88%86%E8%87%AA%E5%BB%BAappid%E6%95%99%E7%A8%8B" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>第一部分——自建APPID教程</h3>
-<p><strong>此教程必须用GoProxy来部署appid，所以从教程一开始，最好先启动GoProxy，确保能正常翻墙上网。如果第一次启动GoProxy无法翻墙，请多启动几次。</strong></p>
+ <p>打开我发的<u><a
+     href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a></u>，并确保能正常打开墙外网站，然后不要关闭代理软件那个黑色窗口。</p>
+ <p>将IE代理服务器设置成127.0.0.1:8087</p>
 <p><strong>首先打开</strong> <a href="https://console.cloud.google.com/appengine">https://console.cloud.google.com/appengine</a></p>
 <p><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/gae/GoAgent.files/appid1.png" alt=""></p>
 <p>PS：如果想注册google账号但没有手机号，一是可以用这个网站 <a href="https://www.textnow.com/">https://www.textnow.com/</a> ，可以注册一个账号，然后该网站会分配给你一个美国号码，通常输入一下美国某个州的区号，然后就会给你一个那个州的号码；或者去淘宝上买个账号，或者代注册服务。淘宝有很多代收验证码的。</p>
