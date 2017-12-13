@@ -66,31 +66,5 @@
 <p><strong>在上图所示位置填上自己的appid即可，如果是多个appid，请按照原先的appid格式来弄</strong></p>
 <p>保存后就可以测试翻墙了，记得如果你填上自己的appid后，但之后你又运行ip更新文件，那么会覆盖你自己的appid，这个时候你需要自己再填一遍</p>
 <p><strong>以上就是申请appid和部署appid的全部教程</strong></p>
-<hr>
-<h3>
-<a id="user-content-第二部分自己搜谷歌ip教程" class="anchor" href="#%E7%AC%AC%E4%BA%8C%E9%83%A8%E5%88%86%E8%87%AA%E5%B7%B1%E6%90%9C%E8%B0%B7%E6%AD%8Cip%E6%95%99%E7%A8%8B" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>第二部分——自己搜谷歌ip教程</h3>
-<p><strong>首先电脑先安装NET4.6或NET4.0，XP系统装4.0的。如果不安装NET，没法正常运行搜ip工具。然后下载搜ip工具——MFF</strong></p>
-<p>win7、win8、win10版 MFF_net4.6_v2017.9.19.rar  <a href="https://nofile.io/f/ZpOzHJygpE1/MFF_net4.6_v2017.9.19.7z">国外云盘下载地址</a>
-<a href="https://pan.baidu.com/s/1mi3Ml4W">百度云盘下载</a> 密码：73mg  （第一次打开如果出现页面不存在，刷新一下网页）</p>
-<p>win xp版 MFF_net4.0_v2017.9.19.rar <a href="https://nofile.io/f/RaVwz4VndBR/MFF_net4.0_v2017.9.19.7z">国外云盘下载地址</a>  <a href="https://pan.baidu.com/s/1gfIj8jT">百度云盘下载</a> 密码：is77 （第一次打开如果出现页面不存在，刷新一下网页）</p>
-<p><strong>下载后解压出来；使用前要先退出杀毒软件，以免被误报，如果不幸被误删了，请重新解压</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip1.png" alt=""></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip2.png" alt=""></p>
-<p>运行搜ip工具（ps：该工具由网友开发分享，工具名字有点不雅，请见谅）</p>
-<p><strong>把名字为“内置ip段.txt"文件拖到搜ip工具中，就可以自动导入“内置ip段.txt"里面的ip，或者点击软件界面上的“测试ip池”上面的下拉菜单，选择“内置ip段”也可以导入ip。</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip3.png" alt=""></p>
-<p><strong>关于线程数和超时说明如图：</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip4.png" alt=""></p>
-<p><strong>我把线程数调到了400，超时300，搜了几分钟后，搜到了44个ip</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip5.png" alt=""></p>
-<h3>
-<a id="user-content-单击延迟按钮可以将搜到的ip进行排序特别提醒每个ip都能看到归属地如果发现有归属地为中国的搜完ip后将它去除因为归属地为中国的ip不仅仅没法使用如果和国外的ip混在一起还会起干扰作用会影响正常翻墙" class="anchor" href="#%E5%8D%95%E5%87%BB%E5%BB%B6%E8%BF%9F%E6%8C%89%E9%92%AE%E5%8F%AF%E4%BB%A5%E5%B0%86%E6%90%9C%E5%88%B0%E7%9A%84ip%E8%BF%9B%E8%A1%8C%E6%8E%92%E5%BA%8F%E7%89%B9%E5%88%AB%E6%8F%90%E9%86%92%E6%AF%8F%E4%B8%AAip%E9%83%BD%E8%83%BD%E7%9C%8B%E5%88%B0%E5%BD%92%E5%B1%9E%E5%9C%B0%E5%A6%82%E6%9E%9C%E5%8F%91%E7%8E%B0%E6%9C%89%E5%BD%92%E5%B1%9E%E5%9C%B0%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%90%9C%E5%AE%8Cip%E5%90%8E%E5%B0%86%E5%AE%83%E5%8E%BB%E9%99%A4%E5%9B%A0%E4%B8%BA%E5%BD%92%E5%B1%9E%E5%9C%B0%E4%B8%BA%E4%B8%AD%E5%9B%BD%E7%9A%84ip%E4%B8%8D%E4%BB%85%E4%BB%85%E6%B2%A1%E6%B3%95%E4%BD%BF%E7%94%A8%E5%A6%82%E6%9E%9C%E5%92%8C%E5%9B%BD%E5%A4%96%E7%9A%84ip%E6%B7%B7%E5%9C%A8%E4%B8%80%E8%B5%B7%E8%BF%98%E4%BC%9A%E8%B5%B7%E5%B9%B2%E6%89%B0%E4%BD%9C%E7%94%A8%E4%BC%9A%E5%BD%B1%E5%93%8D%E6%AD%A3%E5%B8%B8%E7%BF%BB%E5%A2%99" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>单击延迟按钮可以将搜到的ip进行排序。特别提醒：每个ip都能看到归属地，如果发现有归属地为中国的，搜完ip后将它去除，因为归属地为中国的ip不仅仅没法使用，如果和国外的ip混在一起还会起干扰作用，会影响正常翻墙。</h3>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip6.png" alt=""></p>
-<p><strong>选中要导入的ip，右键，如果是要导入到GoProxy版，请选择第一个；如果是要导入到GoAgent版，请选择第三个</strong></p>
-<p><strong>以GoAgent版为例，选择第三个ip格式后，打开GoAgent版的proxy.user.ini，替换前面两行，第三行为gws ip，把你之前搜到的ip按ip类型排序，然后选中gws ip复制到第三行即可</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip7.png" alt=""></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip8.png" alt=""></p>
-<p><strong>以GoProxy版为例，选择第一个ip格式后，打开GoProxy版的gae.user.json，替换如图所示的那行即可，GoProxy版不分gws和gvs ip</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/PAC/master/%E6%90%9Cip9.png" alt=""></p>
-<p><strong>替换ip之后点击保存，然后亲测翻墙。</strong></p>
+
 <p>以上就是全部教程了，有问题可以发邮件到<a href="mailto:kebi2014@gmail.com">kebi2014@gmail.com</a></p>
