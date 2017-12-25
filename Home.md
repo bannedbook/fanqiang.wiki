@@ -98,9 +98,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
 
 <li>全新推出BT Sync下载，非常好用方便，永久自动同步，我们发布新版翻墙软件后，您会自动获得同步更新。BT Sync同步密钥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ，<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync（RESILIO SYNC）-下载神器，P2P同步利器和分布式网盘</a></li>
-<li><strong><a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.apk">禁闻浏览器</a>(全新升级V1.3版，翻墙能力大大提升。安卓翻墙工具-禁闻浏览器 JWBrowser,轻量级翻墙工具,极速翻墙。JWBrowser宗旨是帮助中国大陆网友自由翻墙上网，获取海外自由世界的信息,JWBrowser以速度为第一宗旨，不加密网络流量，对安全性要求很高的敏感人士建议慎用或不用。<a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.jpg" target="_blank">看截图</a>。  &nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=jwproxy.browser.bnews" target="_blank">Google安卓市场下载</a>  ) </strong>下载短网址:  <a href="https://git.io/jwb">https://git.io/jwb</a>
 
-</li>
 
  <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E7%A6%81%E9%97%BB%E7%BD%91%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E6%96%B0%E9%97%BBAPP" class="wiki-page-link">禁闻网安卓翻墙新闻APP</a></strong>
@@ -126,8 +124,12 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
       <strong><a href="https://github.com/bannedbook/fanqiang/raw/master/apk/iNTD_TV.apk">翻墙电视：安卓版 iNTD TV</a>或下载短网址:  <a href="https://git.io/intd">https://git.io/intd</a>  （Version: 2.1.12sp1）
 
 </li>
+ <li>
+      <strong><a href="https://github.com/greatfire/x/raw/master/FreeBrowser.apk" target="_blank">Greatfire自由浏览</a></strong>
+    </li> 
+<li><strong><a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.apk">禁闻浏览器</a>(全新升级V1.3版，翻墙能力大大提升。安卓翻墙工具-禁闻浏览器 JWBrowser,轻量级翻墙工具,极速翻墙。JWBrowser宗旨是帮助中国大陆网友自由翻墙上网，获取海外自由世界的信息,JWBrowser以速度为第一宗旨，不加密网络流量，对安全性要求很高的敏感人士建议慎用或不用。<a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.jpg" target="_blank">看截图</a>。  &nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=jwproxy.browser.bnews" target="_blank">Google安卓市场下载</a>  ) </strong>下载短网址:  <a href="https://git.io/jwb">https://git.io/jwb</a>
 
-
+</li>
   </ul>
 </div>
 
