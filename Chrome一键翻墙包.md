@@ -66,7 +66,7 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 </li>
 <li><b>网盘下载1</b>：<a href="https://mega.nz/#!a5MH2RgD!HdX2ewAEeKnJbnSzwUAJ8S-vxyW7fkXD9oH4MmlI56Y" target="_blank">ChromeGo.7z</a>
 </li>
-<li><b>网盘下载2</b>：<a href="https://nofile.io/f/NKb78fHXcSF/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
+<li><b>网盘下载2</b>：<a href="https://nofile.io/f/hKa52tHTQ9r/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
 <li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFUFFWOWtiWmN4VU0/view?usp=sharing" target="_blank">ChromeGo.7z</a>
 </li>
