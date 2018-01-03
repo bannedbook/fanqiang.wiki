@@ -5,9 +5,9 @@
 <ul class="task-list">
 <li><strong>2018年1月3日若干更新：</strong>本ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
 
-<strong>重要通告：</strong> 所有然就的解压密码，一律为：jww，第一次启动Agent0-4及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。<br>
+<strong>重要通告：</strong> 所有软件的解压密码一律为：jww，第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。<br>
 
-<strong>自助更新方法：</strong>如果软件不好用，可进入Agent0\ip_Update文件夹运行一键更新ip文件来同步Agent0到最新的云端配置，其它Agent2、Agent3、ipv6-Agent0、ipv6-Agent1 如果不好用，也可进入相应的ip_Update文件夹运行一键更新ip操作试试看。Agent1和Agent4自动扫描IP无须手工更新。<br>
+<strong>云端配置方法：</strong>如果Agent0、Agent2、Agent3、ipv6-Agent0、ipv6-Agent1 不好用，可进入相应目录的ip_Update文件夹运行 ip更新 操作试试看。Agent1和Agent4自动扫描IP无须手工更新。<br>
 
 <strong>特别注意：</strong>软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与防火墙还有千丝万缕的关系。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。如果翻墙插件被杀毒软件“误删”了或者默默地删掉了，是不能翻墙的，退出杀毒软件，重新解压下载的压缩包。
 </li>
