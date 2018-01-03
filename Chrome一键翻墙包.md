@@ -1,7 +1,6 @@
 ﻿<div class="markdown-body">
 <h1>Chrome一键翻墙包</h1>
 
-Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99">iPhone翻墙</a>。
 <h3>更新日志：</h3>
 <ul class="task-list">
 <li><strong>10月27日更新,添加下载节点：<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>。ChromeGo、ChromeGo轻便版和xp版增加了2个ipv6版的翻墙方法，以及v2ray翻墙，适合锁严重的地区。下载后请查看ipv6-Agent0翻墙.使用说明（必看）.rtf和ipv6-Agent1翻墙.使用说明（必看）.rtf和v2ray翻墙.使用说明（必看）.rtf。<br><br>
@@ -42,18 +41,8 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
-<li><b>国外网盘1</b>：<a href="https://mega.nz/#!2ktnEaYR!beE3L5BkscHvbNpPQYD3oNkyTjXaPgaPhUxHUZZ0qp4" target="_blank">ChromeGo-lite.7z</a>
-</li>
-<li><b>国外网盘2</b>：<a href="https://nofile.io/f/uU7PrgDK0Wh/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a>
-</li>
-<li><b>google网盘下载(已墙)</b>：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvZjItNFR5TzZXLUE/view?usp=sharing" target="_blank">ChromeGo-lite.7z</a>
-</li>
-
 <li>
  <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：39,778,438 字节 MD5: 8658395391b17f6718b56ee7ba596421
-</li>
-<li>
- <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
 </li>
 </ul>
 </blockquote>
@@ -63,12 +52,6 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
-</li>
-<li><b>网盘下载1</b>：<a href="https://mega.nz/#!a5MH2RgD!HdX2ewAEeKnJbnSzwUAJ8S-vxyW7fkXD9oH4MmlI56Y" target="_blank">ChromeGo.7z</a>
-</li>
-<li><b>网盘下载2</b>：<a href="https://nofile.io/f/hKa52tHTQ9r/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
-</li>
-<li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0BxC6-n637FMFUFFWOWtiWmN4VU0/view?usp=sharing" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：85,787,213 字节  MD5: 482cb49f3a9750df08edde5877fca3c0
@@ -84,12 +67,6 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 <blockquote>
 <ul class="task-list">
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
-</li>
-<li><b>国外网盘1</b>：<a href="https://mega.nz/#!usMWxRDJ!LLaXkKhgjh-ltRvO2UZ9-0BXvmUfokOqfbSJUYhoHiM" target="_blank">ChromeGo-XP.7z</a>
-</li>
-<li><b>国外网盘2</b>：<a href="https://nofile.io/f/wryY4PS7Eem/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
-</li>
-<li><b>Google网盘下载</b>(已墙，需翻墙下载)：<a href="https://drive.google.com/file/d/0B9KkeZvZHMRvSEJocGREVXlNNmc/view?usp=sharing" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：85,101,346 字节  MD5：dcb9f5a715be108ad80a78a093d90515
