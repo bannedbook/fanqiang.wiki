@@ -3,7 +3,7 @@
 
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>2018年1月3日若干更新，更新chrome到63.0.3239.108版，</strong>ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
+<li><strong>2018年1月3日</strong>若干更新，更新chrome到63.0.3239.108版，ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
 
 <strong>重要通告：</strong>
 <ul class="task-list">
