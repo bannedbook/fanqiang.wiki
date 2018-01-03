@@ -42,7 +42,7 @@
 <ul class="task-list">
 <li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a></li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：39,778,438 字节 MD5: 8658395391b17f6718b56ee7ba596421
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：38,207,086 字节 MD5: 9cb0c00685e3f1664352e75b8398f147
 </li>
 </ul>
 </blockquote>
@@ -54,7 +54,7 @@
 <li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：85,787,213 字节  MD5: 482cb49f3a9750df08edde5877fca3c0
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：94,249,673 字节  MD5: 5998eda64c80a6525ff39f580957067c
 </li>
 </ul>
 </blockquote>
@@ -66,10 +66,7 @@
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：85,101,346 字节  MD5：dcb9f5a715be108ad80a78a093d90515
-</li>
-<li>
- <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：83,502,836 字节  MD5：027ecd28f0a9ea0ce140039f6fce8e39
 </li>
 </ul>
 </blockquote>
