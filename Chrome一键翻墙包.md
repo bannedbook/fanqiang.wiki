@@ -5,23 +5,24 @@
 <ul class="task-list">
 <li><strong>2018年1月3日若干更新：</strong>本ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
 
-<strong>重要通告：</strong> 所有软件的解压密码一律为：jww，第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。压缩包文件的格式是7z，如果解压出错，用7解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>）。<br>
+<strong>重要通告：</strong>
+所有软件的解压密码一律为：jww
+第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。
+压缩包文件的格式是7z，如果解压出错，用7解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>）。
+本软件不需要安装，下载后将压缩包解压出来，解压路径中不要包含中文或空格<br>
 
 <strong>更新云端配置方法：</strong>如果Agent0、Agent2、Agent3、ipv6-Agent0、ipv6-Agent1 不好用，可进入相应目录的ip_Update文件夹运行 ip更新 试试看。Agent1和Agent4自动扫描IP无须手工更新。<br>
 
 <strong>特别注意：</strong>软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与防火墙还有千丝万缕的关系。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。如果翻墙插件被杀毒软件“误删”了或者默默地删掉了，是不能翻墙的，退出杀毒软件，重新解压下载的压缩包。
 </li>
-<li><strong>2017年10月11日</strong>：更新GoProxy Quic版（Agent0）1900+高质量谷歌ip，可以进入Agent0\ip_Update文件夹运行一键更新ip文件来同步到最新的云端配置。</li>
 
-<li><strong>2017年10月10日</strong>全面升级，集成N种翻墙软件，欢迎下载。</li>
 <li><strong>2017年9月30日</strong> 更新蓝灯，添加<a href="#chrome-Quci" >GoProxy Quic版</a>，适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。。</li>
 <li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Chrome浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 <li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
 <li><strong>2017年5月12日</strong> 更新ChromeGo完整版和轻便版，升级chrome到58.0.3029.110版，解决<a href="https://github.com/bannedbook/fanqiang/issues/123">goagent在chrome 58.0.3029.110版下的证书问题</a>。</li>
 
 <li><strong>2016年8月20日</strong> 发布Chrome浏览器升级包，如需升级Chrome，请查看<a href="#chromeupdate" >Chrome升级方法</a></li>
-<li><strong>2016年8月16日</strong> 更新，增加第4个翻墙方法，本翻墙包携带4种翻墙工具，翻墙无忧。</li>
-<li><strong>2016年5月20 </strong>  Chrome一键翻墙包添加蓝灯，GoAgent和蓝灯哪个好用用哪个，启动GoAgent请右键点击GoAgent翻墙.cmd，然后再点“以管理员身份运行”。 </li>
+
 
 <li>内存低于2G的电脑建议用<a target="_blank"  href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐版（这里）</a>。</li>
 
