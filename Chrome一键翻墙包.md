@@ -4,7 +4,7 @@
 <h3>更新日志：</h3>
 <ul class="task-list">
 <li><strong>
-2018年1月3日若干更新,本ChromeGo一键翻墙包包含N中翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br><br>
+2018年1月3日若干更新,本ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br><br>
 
 重要通告，解压密码，一律为：jww，下载解压后进入Agent0\ip_Update文件夹运行一键更新ip文件来同步Agent0到最新的云端配置，其它Agent2、Agent3、GoProxy Quic版、ipv6-Agent0、ipv6-Agent1也需类似操作，建议不好用时即可尝试更新IP试试。Agent1和Agent4自动扫描IP无须手工更新。<br>
 第一次启动时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。
