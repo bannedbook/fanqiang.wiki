@@ -40,7 +40,7 @@
 <h3>轻便版下载地址</h3> 轻便版适合已安装chrome的网友，如果还没安装chrome，需自行下载安装Chrome，下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
+<li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a></li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：39,778,438 字节 MD5: 8658395391b17f6718b56ee7ba596421
 </li>
@@ -51,13 +51,10 @@
 <h3>完整版下载地址</h3>完整版已包含Chrome绿色版器,支持win7以上操作系统，不支持xp。下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
+<li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：85,787,213 字节  MD5: 482cb49f3a9750df08edde5877fca3c0
-</li>
-<li>
- <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
 </li>
 </ul>
 </blockquote>
@@ -66,7 +63,7 @@
 <h3>Chrome一键翻墙包for Windows XP下载地址</h3>Google Chrome 版本50之后不再支持XP，这个是打包的支持XP的最高版本Chrome49.0.2623.112翻墙包，包括Goagent和蓝灯翻墙软件，哪个好用用哪个。
 <blockquote>
 <ul class="task-list">
-<li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
+<li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：85,101,346 字节  MD5：dcb9f5a715be108ad80a78a093d90515
