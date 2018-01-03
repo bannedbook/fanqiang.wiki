@@ -79,24 +79,6 @@ Chrome一键翻墙包，全新推出: <a href="https://github.com/bannedbook/fan
 </ul>
 </blockquote>
 
-<a name="chrome-Quci"></a>
-<h3>Chrome-GoProxy Quci版 </h3> GoProxy Quic版适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。
-<blockquote>
-<ul class="task-list">
-<li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/Chrome61_GP_Quic.7z" target="_blank">Chrome61_GP_Quic.7z</a></li>
-<li><b>Mega网盘下载</b>：<a href="https://mega.nz/#!z4c1WJwJ!rYy-YLpbmQuseSgfxS4y6ecZQ7U9fiEklvbMNtQRvqI" target="_blank">Chrome61_GP_Quic.7z</a>
-</li>
-<li>
- <b>文件信息：</b>文件名：Chrome61_GP_Quic.7z  ，文件大小：78,951,188 字节 MD5: e8579ce86a44e8ba6b5104816d95a2e9
-</li>
-<li>
- <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
-</li>
-</ul>
-</blockquote>
-
-
-
 <a name="ChromeGo-XP"></a>
 <h3>Chrome一键翻墙包for Windows XP下载地址</h3>Google Chrome 版本50之后不再支持XP，这个是打包的支持XP的最高版本Chrome49.0.2623.112翻墙包，包括Goagent和蓝灯翻墙软件，哪个好用用哪个。
 <blockquote>
