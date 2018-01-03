@@ -1,5 +1,5 @@
 ﻿<div class="markdown-body">
-<h1>Chrome一键翻墙包</h1>
+<h1>ChromeGo，Chrome一键翻墙包</h1>
 
 <h3>更新日志：</h3>
 <ul class="task-list">
