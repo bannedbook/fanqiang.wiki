@@ -6,10 +6,10 @@
 <li><strong>2018年1月3日若干更新：</strong>本ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
 
 <strong>重要通告：</strong>
-所有软件的解压密码一律为：jww
-第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题。
-压缩包文件的格式是7z，如果解压出错，用7解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>）。
-本软件不需要安装，下载后将压缩包解压出来，解压路径中不要包含中文或空格<br>
+<ul class="task-list">
+<li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），解压路径中不要包含中文或空格</li>
+<li>第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题</li>
+</ul>
 
 <strong>更新云端配置方法：</strong>如果Agent0、Agent2、Agent3、ipv6-Agent0、ipv6-Agent1 不好用，可进入相应目录的ip_Update文件夹运行 ip更新 试试看。Agent1和Agent4自动扫描IP无须手工更新。<br>
 
