@@ -60,6 +60,17 @@
 </ul>
 </blockquote>
 
+<h3>ChromeGo_SkyZip版</h3>SkyZip版 （适合win7、win8、win10系统）2018年1月3日第一次发布。
+<blockquote>
+<ul class="task-list">
+<li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo_SkyZip.7z" target="_blank">ChromeGo_SkyZip.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
+</li>
+<li>
+ <b>文件信息：</b>文件名：ChromeGo_SkyZip.7z ，文件大小：62,819,333 字节  MD5: aa8724c656920106ddaf7fc29ae8707c
+</li>
+</ul>
+</blockquote>
+
 <a name="ChromeGo-XP"></a>
 <h3>Chrome一键翻墙包for Windows XP下载地址</h3>Google Chrome 版本50之后不再支持XP，这个是打包的支持XP的最高版本Chrome49.0.2623.112翻墙包，包括Goagent和蓝灯翻墙软件，哪个好用用哪个。
 <blockquote>
