@@ -33,11 +33,6 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
       <strong><a href="https://git.io/vMCSz" target="_blank">禁闻代理在线-镜像3(hosts翻墙)</a></strong>
     </li> 
 
- 
-
- <li>
-  <img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/jwproxy.jpg" />
-    </li>
   </ul>
 
 </div>
