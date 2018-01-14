@@ -22,9 +22,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 <a name="jwproxy"></a>
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-<li>
-      <strong><a href="https://github.com/killgfw/fg/raw/master/jw/jwd.zip">禁闻代理下载</a>(禁闻代理简介：轻量级翻墙工具,极速访问绝大多数被墙网站。推荐使用Google Chrome浏览器。下载解压后，双击exe文件启动程序，然后点击“启动打开”按钮即可实现翻墙浏览了。</strong>下载短网址:  <a href="https://git.io/jwp">https://git.io/jwp</a>
-    </li>
+
   <li><a name="jwurl"></a>
       <strong>禁闻直连-镜像一：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a> 或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。直连网址打不开？请<a href="https://github.com/bannedbook/fanqiang/blob/master/unlockurl/README.md" target="_blank">请解封禁闻直连网址</a></strong>
     </li> 
