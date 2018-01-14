@@ -12,12 +12,7 @@
 https://bit.ly/jinnews 或 https://git.io/jww 或 https://x.co/bnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开<br>
 
-如果IE6-10或国产浏览器屏蔽本页面，打不开本页面，可选用谷歌浏览器：<br>
-      谷歌安卓版
-      <a href="https://raw.githubusercontent.com/ogate/up/master/chrome.apk">https://git.io/chromea</a><br>
-      电脑版谷歌浏览器一键翻墙包：
-      <a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">https://git.io/fanqiang</a>
-
+如果IE6-10或国产浏览器屏蔽本页面，打不开本页面，可选用谷歌Chrome浏览器。<br>
 
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 <a name="jwproxy"></a>
