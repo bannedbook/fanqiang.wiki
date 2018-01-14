@@ -1,21 +1,6 @@
 <h1><a href="#jwproxy">禁闻代理翻墙</a>、<a href="#to-dtw">动态网</a>、<a href="#to-wjw">无界网</a>、<a href="#fqsearch">翻墙Google</a>、<a href="#mobilejinwang">手机禁网平台</a>、<a href="#fanqiangsoft">翻墙软件下载</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#gczxpt">广传真相平台</a></h1> 
 
-<h3>更新日志：</h3>
-<ul class="task-list">
-<li><strong>2018年1月3日</strong>全面升级<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>/<a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐firefox一键翻墙包</a>(for PC)，集成N种翻墙软件，欢迎下载。</li>
-<li><strong>2017年10月27日</strong> 添加下载节点：<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>。升级<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>，增加了2个ipv6版的翻墙方法，以及v2ray翻墙，适合锁严重的地区。下载后请查看ipv6-Agent0翻墙.使用说明（必看）.rtf和ipv6-Agent1翻墙.使用说明（必看）.rtf和v2ray翻墙.使用说明（必看）.rtf。<br>
-</li>
-<li><strong>2017年9月30日</strong>更新<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>/<a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐firefox一键翻墙包</a>(for PC)，添加 <a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85#chrome-Quci">Chrome-GoProxy Quci版</a>， GoProxy Quic版适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。</li>
-<li><strong>2017年8月16日</strong>更新<a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>/<a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐firefox一键翻墙包</a>(for PC)，更新Agent、Agent2、蓝灯以及浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 
-<li><strong>2017年4月25日</strong>更新 <a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.apk">禁闻浏览器</a>(for 安卓，无需重新下载)和<a href="/bannedbook/fanqiang/wiki/pacfq" class="wiki-page-link">PAC翻墙</a>(安卓、iphone、电脑多平台翻墙),解决翻墙失效问题。</li>
-
-<li><strong>2017年1月15日</strong>更新<a href="https://github.com/killgfw/fg/raw/master/jw/jwd.zip">禁闻代理</a>(for PC)，<a href="https://raw.githubusercontent.com/bannedbook/fanqiang/master/apk/JWBrowser.apk">禁闻浏览器</a>(for 安卓),解决翻墙失效问题，请下载。</li>
-
-<li><strong>2017年1月15日</strong>更新<a href="https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99">iPhone翻墙</a>，解决PAC地址失效问题。</li>
-
-<li><strong>2017年1月14日</strong>更新<a href="https://github.com/bannedbook/fanqiang/wiki/hosts%E7%BF%BB%E5%A2%99">hosts翻墙</a>，解决hosts文件下载失败问题。</li>
-</ul>
 
 <strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
 也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等
