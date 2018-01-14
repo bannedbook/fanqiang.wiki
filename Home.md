@@ -50,9 +50,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   
 <li>全新推出BT Sync下载，非常好用方便，永久自动同步，我们发布新版翻墙软件后，您会自动获得同步更新。BT Sync同步密钥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ，<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync（RESILIO SYNC）-下载神器，P2P同步利器和分布式网盘</a></li>
 
-<li>
-      <strong><a href="https://github.com/killgfw/fg/raw/master/jw/jwd.zip">禁闻代理下载</a>(禁闻代理简介：轻量级翻墙工具,极速访问绝大多数被墙网站) </strong>下载短网址:  <a href="https://git.io/jwp">https://git.io/jwp</a>
-    </li>
+
 <li>
       <strong><a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">Chrome一键翻墙包</a></strong>
     </li>
