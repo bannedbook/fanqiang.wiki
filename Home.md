@@ -103,23 +103,9 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   </ul>
 </div>
 
-
-<h2>手机禁网平台、手机禁网平台</h2><a name="mobilejinwang"></a> 短网址： https://git.io/mjw
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>手机禁网平台</strong>
-    </li>
-  </ul>
-</div>
-
-
 <h2>聚缘阁</h2><a name="to-juyuange"></a>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-
-
-
  <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">聚缘阁代理</a></strong>
     </li>
   </ul>
