@@ -1,4 +1,4 @@
-<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件下载</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
+<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
 
 
 
@@ -31,7 +31,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 
 </div>
 
-<a name="fanqiangsoft"></a><h2>电脑翻墙软件下载</h2>短网址:https://x.co/killgfw
+<a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
 <li>
