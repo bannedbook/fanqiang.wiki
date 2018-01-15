@@ -81,7 +81,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 
 
  <li>
-      <strong><a href="https://git.io/2S1IBQ" target="_blank">最新无界安卓版</a></strong>
+      <strong><a href="https://s3.amazonaws.com/wujie/um.apk" target="_blank">最新无界一点通</a></strong>
     </li> 
  <li>
       <strong><a href="https://git.io/fgma" target="_blank">最新自由门安卓版</a></strong> 
