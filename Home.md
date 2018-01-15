@@ -1,4 +1,4 @@
-<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">翻墙软件下载</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#to-dtw">动态网</a>、<a href="#to-wjw">无界网</a>、<a href="#fqsearch">翻墙Google</a>、<a href="#mobilejinwang">手机禁网平台</a></h1> 
+<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件下载</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#to-dtw">动态网</a>、<a href="#to-wjw">无界网</a>、<a href="#fqsearch">翻墙Google</a>、<a href="#mobilejinwang">手机禁网平台</a></h1> 
 
 
 
