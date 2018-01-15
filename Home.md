@@ -79,25 +79,24 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">动态网翻墙新闻APP</a></strong> 
     </li>     
 
+
  <li>
-      <strong>网门安卓版：</strong> &nbsp;&nbsp;&nbsp;<a href="https://git.io/ogatea">https://git.io/ogatea</a>
+      <strong><a href="https://git.io/2S1IBQ" target="_blank">最新无界安卓版</a></strong>
     </li> 
  <li>
       <strong><a href="https://git.io/fgma" target="_blank">最新自由门安卓版</a></strong> 
     </li> 
- <li>
-      <strong><a href="https://git.io/2S1IBQ" target="_blank">最新无界安卓版</a></strong>
+
+ <li><strong><a href="https://raw.githubusercontent.com/opipe/Up/master/Tools/oGate.apk" target="_blank">网门安卓版</a></strong>      
     </li> 
-
-
-<li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/raw/master/apk/iNTD_TV.apk">翻墙电视：安卓版 iNTD TV</a>或下载短网址:  <a href="https://git.io/intd">https://git.io/intd</a>  （Version: 2.1.12sp1）
-
-</li>
  <li>
       <strong><a href="https://github.com/greatfire/x/raw/master/FreeBrowser.apk" target="_blank">Greatfire自由浏览</a></strong>
     </li> 
+<li>
+      发封电子邮件给 intd.1234@gmail.com，主题为1234 (目前无法发送到QQ邮箱)。几分钟后即可收到安卓版 iNTD TV。
+注：iNTD TV只能用于Android 3.0以上操作系统，在Android 2.X 操作系统系统上可能不能正常运行。
 
+</li>
   </ul>
 </div>
 
