@@ -1,4 +1,4 @@
-<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#to-dtw">动态网</a>、<a href="#to-wjw">无界网</a>、<a href="#fqsearch">翻墙Google</a>、<a href="#mobilejinwang">手机禁网平台</a>、<a href="#fanqiangsoft">翻墙软件下载</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#gczxpt">广传真相平台</a></h1> 
+<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#to-dtw">动态网</a>、<a href="#to-wjw">无界网</a>、<a href="#fqsearch">翻墙Google</a>、<a href="#mobilejinwang">手机禁网平台</a>、<a href="#fanqiangsoft">翻墙软件下载</a>、<a href="#androidfq">安卓手机翻墙</a></h1> 
 
 
 
@@ -118,16 +118,6 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
     <li>
       <strong>手机禁网平台</strong>
-    </li>
-  </ul>
-</div>
-
-<h2>广传真相平台</h2><a name="gczxpt"></a>
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-广传真相平台2.0版采用响应式设计，自动适应手机和电脑访问，更新及时，翻墙无忧。 短网址:https://x.co/gczxpt
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>广传真相平台</strong>
     </li>
   </ul>
 </div>
