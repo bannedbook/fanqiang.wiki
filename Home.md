@@ -19,18 +19,6 @@
 
 </div>
 
-<strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
-<strong>收藏：</strong>也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等<br>
-<strong>收藏方法：</strong>电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏<br><br>
-<b>注意：</b>如果IE6-10或国产浏览器屏蔽本页面，打不开本页面，可选用谷歌Chrome浏览器。<br>
-
-<b>本页二维码、短网址：</b> <br>
-<img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
-https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
-http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
-
-
-
 <a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
@@ -102,6 +90,17 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 <li>BT Sync（Resilio Sync）下载，非常好用方便，永久自动同步，我们发布新版翻墙软件后，您会自动获得同步更新。BT Sync同步密钥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ，<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync（RESILIO SYNC）-下载神器，P2P同步利器和分布式网盘</a></li>
   </ul>
 </div>
+
+
+<strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
+<strong>收藏：</strong>也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等<br>
+<strong>收藏方法：</strong>电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏<br><br>
+<b>注意：</b>如果IE6-10或国产浏览器屏蔽本页面，打不开本页面，可选用谷歌Chrome浏览器。<br>
+
+<b>本页二维码、短网址：</b> <br>
+<img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
+https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
+http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
 
 <h2>聚缘阁</h2><a name="to-juyuange"></a>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
