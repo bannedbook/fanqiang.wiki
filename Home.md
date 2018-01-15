@@ -6,7 +6,7 @@
 也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等
 <br>收藏方法：电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏<br></strong>
 
-<br>本页二维码、短网址： <br>
+本页二维码、短网址： <br>
 <img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
 https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开<br>
