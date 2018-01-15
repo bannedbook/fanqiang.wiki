@@ -1,17 +1,5 @@
 <h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
 
-
-
-<strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
-<strong>收藏：</strong>也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等<br>
-<strong>收藏方法：</strong>电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏<br><br>
-<b>注意：</b>如果IE6-10或国产浏览器屏蔽本页面，打不开本页面，可选用谷歌Chrome浏览器。<br>
-
-<b>本页二维码、短网址：</b> <br>
-<img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
-https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
-http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
-
 <a name="jwproxy"></a><h2>禁闻直连翻墙</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
@@ -30,6 +18,18 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   </ul>
 
 </div>
+
+<strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
+<strong>收藏：</strong>也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等<br>
+<strong>收藏方法：</strong>电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏<br><br>
+<b>注意：</b>如果IE6-10或国产浏览器屏蔽本页面，打不开本页面，可选用谷歌Chrome浏览器。<br>
+
+<b>本页二维码、短网址：</b> <br>
+<img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
+https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
+http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
+
+
 
 <a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
