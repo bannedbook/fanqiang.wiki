@@ -103,14 +103,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   </ul>
 </div>
 
-<h2>谷歌翻墙搜索</h2><a name="fqsearch"></a>短网址1：https://git.io/vKBdx  短网址2：https://x.co/fqsearch
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>谷歌翻墙搜索</strong>
-    </li>
-  </ul>
-</div>
+
 
 <h2>手机禁网平台、手机禁网平台</h2><a name="mobilejinwang"></a> 短网址： https://git.io/mjw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
@@ -121,42 +114,6 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
   </ul>
 </div>
 
-<h2>退出党、团、队</h2><a name="3tui"></a>短网址：https://x.co/3tui
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>退出党、团、队</strong>
-    </li>
-  </ul>
-</div>
-
-<h2>动态网直连</h2><a name="to-dtw"></a> 短网址：https://x.co/dongtw 或 https://git.io/vKz97
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>动态网</strong>
-    </li>
-  </ul>
-</div>
-
-<h2>无界网直连</h2><a name="to-wjw"></a>短网址：https://x.co/wjfq 或 https://git.io/vKz9X
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>无界网</strong>
-    </li>
-
-  </ul>
-</div>
-
-<h2>神州正道网直连</h2><a name="toszzd"></a> 短网址：https://x.co/shzzd
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-    <li>
-      <strong>神州正道网</strong>
-    </li>
-  </ul>
-</div>
 
 <h2>聚缘阁</h2><a name="to-juyuange"></a>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
