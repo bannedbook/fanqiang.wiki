@@ -12,7 +12,7 @@
 https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
 
-<h2>禁闻直连翻墙</h2><a name="jwproxy"></a>
+<a name="jwproxy"></a><h2>禁闻直连翻墙</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
