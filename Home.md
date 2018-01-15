@@ -50,7 +50,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 
   
  <li>
-      <strong><a href="https://git.io/fgt" target="_blank">最新自由门PC版</a></strong> 
+      <strong><a href="https://git.io/fgp" target="_blank">最新自由门PC版</a></strong> 
     </li> 
 
 
