@@ -31,7 +31,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 
 </div>
 
-<a name="fanqiangsoft"></a><h2>PC翻墙软件下载</h2>短网址:https://x.co/killgfw
+<a name="fanqiangsoft"></a><h2>电脑翻墙软件下载</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
   
