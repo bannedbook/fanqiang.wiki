@@ -16,17 +16,17 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-
-  <li><a name="jwurl"></a>
-      <strong>禁闻直连-镜像一：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a> 或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。直连网址打不开？请<a href="https://github.com/bannedbook/fanqiang/blob/master/unlockurl/README.md" target="_blank">请解封禁闻直连网址</a></strong>
-    </li> 
+<a name="jwurl"></a>
+ 
    <li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/pacfq" target="_blank">禁闻代理在线-镜像2（PAC翻墙）</a></strong>
+      <strong>禁闻直连翻墙-镜像1：<a href="https://aa.cuanpu.us/">https://aa.cuanpu.us/</a> </strong>
     </li>   
     <li>
-      <strong><a href="https://git.io/vMCSz" target="_blank">禁闻代理在线-镜像3(hosts翻墙)</a></strong>
+      <strong>禁闻直连翻墙-镜像2：<a href="https://ab.cuanpu.us/">https://ab.cuanpu.us/</a> </strong>
     </li> 
-
+  <li>
+      <strong>禁闻直连翻墙-镜像3：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a> 或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。直连网址打不开？请<a href="https://github.com/bannedbook/fanqiang/blob/master/unlockurl/README.md" target="_blank">请解封禁闻直连网址</a></strong>
+    </li>
   </ul>
 
 </div>
