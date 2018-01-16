@@ -7,10 +7,10 @@
 <a name="jwurl"></a>
  
    <li>
-      <strong>禁闻直连翻墙-镜像1：<a href="https://aa.cuanpu.us/">https://aa.cuanpu.us/</a> </strong>，直连网址打不开？请<a href="https://github.com/bannedbook/fanqiang/blob/master/unlockurl/README.md" target="_blank">请解封禁闻直连网址（适用镜像1、镜像2）</a>
+      <strong>禁闻直连翻墙-镜像1：<a href="https://zz.cuanpu.us/">禁闻直连/</a> </strong>，直连网址打不开？请<a href="https://github.com/bannedbook/fanqiang/blob/master/unlockurl/README.md" target="_blank">请解封禁闻直连网址（适用镜像1、镜像2）</a>
     </li>   
     <li>
-      <strong>禁闻直连翻墙-镜像2：<a href="https://ab.cuanpu.us/">https://ab.cuanpu.us/</a> </strong>
+      <strong>禁闻直连翻墙-镜像2：<a href="https://ae.cuanpu.us/">禁闻直连</a> </strong>
     </li> 
   <li>
       <strong>禁闻直连翻墙-镜像3：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a> 或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。</strong>
