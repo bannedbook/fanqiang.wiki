@@ -7,7 +7,7 @@
 <a name="jwurl"></a>
  
    <li>
-      <strong>禁闻直连翻墙-镜像1：<a href="https://zz.cuanpu.us/">直连1</a> </strong>，直连网址打不开？请<a href="https://github.com/bannedbook/fanqiang/blob/master/unlockurl/README.md" target="_blank">请解封禁闻直连网址（适用镜像1、镜像2）</a>
+      <strong>禁闻直连翻墙-镜像1：<a href="https://zz.cuanpu.us/">直连1</a> </strong></a>
     </li>   
     <li>
       <strong>禁闻直连翻墙-镜像2：<a href="https://ae.cuanpu.us/">直连2</a> </strong>
