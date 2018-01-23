@@ -7,10 +7,10 @@
 <a name="jwurl"></a>
  
    <li>
-      <strong>禁闻直连翻墙-镜像1：<a href="thedomain">直连1</a> </strong></a>
+      <strong>禁闻直连翻墙-镜像1：<a href="thedomain1">直连1</a> </strong></a>
     </li>   
     <li>
-      <strong>禁闻直连翻墙-镜像2：<a href="https://an.cuanpu.us">直连2</a> </strong>
+      <strong>禁闻直连翻墙-镜像2：<a href="https://ap.cuanpu.us">直连2</a> </strong>
     </li> 
   <li>
       <strong>禁闻直连翻墙-镜像3：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a>或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。</strong>
