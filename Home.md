@@ -7,10 +7,10 @@
 <a name="jwurl"></a>
  
    <li>
-      <strong>禁闻直连翻墙-镜像1(请手工拷贝网址，并把网址中的数字去掉后使用)：https://400ai.guomedia.info</strong></a>
+      <strong>禁闻直连翻墙-镜像1(请手工拷贝网址，并把网址中的数字去掉后使用)：https://795ak.guomedia.info</strong></a>
     </li>   
     <li>
-      <strong>禁闻直连翻墙-镜像2(请手工拷贝网址，并把网址中的数字去掉后使用)：https://2aj.guomedia.info</strong>
+      <strong>禁闻直连翻墙-镜像2(请手工拷贝网址，并把网址中的数字去掉后使用)：https://523al.guomedia.info</strong>
     </li> 
   <li>
       <strong>禁闻直连翻墙-镜像3：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a>或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。</strong>
