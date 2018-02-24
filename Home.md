@@ -7,10 +7,10 @@
 <a name="jwurl"></a>
  
    <li>
-      <strong>禁闻直连翻墙镜像1-<a href="https://aa.852.">https://aa.852.</a>(注意，请去掉网址中的数字后才能使用)</strong>
+      <strong>禁闻直连翻墙镜像1-<a href="https://ae.rigcd310.date">https://ae.rigcd310.date</a>(注意，请去掉网址中的数字后才能使用)</strong>
     </li>   
     <li>
-      <strong>禁闻直连翻墙镜像2-<a href="https://ab.584.">https://ab.584.</a>(注意，请去掉网址中的数字后才能使用)</strong>
+      <strong>禁闻直连翻墙镜像2-<a href="https://af.rigcd520.date">https://af.rigcd520.date</a>(注意，请去掉网址中的数字后才能使用)</strong>
     </li> 
   <li>
       <strong>禁闻直连翻墙-镜像3：<a href="https://git.io/gfree">https://git.io/gfree</a> 、 <a href="https://git.io/jw1">https://git.io/jw1</a>或 <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。</strong>
