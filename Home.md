@@ -1,115 +1,115 @@
-<h1><a href="#jwproxy">½ûÎÅÖ±Á¬·­Ç½</a>¡¢<a href="#fanqiangsoft">µçÄÔ·­Ç½Èí¼þ</a>¡¢<a href="#androidfq">°²×¿ÊÖ»ú·­Ç½</a>¡¢<a href="#allsoft">ËùÓÐÈí¼þÏÂÔØ</a></h1> 
+<h1><a href="#jwproxy">ç¦é—»ç›´è¿žç¿»å¢™</a>ã€<a href="#fanqiangsoft">ç”µè„‘ç¿»å¢™è½¯ä»¶</a>ã€<a href="#androidfq">å®‰å“æ‰‹æœºç¿»å¢™</a>ã€<a href="#allsoft">æ‰€æœ‰è½¯ä»¶ä¸‹è½½</a></h1> 
 
-<a name="jwproxy"></a><h2>½ûÎÅÖ±Á¬·­Ç½</h2>
+<a name="jwproxy"></a><h2>ç¦é—»ç›´è¿žç¿»å¢™</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
 <a name="jwurl"></a>
  
    <li>
-      <strong>½ûÎÅÖ±Á¬·­Ç½¾µÏñ1-<a href="https://am.rigcd957.date">https://am.rigcd957.date</a>(×¢Òâ£¬ÇëÈ¥µôÍøÖ·ÖÐµÄÊý×Öºó²ÅÄÜÊ¹ÓÃ)</strong>
+      <strong>ç¦é—»ç›´è¿žç¿»å¢™-<a href="https://git.io/gfree">é•œåƒ1</a>(æ³¨æ„ï¼Œè¯·åŽ»æŽ‰ç½‘å€ä¸­çš„æ•°å­—åŽæ‰èƒ½ä½¿ç”¨)</strong>
     </li>   
     <li>
-      <strong>½ûÎÅÖ±Á¬·­Ç½¾µÏñ2-<a href="https://an.rigcd404.date">https://an.rigcd404.date</a>(×¢Òâ£¬ÇëÈ¥µôÍøÖ·ÖÐµÄÊý×Öºó²ÅÄÜÊ¹ÓÃ)</strong>
+      <strong>ç¦é—»ç›´è¿žç¿»å¢™-<a href="https://git.io/jw1">é•œåƒ2</a>(æ³¨æ„ï¼Œè¯·åŽ»æŽ‰ç½‘å€ä¸­çš„æ•°å­—åŽæ‰èƒ½ä½¿ç”¨)</strong>
     </li> 
   <li>
-      <strong>½ûÎÅÖ±Á¬·­Ç½-¾µÏñ3£º<a href="https://git.io/gfree">https://git.io/gfree</a> ¡¢ <a href="https://git.io/jw1">https://git.io/jw1</a>»ò <a href="https://git.io/jw2">https://git.io/jw2</a>£¨3¸öÁ´½ÓÈÎµãÒ»¸ö£¬È»ºóµã¡°½ûÊéÍø¡±»ò¡°×ÔÓÉÉÏÍøÈë¿Ú¡±£¬È»ºóÏòÓÒÍÏ¶¯ÑéÖ¤»¬¿é£¬È»ºó»¹ÒªÔÙµã»÷¸öÁ´½Ó£¬×îºó´ò¿ªÍøÕ¾ºó£¬ÔÚÒ³Ãæµ×²¿µÄµ¼º½Àï¼´¿ÉÕÒµ½ ½ûÊé¡¢½ûÎÅÍø£©¡£</strong>
+      <strong>ç¦é—»ç›´è¿žç¿»å¢™-é•œåƒ3ï¼š <a href="https://git.io/jw2">https://git.io/jw2</a>ï¼ˆ3ä¸ªé“¾æŽ¥ä»»ç‚¹ä¸€ä¸ªï¼Œç„¶åŽç‚¹â€œç¦ä¹¦ç½‘â€æˆ–â€œè‡ªç”±ä¸Šç½‘å…¥å£â€ï¼Œç„¶åŽå‘å³æ‹–åŠ¨éªŒè¯æ»‘å—ï¼Œç„¶åŽè¿˜è¦å†ç‚¹å‡»ä¸ªé“¾æŽ¥ï¼Œæœ€åŽæ‰“å¼€ç½‘ç«™åŽï¼Œåœ¨é¡µé¢åº•éƒ¨çš„å¯¼èˆªé‡Œå³å¯æ‰¾åˆ° ç¦ä¹¦ã€ç¦é—»ç½‘ï¼‰ã€‚</strong>
     </li>
   </ul>
 
 </div>
 
-<a name="fanqiangsoft"></a><h2>µçÄÔ·­Ç½Èí¼þ</h2>¶ÌÍøÖ·:https://x.co/killgfw
+<a name="fanqiangsoft"></a><h2>ç”µè„‘ç¿»å¢™è½¯ä»¶</h2>çŸ­ç½‘å€:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
 <li>
-      <strong><a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">ChromeÒ»¼ü·­Ç½°ü</a></strong>
+      <strong><a href="/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">Chromeä¸€é”®ç¿»å¢™åŒ…</a></strong>
     </li>
 
 <li>
-      <strong><a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">»ðºüfirefoxÒ»¼ü·­Ç½°ü</a></strong> 
+      <strong><a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">ç«ç‹firefoxä¸€é”®ç¿»å¢™åŒ…</a></strong> 
     </li>  
 
 
   
  <li>
-      <strong><a href="https://git.io/fgp" target="_blank">×îÐÂ×ÔÓÉÃÅPC°æ</a></strong> 
+      <strong><a href="https://git.io/fgp" target="_blank">æœ€æ–°è‡ªç”±é—¨PCç‰ˆ</a></strong> 
     </li> 
 
 
  <li>
-      <strong><a href="https://git.io/vEJlj" target="_blank">×îÐÂÎÞ½çPC°æ</a></strong> 
+      <strong><a href="https://git.io/vEJlj" target="_blank">æœ€æ–°æ— ç•ŒPCç‰ˆ</a></strong> 
     </li>
 <li>
-      <strong><a href="/bannedbook/fanqiang/wiki/TorBrowser%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">TorBrowserÒ»¼ü·­Ç½°ü</a></strong> 
+      <strong><a href="/bannedbook/fanqiang/wiki/TorBrowser%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">TorBrowserä¸€é”®ç¿»å¢™åŒ…</a></strong> 
     </li>
 
   </ul>
 </div>
 
-<a name="androidfq"></a><h2>°²×¿ÊÖ»ú·­Ç½</h2>¶ÌÍøÖ·:https://x.co/fqiang
+<a name="androidfq"></a><h2>å®‰å“æ‰‹æœºç¿»å¢™</h2>çŸ­ç½‘å€:https://x.co/fqiang
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
  <li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E7%A6%81%E9%97%BB%E7%BD%91%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E6%96%B0%E9%97%BBAPP" class="wiki-page-link">½ûÎÅÍø°²×¿·­Ç½ÐÂÎÅAPP</a></strong>
+      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E7%A6%81%E9%97%BB%E7%BD%91%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E6%96%B0%E9%97%BBAPP" class="wiki-page-link">ç¦é—»ç½‘å®‰å“ç¿»å¢™æ–°é—»APP</a></strong>
     </li>   
     
 
  <li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">¶¯Ì¬Íø·­Ç½ÐÂÎÅAPP</a></strong> 
+      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">åŠ¨æ€ç½‘ç¿»å¢™æ–°é—»APP</a></strong> 
     </li>     
 
 
  <li>
-      <strong><a href="https://s3.amazonaws.com/wujie/um.apk" target="_blank">×îÐÂÎÞ½çÒ»µãÍ¨</a></strong>
+      <strong><a href="https://s3.amazonaws.com/wujie/um.apk" target="_blank">æœ€æ–°æ— ç•Œä¸€ç‚¹é€š</a></strong>
     </li> 
  <li>
-      <strong><a href="https://git.io/fgma" target="_blank">×îÐÂ×ÔÓÉÃÅ°²×¿°æ</a></strong> 
+      <strong><a href="https://git.io/fgma" target="_blank">æœ€æ–°è‡ªç”±é—¨å®‰å“ç‰ˆ</a></strong> 
     </li> 
 
- <li><strong><a href="https://raw.githubusercontent.com/opipe/Up/master/Tools/oGate.apk" target="_blank">ÍøÃÅ°²×¿°æ</a></strong>      
+ <li><strong><a href="https://raw.githubusercontent.com/opipe/Up/master/Tools/oGate.apk" target="_blank">ç½‘é—¨å®‰å“ç‰ˆ</a></strong>      
     </li> 
  <li>
-      <strong><a href="https://github.com/greatfire/x/raw/master/FreeBrowser.apk" target="_blank">Greatfire×ÔÓÉä¯ÀÀ</a></strong>
+      <strong><a href="https://github.com/greatfire/x/raw/master/FreeBrowser.apk" target="_blank">Greatfireè‡ªç”±æµè§ˆ</a></strong>
     </li> 
-<li><b>°²×¿°æ iNTD TV£º</b>
-      ·¢·âµç×ÓÓÊ¼þ¸ø intd.1234@gmail.com£¬Ö÷ÌâÎª1234 (Ä¿Ç°ÎÞ·¨·¢ËÍµ½QQÓÊÏä)¡£¼¸·ÖÖÓºó¼´¿ÉÊÕµ½°²×¿°æ iNTD TV¡£
-×¢£ºiNTD TVÖ»ÄÜÓÃÓÚAndroid 3.0ÒÔÉÏ²Ù×÷ÏµÍ³£¬ÔÚAndroid 2.X ²Ù×÷ÏµÍ³ÏµÍ³ÉÏ¿ÉÄÜ²»ÄÜÕý³£ÔËÐÐ¡£
+<li><b>å®‰å“ç‰ˆ iNTD TVï¼š</b>
+      å‘å°ç”µå­é‚®ä»¶ç»™ intd.1234@gmail.comï¼Œä¸»é¢˜ä¸º1234 (ç›®å‰æ— æ³•å‘é€åˆ°QQé‚®ç®±)ã€‚å‡ åˆ†é’ŸåŽå³å¯æ”¶åˆ°å®‰å“ç‰ˆ iNTD TVã€‚
+æ³¨ï¼šiNTD TVåªèƒ½ç”¨äºŽAndroid 3.0ä»¥ä¸Šæ“ä½œç³»ç»Ÿï¼Œåœ¨Android 2.X æ“ä½œç³»ç»Ÿç³»ç»Ÿä¸Šå¯èƒ½ä¸èƒ½æ­£å¸¸è¿è¡Œã€‚
 
 </li>
   </ul>
 </div>
 
 
-<a name="allsoft"></a><h2>ËùÓÐÈí¼þÏÂÔØ</h2>
+<a name="allsoft"></a><h2>æ‰€æœ‰è½¯ä»¶ä¸‹è½½</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
 <li>
-      <strong><a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">IPFSÏÂÔØËùÓÐ·­Ç½Èí¼þ</a></strong>
+      <strong><a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">IPFSä¸‹è½½æ‰€æœ‰ç¿»å¢™è½¯ä»¶</a></strong>
     </li>
-<li>BT Sync£¨Resilio Sync£©ÏÂÔØ£¬·Ç³£ºÃÓÃ·½±ã£¬ÓÀ¾Ã×Ô¶¯Í¬²½£¬ÎÒÃÇ·¢²¼ÐÂ°æ·­Ç½Èí¼þºó£¬Äú»á×Ô¶¯»ñµÃÍ¬²½¸üÐÂ¡£BT SyncÍ¬²½ÃÜÔ¿: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  £¬<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync£¨RESILIO SYNC£©-ÏÂÔØÉñÆ÷£¬P2PÍ¬²½ÀûÆ÷ºÍ·Ö²¼Ê½ÍøÅÌ</a></li>
+<li>BT Syncï¼ˆResilio Syncï¼‰ä¸‹è½½ï¼Œéžå¸¸å¥½ç”¨æ–¹ä¾¿ï¼Œæ°¸ä¹…è‡ªåŠ¨åŒæ­¥ï¼Œæˆ‘ä»¬å‘å¸ƒæ–°ç‰ˆç¿»å¢™è½¯ä»¶åŽï¼Œæ‚¨ä¼šè‡ªåŠ¨èŽ·å¾—åŒæ­¥æ›´æ–°ã€‚BT SyncåŒæ­¥å¯†é’¥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ï¼Œ<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Syncï¼ˆRESILIO SYNCï¼‰-ä¸‹è½½ç¥žå™¨ï¼ŒP2PåŒæ­¥åˆ©å™¨å’Œåˆ†å¸ƒå¼ç½‘ç›˜</a></li>
   </ul>
 </div>
 
 
-<strong>µãÔÞ£º</strong>Èç¹ûÄãÏ²»¶±¾ÏîÄ¿£¬Èç¹ûÄúÊÇgithubÓÃ»§£¬Çë¸øÎÒÃÇ¡°µã¸öÔÞ¡±£¬ÇëµãGitHubÓÒÉÏ½ÇµÄstar¡£Í¬Ê±Äú»¹¿ÉÒÔÍ¨¹ýGitHubµÄFork¹¦ÄÜ£¨µãÓÒÉÏ½ÇFork£©±¸·ÝºÍ¶þ´Î¿ª·¢±¾ÏîÄ¿¡£<br><br>
-<strong>ÊÕ²Ø£º</strong>Ò²ÍÆ¼öÄú¿ÉÒÔ½«µ±Ç°Ò³ÃæÍøÖ··ÅÈëÄúµÄä¯ÀÀÆ÷ÊÕ²Ø¼Ð¡¢ÊéÇ©À¸µÈ<br>
-<strong>ÊÕ²Ø·½·¨£º</strong>µçÄÔ·ÃÎÊ¿É°´Ctrl+D ¼ü£¬ÊÖ»ú·ÃÎÊÇë°´ÊÖ»úÊÕ²Ø·½·¨ÊÕ²Ø<br><br>
-<b>×¢Òâ£º</b>Èç¹ûIE6-10»ò¹ú²úä¯ÀÀÆ÷ÆÁ±Î±¾Ò³Ãæ£¬´ò²»¿ª±¾Ò³Ãæ£¬¿ÉÑ¡ÓÃ¹È¸èChromeä¯ÀÀÆ÷¡£<br>
+<strong>ç‚¹èµžï¼š</strong>å¦‚æžœä½ å–œæ¬¢æœ¬é¡¹ç›®ï¼Œå¦‚æžœæ‚¨æ˜¯githubç”¨æˆ·ï¼Œè¯·ç»™æˆ‘ä»¬â€œç‚¹ä¸ªèµžâ€ï¼Œè¯·ç‚¹GitHubå³ä¸Šè§’çš„starã€‚åŒæ—¶æ‚¨è¿˜å¯ä»¥é€šè¿‡GitHubçš„ForkåŠŸèƒ½ï¼ˆç‚¹å³ä¸Šè§’Forkï¼‰å¤‡ä»½å’ŒäºŒæ¬¡å¼€å‘æœ¬é¡¹ç›®ã€‚<br><br>
+<strong>æ”¶è—ï¼š</strong>ä¹ŸæŽ¨èæ‚¨å¯ä»¥å°†å½“å‰é¡µé¢ç½‘å€æ”¾å…¥æ‚¨çš„æµè§ˆå™¨æ”¶è—å¤¹ã€ä¹¦ç­¾æ ç­‰<br>
+<strong>æ”¶è—æ–¹æ³•ï¼š</strong>ç”µè„‘è®¿é—®å¯æŒ‰Ctrl+D é”®ï¼Œæ‰‹æœºè®¿é—®è¯·æŒ‰æ‰‹æœºæ”¶è—æ–¹æ³•æ”¶è—<br><br>
+<b>æ³¨æ„ï¼š</b>å¦‚æžœIE6-10æˆ–å›½äº§æµè§ˆå™¨å±è”½æœ¬é¡µé¢ï¼Œæ‰“ä¸å¼€æœ¬é¡µé¢ï¼Œå¯é€‰ç”¨è°·æ­ŒChromeæµè§ˆå™¨ã€‚<br>
 
-<b>±¾Ò³¶þÎ¬Âë¡¢¶ÌÍøÖ·£º</b> <br>
+<b>æœ¬é¡µäºŒç»´ç ã€çŸ­ç½‘å€ï¼š</b> <br>
 <img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/jw/qr.jpg" /><br>
-https://git.io/jww »ò https://bit.ly/jinnews  »ò  https://x.co/bnews<br>
-httpºóÒ»¶¨Òª¸ús£¬Èç¹ûÎ¢ÐÅÀïÖ±½Ó´ò²»¿ª£¬ÇëÏÈµã»÷Î¢ÐÅÓÒÉÏ½ÇÈý¸öµã£¬Ñ¡ÔñÔÚä¯ÀÀÆ÷ÖÐ´ò¿ª
+https://git.io/jww æˆ– https://bit.ly/jinnews  æˆ–  https://x.co/bnews<br>
+httpåŽä¸€å®šè¦è·Ÿsï¼Œå¦‚æžœå¾®ä¿¡é‡Œç›´æŽ¥æ‰“ä¸å¼€ï¼Œè¯·å…ˆç‚¹å‡»å¾®ä¿¡å³ä¸Šè§’ä¸‰ä¸ªç‚¹ï¼Œé€‰æ‹©åœ¨æµè§ˆå™¨ä¸­æ‰“å¼€
 
-<h2>¾ÛÔµ¸ó</h2><a name="to-juyuange"></a>
+<h2>èšç¼˜é˜</h2><a name="to-juyuange"></a>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
- <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">¾ÛÔµ¸ó´úÀí</a></strong>
+ <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">èšç¼˜é˜ä»£ç†</a></strong>
     </li>
   </ul>
 </div>
 
 <h2>
-±¾Ò³Ãæ¶ÌÍøÖ·£ºhttps://bit.ly/jinnews »ò https://git.io/jww
+æœ¬é¡µé¢çŸ­ç½‘å€ï¼šhttps://bit.ly/jinnews æˆ– https://git.io/jww
 </h2>
