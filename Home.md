@@ -7,14 +7,10 @@
 <a name="jwurl"></a>
  
    <li>
-      <strong>禁闻直连翻墙-<a href="https://git.io/gfree">镜像1</a></strong>
+     自动回复最新翻墙信息网址：freeman105@gmail.com
     </li>   
-    <li>
-      <strong>禁闻直连翻墙-<a href="https://git.io/jw1">镜像2</a></strong>
-    </li> 
-  <li>
-      <strong>禁闻直连翻墙-镜像3： <a href="https://git.io/jw2">https://git.io/jw2</a>（3个链接任点一个，然后点“禁书网”或“自由上网入口”，然后向右拖动验证滑块，然后还要再点击个链接，最后打开网站后，在页面底部的导航里即可找到 禁书、禁闻网）。</strong>
-    </li>
+   
+  
   </ul>
 
 </div>
