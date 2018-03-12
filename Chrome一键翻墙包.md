@@ -3,7 +3,7 @@
 
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>2018年3月10日：</strong>近期两会，封锁严重，蓝灯翻墙.cmd和ipv6方式尚可用，建议采用翻墙包中ipv6方式翻墙。如果不好用，可进入相应目录的ip_Update文件夹运行 ip_2.bat 后，再试试看。</li>
+<li><strong>2018年3月10日：</strong>近期两会，封锁严重，蓝灯翻墙.cmd和ipv6方式尚可用，ipv6方式翻墙如果不好用，可进入相应目录的ip_Update文件夹运行 ip_2.bat 后，再试试看。</li>
 <li><strong>2018年2月13日：</strong>若干更新，ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
 
 <strong>重要通告：</strong>
