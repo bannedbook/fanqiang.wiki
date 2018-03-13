@@ -3,6 +3,10 @@
 
 <h3>更新日志：</h3>
 <ul class="task-list">
+<li><strong>2018年3月13日：</strong>云端更Agent3、Agent0的ip，按照使用说明运行ip-1或ip-2文件即可同步到最新的云端配置。由于之前ip-1文件更新地址受阻，如果你运行过ip-1文件出现过“找不到文件”提示，你需要运行ip-1或ip-2文件2～3次，直到不出现“找不到文件”提示，才算更新成功。
+<br>
+如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
+
 <li><strong>2018年3月10日：</strong>近期两会，封锁严重，蓝灯翻墙.cmd和ipv6方式尚可用，ipv6方式翻墙如果不好用，可进入相应目录的ip_Update文件夹运行 ip_2.bat 后，再试试看。</li>
 <li><strong>2018年2月13日：</strong>若干更新，ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
 
