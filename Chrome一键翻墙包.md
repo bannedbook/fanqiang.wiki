@@ -20,7 +20,7 @@
 <strong>特别注意：</strong>软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与防火墙还有千丝万缕的关系。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。如果翻墙插件被杀毒软件“误删”了或者默默地删掉了，是不能翻墙的，退出杀毒软件，重新解压下载的压缩包。
 </li>
 
-<li><strong>2017年9月30日</strong> 更新蓝灯，添加<a href="#chrome-Quci" >GoProxy Quic版</a>，适合封锁比较严重的地区，目前还不完善，在使用过程中，如果遇到网页卡死或者其它问题，可以通过刷新网页或者重启软件来尝试着解决，环境要求：win7及以上。。</li>
+
 <li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Chrome浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 <li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
 <li><strong>2017年5月12日</strong> 更新ChromeGo完整版和轻便版，升级chrome到58.0.3029.110版，解决<a href="https://github.com/bannedbook/fanqiang/issues/123">goagent在chrome 58.0.3029.110版下的证书问题</a>。</li>
