@@ -9,9 +9,7 @@
 如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
 
 <li><strong>2018年3月10日：</strong>近期两会，封锁严重，蓝灯翻墙.cmd和ipv6方式尚可用，ipv6方式翻墙如果不好用，可进入相应目录的ip_Update文件夹运行 ip_2.bat 后，再试试看。</li>
-<li><strong>2018年2月13日：</strong>若干更新，ChromeGo一键翻墙包包含N种翻墙方法，下载后请阅读其中的 “0选择指南.txt” 选择适合自己的翻墙方法。<br>
-
-<strong>重要通告：</strong>
+<li><strong>重要通告：</strong>
 <ul class="task-list">
 <li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），<strong>解压目标路径中不要包含中文或空格</strong></li>
 <li>第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题</li>
@@ -49,7 +47,7 @@
 <ul class="task-list">
 <li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a></li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：38,207,712 字节 MD5: a5da8340f5e70fa39641d2b6a1f5def0
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：41,763,722 字节 MD5: 150f6c8e0ec18a7a74457255cd2b33e4
 </li>
 </ul>
 </blockquote>
@@ -61,7 +59,7 @@
 <li><a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo.7z" target="_blank">ChromeGo.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：94,294,215 字节  MD5: 8a8bbd52061ad528d62727ace831411d
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：99,579,091 字节  MD5: 826740fcf205af14b5fd6498b3a3565f
 </li>
 </ul>
 </blockquote>
@@ -84,7 +82,7 @@
 <li><b>Github下载</b>：<a href="https://github.com/killgfw/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>或<a href="https://ipfs.io/ipns/QmdRaB7BPW4hE8UdNN5M6VdCTPG6c8AN269UrqjVYc42xC">所有软件下载</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：83,496,774 字节  MD5：168ea9079b581bdc3a0750897f9ec6f0
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：87,491,479 字节  MD5：f736a5f1977895e384787d14280a4911
 </li>
 </ul>
 </blockquote>
