@@ -1,6 +1,7 @@
 ﻿<div class="markdown-body">
       <h2>FirefoxFQ，火狐firefox一键翻墙包</h2>
 <h3>更新日志：</h3>
+<li><strong>2018年3月15日更新：</strong>增加2种IPV6翻墙方式，以及psiphon翻墙方法，欢迎下载使用。</li>
 <li><strong>2018年3月13日：</strong>云端更Agent3、Agent0的ip，按照使用说明运行ip-1或ip-2文件即可同步到最新的云端配置。由于之前ip-1文件更新地址受阻，如果你运行过ip-1文件出现过“找不到文件”提示，你需要运行ip-1或ip-2文件2～3次，直到不出现“找不到文件”提示，才算更新成功。
 <br><br>
 如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
@@ -47,7 +48,7 @@
 </li>
 
 <li>
-<b>文件信息：</b>文件名：FirefoxFQ.7z md5: b93977126c74048e6bf59da7843f6deb，文件大小：90,909,299 字节
+<b>文件信息：</b>文件名：FirefoxFQ.7z md5: 8e6ab3be0a3f5d5b2f0e10dba39b0eab，文件大小：103,969,805 字节
 </li>
 
 <li>
