@@ -3,7 +3,7 @@
 
 <h3>更新日志：</h3>
 <ul class="task-list">
-<li><strong>2018年3月14日：</strong>升级到最新版chrome浏览器，增加psiphon翻墙方法。</li>
+<li><strong>2018年3月14日更新：</strong>升级到最新版chrome浏览器，增加psiphon翻墙方法，欢迎下载使用。</li>
 <li><strong>2018年3月13日：</strong>云端更Agent3、Agent0的ip，按照使用说明运行ip-1或ip-2文件即可同步到最新的云端配置。由于之前ip-1文件更新地址受阻，如果你运行过ip-1文件出现过“找不到文件”提示，你需要运行ip-1或ip-2文件2～3次，直到不出现“找不到文件”提示，才算更新成功。
 <br><br>
 如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
