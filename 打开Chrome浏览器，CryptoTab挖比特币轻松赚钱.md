@@ -85,6 +85,13 @@
   </ul>
 </div>
 
+<h2>翻墙赚钱</h2><a name="chrome-money"></a>
+<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
+  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
+ <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">聚缘阁代理</a></strong>
+    </li>
+  </ul>
+</div>
 
 <strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
 <strong>收藏：</strong>也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等<br>
