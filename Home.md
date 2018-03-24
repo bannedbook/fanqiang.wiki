@@ -87,7 +87,7 @@
 
 <a name="chrome-money"></a><h2>翻墙赚钱</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-这是一个打开Chrome浏览器就躺着赚钱的方法，边翻墙边赚钱好惬意。不翻墙情况的能不能正常运作不太确定，没有在墙内不翻墙时测试，欢迎大家测试反馈，有任何问题，也欢迎反馈交流。
+这是一个打开Chrome浏览器就躺着赚钱的方法，边翻墙边赚钱好惬意。不翻墙的情况能不能正常运作不太确定，没有在墙内不翻墙时测试，欢迎大家测试反馈，有任何问题，也欢迎反馈交流。
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
  <li><strong><a href="https://github.com/killgfw/fg/blob/master/btc/readme.md" class="wiki-page-link" target="_blank">打开Chrome浏览器，CryptoTab挖比特币轻松赚钱</a></strong>
     </li>
