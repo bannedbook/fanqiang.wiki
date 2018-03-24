@@ -1,4 +1,4 @@
-<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
+<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a>、<a href="#chrome-money">翻墙赚钱</a></h1> 
 
 <a name="jwproxy"></a><h2>禁闻直连翻墙</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
@@ -88,7 +88,7 @@
 <h2>翻墙赚钱</h2><a name="chrome-money"></a>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
- <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">聚缘阁代理</a></strong>
+ <li><strong><a href="https://github.com/killgfw/fg/blob/master/btc/readme.md" class="wiki-page-link" target="_blank">打开Chrome浏览器，CryptoTab挖比特币轻松赚钱</a></strong>
     </li>
   </ul>
 </div>
