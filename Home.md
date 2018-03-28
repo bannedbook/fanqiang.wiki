@@ -1,4 +1,4 @@
-<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a>、<a href="#chrome-money">翻墙赚钱</a></h1> 
+<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
 
 <a name="jwproxy"></a><h2>禁闻直连翻墙</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
