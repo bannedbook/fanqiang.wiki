@@ -1,6 +1,6 @@
 ﻿<div class="markdown-body">
       <h2>FirefoxFQ，火狐firefox一键翻墙包</h2>
-<h3>更新日志：推荐<a href="https://github.com/bannedbook/fanqiang/wiki#chrome-money">翻墙赚钱</a></h3>
+<h3>更新日志：</h3>
 
 <p><strong>关于Agent0(Quic版)</strong>：如果你将Agent0(Quic版)更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，很可能是Quic协议在你所在地区被封锁，你可以更换其它类型的软件。根据反馈，Quic版在部分地区已恢复。</p>
 
