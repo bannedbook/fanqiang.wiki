@@ -50,7 +50,7 @@
 
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgfw/fg/raw/master/fqb/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
+<li><a href="https://gg.gdrive.pw/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
 </li>
 
 <li>
