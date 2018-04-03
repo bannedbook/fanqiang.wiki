@@ -7,7 +7,7 @@
 <p><strong>关于Agent0(Quic版)</strong>：如果你将Agent0(Quic版)更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，很可能是Quic协议在你所在地区被封锁，你可以更换其它类型的软件。根据反馈，Quic版在部分地区已恢复。</p>
 
 <p><strong>关于ipv6版</strong>：如果你的电脑系统运行开启ipv6.bat文件无法成功开启ipv6，或者开启ipv6后不稳定，多半是开启ipv6.bat文件默认的teredo服务器在你所在地区被封的原因造成的，可以按照使用说明文档或<a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">最新的ipv6开启方法</a>手动替换开启ipv6.bat文件里面的teredo服务器地址，再重新运行它。</p>
-<li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，被墙网站列表更新,需要的网友可下载新版。</li>
+<li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，完善开启ipv6脚本，被墙网站列表更新,需要的网友可下载新版。</li>
 <li><strong>2018年3月31日更新：</strong>云端更新ipv6版google ipv6 ip、Quic版Quic ip,请进入相应的ip_Update目录做更新。<br><a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">ipv6开启方法（2018年3月15日增加teredo服务器地址）</a> </li>
 <li><strong>2018年3月19日更新：</strong>修复PAC翻墙，请参照ipv6-Agent的使用说明开启ipv6后使用，无需重新下载。</li>
 <li><strong>2018年3月14日更新：</strong>升级到最新版chrome浏览器，增加psiphon翻墙方法，欢迎下载使用。</li>
@@ -54,7 +54,7 @@
 <ul class="task-list">
 <li><a href="https://gg.gdrive.pw/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：45,055,023 字节 MD5: d51df138b5325d86101f10c2b0e43051
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：45,156,164 字节 MD5: 848094baa7a3d3c5543c021031042d67
 </li>
 </ul>
 </blockquote>
@@ -66,7 +66,7 @@
 <li><a href="https://gg.gdrive.pw/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：102,828,239 字节  MD5: 361febe28ade34a66ff2d1e752443b43
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：102,921,740 字节  MD5: e52c5843a75bafbd081a9b3a767db75d
 </li>
 </ul>
 </blockquote>
@@ -89,7 +89,7 @@
 <li><b>Github下载</b>：<a href="https://gg.gdrive.pw/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：90,757,913 字节  MD5：f4657b67d583a4604b0a878f2dd1e190
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：90,869,038 字节  MD5：d112efc952eb91b636e69e7e88cc58c6
 </li>
 </ul>
 </blockquote>
