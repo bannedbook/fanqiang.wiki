@@ -53,7 +53,7 @@
 <ul class="task-list">
 <li><a href="https://gg.gdrive.pw/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：41,763,722 字节 MD5: 150f6c8e0ec18a7a74457255cd2b33e4
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：45,055,023 字节 MD5: d51df138b5325d86101f10c2b0e43051
 </li>
 </ul>
 </blockquote>
@@ -65,7 +65,7 @@
 <li><a href="https://gg.gdrive.pw/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：99,579,091 字节  MD5: 826740fcf205af14b5fd6498b3a3565f
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：102,828,239 字节  MD5: 361febe28ade34a66ff2d1e752443b43
 </li>
 </ul>
 </blockquote>
@@ -88,7 +88,7 @@
 <li><b>Github下载</b>：<a href="https://gg.gdrive.pw/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：87,491,479 字节  MD5：f736a5f1977895e384787d14280a4911
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：90,757,913 字节  MD5：f4657b67d583a4604b0a878f2dd1e190
 </li>
 </ul>
 </blockquote>
