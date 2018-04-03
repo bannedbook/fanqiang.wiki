@@ -5,7 +5,7 @@
 <p><strong>关于Agent0(Quic版)</strong>：如果你将Agent0(Quic版)更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，很可能是Quic协议在你所在地区被封锁，你可以更换其它类型的软件。根据反馈，Quic版在部分地区已恢复。</p>
 
 <p><strong>关于ipv6版</strong>：如果你的电脑系统运行开启ipv6.bat文件无法成功开启ipv6，或者开启ipv6后不稳定，多半是开启ipv6.bat文件默认的teredo服务器在你所在地区被封的原因造成的，可以按照使用说明文档或<a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">最新的ipv6开启方法</a>手动替换开启ipv6.bat文件里面的teredo服务器地址，再重新运行它。</p>
-
+<li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，被墙网站列表更新,需要的网友可下载新版。</li>
 <li><strong>2018年3月19日更新：</strong>修复PAC翻墙，请参照ipv6-Agent的使用说明开启ipv6后使用，无需重新下载。</li>
 <li><strong>2018年3月15日更新：</strong>增加2种IPV6翻墙方式，以及psiphon翻墙方法，欢迎下载使用。</li>
 <li><strong>2018年3月13日：</strong>云端更Agent3、Agent0的ip，按照使用说明运行ip-1或ip-2文件即可同步到最新的云端配置。由于之前ip-1文件更新地址受阻，如果你运行过ip-1文件出现过“找不到文件”提示，你需要运行ip-1或ip-2文件2～3次，直到不出现“找不到文件”提示，才算更新成功。
@@ -54,7 +54,7 @@
 </li>
 
 <li>
-<b>文件信息：</b>文件名：FirefoxFQ.7z md5: 8e6ab3be0a3f5d5b2f0e10dba39b0eab，文件大小：103,969,805 字节
+<b>文件信息：</b>文件名：FirefoxFQ.7z md5: ba239c87a42072f872bf7ecc68eecfd9，文件大小：103,600,372 字节
 </li>
 
 <li>
