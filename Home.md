@@ -7,7 +7,7 @@
 <a name="jwurl"></a>
  
    <li>
-     自动回复最新翻墙信息网址：freeman105@gmail.com
+     自动回复最新翻墙信息网址：linling22@gmail.com
     </li>   
    
   
