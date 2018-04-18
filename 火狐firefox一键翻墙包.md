@@ -2,7 +2,9 @@
       <h2>FirefoxFQ，火狐firefox一键翻墙包</h2>
 
 <strong>特别注意：</strong>建议卸载国产杀毒软件，否则很大可能会翻墙失败！基本上所有国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰或阻断翻墙的作用，甚至会监控用户访问的网址，一旦发现敏感的禁网网址会直接禁止打开。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。翻墙插件很肯能会被国产杀毒软件“误删”或者默默地删掉，或者是被默默的禁用打不开网址。
-
+<div>
+<a href="https://github.com/bannedbook/fanqiang/wiki#jwproxy">禁闻直连翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
+</div>
 <h3>更新日志：</h3>
 <p><b>2018年4月7日公告</b>：ipv6-Agent1和ipv6-Agent0翻墙方式，请按照使用说明运行ip更新文件即可同步到最新的云端。如果你更新了最新的ip，且所有的teredo的服务器都尝试过，还是不能翻墙，浏览器提示"error": "dial tcp6 [xxxx:xxxx:xxxx:xxxx::xxxx]:443: i/o timeout"，推测是google ipv6 ip在你所在地区已被全部封锁，所以ipv6版用不了。建议换其它类型，比如Agent0翻墙.cmd、v2ray翻墙.cmd、Agent3翻墙.cmd等</p>
 
