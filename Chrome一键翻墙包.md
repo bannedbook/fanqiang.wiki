@@ -11,7 +11,7 @@
 <ul class="task-list">
 
 <p><b>2018年4月29日公告：</b>云端更新Agent0配置，解决首次打开YouTube出现空白页的问题。请进Agent0\ip_Update文件夹更新ip。</p>
-
+<p><b>2018年4月28日公告：</b>云端更新Agent3配置。请进Agent3\ip_Update文件夹更新ip。</p>
 <p><b>2018年4月7日公告</b>：ipv6-Agent1和ipv6-Agent0翻墙方式，请按照使用说明运行ip更新文件即可同步到最新的云端。如果你更新了最新的ip，且所有的teredo的服务器都尝试过，还是不能翻墙，浏览器提示"error": "dial tcp6 [xxxx:xxxx:xxxx:xxxx::xxxx]:443: i/o timeout"，推测是google ipv6 ip在你所在地区已被全部封锁，所以ipv6版用不了。建议换其它类型，比如Agent0翻墙.cmd、v2ray翻墙.cmd、Agent3翻墙.cmd等</p>
 
 <p><strong>关于ipv6版</strong>：如果你的电脑系统运行开启ipv6.bat文件无法成功开启ipv6，或者开启ipv6后不稳定，多半是开启ipv6.bat文件默认的teredo服务器在你所在地区被封的原因造成的，可以按照使用说明文档或<a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">最新的ipv6开启方法</a>手动替换开启ipv6.bat文件里面的teredo服务器地址，再重新运行它。</p>
