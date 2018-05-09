@@ -37,7 +37,7 @@
 <p><strong>可以按照上述步骤，多创建几个appid，一个谷歌账号可以创建12个appid</strong></p>
 <h3>
 <a id="user-content-创建完毕后开始进行部署流程" class="anchor" href="#%E5%88%9B%E5%BB%BA%E5%AE%8C%E6%AF%95%E5%90%8E%E5%BC%80%E5%A7%8B%E8%BF%9B%E8%A1%8C%E9%83%A8%E7%BD%B2%E6%B5%81%E7%A8%8B" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>创建完毕后，开始进行部署流程</h3>
-<p><strong>下载 goproxy-gae-r73.zip 服务端部署文件</strong> <a href="https://nofile.io/f/kNk7Wzu65SA/goproxy-gae-r73.tar.xz">国外云盘下载</a>  <a href="https://pan.baidu.com/s/1hsnaVWg">百度云盘下载</a> （密码：uihs）</p>
+<p><strong>下载 goproxy-gae-r73.zip 服务端部署文件</strong> <a href="http://45.32.141.248:8000/f/c519b58b2a/">国外云盘下载1</a>  <a href="https://nofile.io/f/51x8A9YU4MK/goproxy-gae-r73.tar">国外云盘下载2</a> （密码：uihs）</p>
 <p><strong>下载后解压出来，然后打开gae文件夹里面的gae.go,必须用Notepad++打开，Notepad++下载地址</strong>：<a href="http://rj.baidu.com/soft/detail/13478.html?ald">http://rj.baidu.com/soft/detail/13478.html?ald</a>  <strong>下载后安装</strong></p>
 <p><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/gae/GoAgent.files/appid8.png" alt=""></p>
 <p><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/gae/GoAgent.files/appid9.png" alt=""></p>
