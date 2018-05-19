@@ -18,4 +18,4 @@
 <h3><a href="https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAgoogle-appid%E6%95%99%E7%A8%8B" >自建google appid教程</a></h3>
 
 
-<p>以上就是全部教程了，有问题可< a href="https://github.com/Alvin9999/new-pac/issues/new">发帖交流</a>。</p>
+<p>以上就是全部教程了，有问题可<a href="https://github.com/Alvin9999/new-pac/issues/new">发帖交流</a>。</p>
