@@ -1,4 +1,4 @@
-<h1><a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
+<h1><a href="#to-juyuange">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
 
 <a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
