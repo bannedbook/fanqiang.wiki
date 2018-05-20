@@ -1,19 +1,4 @@
-<h1><a href="#jwproxy">禁闻直连翻墙</a>、<a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
-
-<a name="jwproxy"></a><h2>禁闻直连翻墙</h2>
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-<a name="jwurl"></a>
- 
-   <li>
-     自动回复最新翻墙信息网址：linling22@gmail.com
-    </li>   
-   
-  
-  </ul>
-
-</div>
+<h1><a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
 
 <a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
