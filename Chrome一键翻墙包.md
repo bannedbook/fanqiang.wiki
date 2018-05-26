@@ -56,7 +56,7 @@
 <h3>轻便版下载地址</h3> 轻便版适合已安装chrome的网友，如果还没安装chrome，需自行下载安装Chrome，下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://gg.gdrive.pw/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
+<li><a href="https://aa.gdrive.pw/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：45,156,164 字节 MD5: 848094baa7a3d3c5543c021031042d67
 </li>
@@ -67,7 +67,7 @@
 <h3>完整版下载地址</h3>完整版已包含Chrome绿色版器,支持win7以上操作系统，不支持xp。下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://gg.gdrive.pw/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
+<li><a href="https://aa.gdrive.pw/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：102,921,740 字节  MD5: e52c5843a75bafbd081a9b3a767db75d
@@ -78,7 +78,7 @@
 <h3>ChromeGo_SkyZip版</h3>SkyZip版 （适合win7、win8、win10系统）2018年1月3日第一次发布。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://gg.gdrive.pw/ChromeGo_SkyZip.7z" target="_blank">ChromeGo_SkyZip.7z</a>
+<li><a href="https://aa.gdrive.pw/ChromeGo_SkyZip.7z" target="_blank">ChromeGo_SkyZip.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo_SkyZip.7z ，文件大小：62,819,333 字节  MD5: aa8724c656920106ddaf7fc29ae8707c
@@ -90,7 +90,7 @@
 <h3>Chrome一键翻墙包for Windows XP下载地址</h3>Google Chrome 版本50之后不再支持XP，这个是打包的支持XP的最高版本Chrome49.0.2623.112翻墙包，包括Goagent和蓝灯翻墙软件，哪个好用用哪个。
 <blockquote>
 <ul class="task-list">
-<li><b>Github下载</b>：<a href="https://gg.gdrive.pw/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
+<li><b>Github下载</b>：<a href="https://aa.gdrive.pw/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：90,869,038 字节  MD5：d112efc952eb91b636e69e7e88cc58c6
