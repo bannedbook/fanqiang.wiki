@@ -4,6 +4,7 @@
 <strong>特别注意：</strong>建议卸载国产杀毒软件，否则很大可能会翻墙失败！基本上所有国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰或阻断翻墙的作用，甚至会监控用户访问的网址，一旦发现敏感的禁网网址会直接禁止打开。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。翻墙插件很肯能会被国产杀毒软件“误删”或者默默地删掉，或者是被默默的禁用打不开网址。
 <div>
 <a href="#firefoxfq-down">火狐一键翻墙包下载</a>、
+<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>、
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
