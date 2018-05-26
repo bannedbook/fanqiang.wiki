@@ -3,7 +3,8 @@
 
 <strong>特别注意：</strong>建议卸载国产杀毒软件，否则很大可能会翻墙失败！基本上所有国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰或阻断翻墙的作用，甚至会监控用户访问的网址，一旦发现敏感的禁网网址会直接禁止打开。现在国外好用的免费杀毒软件也挺多的，网上一搜就有很多。翻墙插件很肯能会被国产杀毒软件“误删”或者默默地删掉，或者是被默默的禁用打不开网址。
 <div>
-<a href="https://github.com/bannedbook/fanqiang/wiki#jwproxy">禁闻直连翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
+<a href="#firefoxfq-down">火狐一键翻墙包下载</a>、
+<a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
 <p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
@@ -53,7 +54,7 @@
 </ul>
 
 <h3>下载地址</h3>
-
+<a name="firefoxfq-down"></a>
 <blockquote>
 <ul class="task-list">
 <li><a href="https://gg.gdrive.pw/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
