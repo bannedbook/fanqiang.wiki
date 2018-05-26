@@ -58,7 +58,7 @@
 <a name="firefoxfq-down"></a>
 <blockquote>
 <ul class="task-list">
-<li><a href="https://gg.gdrive.pw/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
+<li><a href="https://aa.gdrive.pw/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
 </li>
 
 <li>
