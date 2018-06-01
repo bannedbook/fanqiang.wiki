@@ -10,6 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
+<p><b>2018年5月27日公告：</b>云端更新Agent3配置信息。请进Agent3/ip_Update文件夹更新配置。</p>
 <p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
 <p><b>2018年4月29日公告：</b>云端更新Agent0配置，解决首次打开YouTube出现空白页的问题。请进Agent0\ip_Update文件夹更新ip。</p>
 <p><b>2018年4月28日公告：</b>云端更新Agent3配置。请进Agent3\ip_Update文件夹更新ip。</p>
