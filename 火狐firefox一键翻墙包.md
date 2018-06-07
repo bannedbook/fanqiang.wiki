@@ -9,7 +9,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
-<p><b>2018年5月27日公告：</b>云端更新Agent3配置信息。请进Agent3/ip_Update文件夹更新配置。</p>
+<p><b>2018年6月3日公告：</b>若干更新，欢迎下载。</p>
 <p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
 <p><b>2018年4月29日公告：</b>云端更新Agent0配置，解决首次打开YouTube出现空白页的问题。请进Agent0\ip_Update文件夹更新ip。</p>
 <p><b>2018年4月28日公告：</b>云端更新Agent3配置。请进Agent3\ip_Update文件夹更新ip。</p>
@@ -52,11 +52,11 @@
 <a name="firefoxfq-down"></a>
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/fg/raw/master/fqb/FirefoxFQ.7z" target="_blank">下载1</a>、<a href="https://aa.gdrive.pw/FirefoxFQ.7z" target="_blank">下载2</a>
+<li><a href="https://aa.gdrive.pw/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
 </li>
 
 <li>
-<b>文件信息：</b>文件名：FirefoxFQ.7z md5: ba239c87a42072f872bf7ecc68eecfd9，文件大小：103,600,372 字节
+<b>文件信息：</b>文件名：FirefoxFQ.7z md5: 0997d731db26dfc2af82cb3e661dd3a4，文件大小：92,848,738 字节
 </li>
 
 <li>
