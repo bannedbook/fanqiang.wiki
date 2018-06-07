@@ -10,7 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<p><b>2018年5月27日公告：</b>云端更新Agent3配置信息。请进Agent3/ip_Update文件夹更新配置。</p>
+<p><b>2018年6月3日公告：</b>若干更新。</p>
 <p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
 <p><b>2018年4月29日公告：</b>云端更新Agent0配置，解决首次打开YouTube出现空白页的问题。请进Agent0\ip_Update文件夹更新ip。</p>
 <p><b>2018年4月28日公告：</b>云端更新Agent3配置。请进Agent3\ip_Update文件夹更新ip。</p>
@@ -59,9 +59,9 @@
 <h3>轻便版下载地址</h3> 轻便版适合已安装chrome的网友，如果还没安装chrome，需自行下载安装Chrome，下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">下载1</a>、<a href="https://aa.gdrive.pw/ChromeGo-lite.7z" target="_blank">下载2</a></li>
+<li><a href="https://aa.gdrive.pw/ChromeGo-lite.7z" target="_blank">ChromeGo-lite.7z</a></li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：45,156,164 字节 MD5: 848094baa7a3d3c5543c021031042d67
+ <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：40,829,885 字节 MD5: bde642dcf2f1460bd853d442d6d51aef
 </li>
 </ul>
 </blockquote>
@@ -70,10 +70,10 @@
 <h3>完整版下载地址</h3>完整版已包含Chrome绿色版器,支持win7以上操作系统，不支持xp。下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo.7z" target="_blank">下载1</a>、<a href="https://aa.gdrive.pw/ChromeGo.7z" target="_blank">下载2</a>
+<li><a href="https://aa.gdrive.pw/ChromeGo.7z" target="_blank">ChromeGo.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：102,921,740 字节  MD5: e52c5843a75bafbd081a9b3a767db75d
+ <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：92,126,420 字节  MD5: 3dd1e4f568ab5e42cb3864423f2c72c3
 </li>
 </ul>
 </blockquote>
@@ -81,7 +81,7 @@
 <h3>ChromeGo_SkyZip版</h3>SkyZip版 （适合win7、win8、win10系统）2018年1月3日第一次发布。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo_SkyZip.7z" target="_blank">下载1</a>、<a href="https://aa.gdrive.pw/ChromeGo_SkyZip.7z" target="_blank">下载2</a>
+<li><a href="https://aa.gdrive.pw/ChromeGo_SkyZip.7z" target="_blank">ChromeGo_SkyZip.7z</a>
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo_SkyZip.7z ，文件大小：62,819,333 字节  MD5: aa8724c656920106ddaf7fc29ae8707c
@@ -93,10 +93,10 @@
 <h3>Chrome一键翻墙包for Windows XP下载地址</h3>Google Chrome 版本50之后不再支持XP，这个是打包的支持XP的最高版本Chrome49.0.2623.112翻墙包，包括Goagent和蓝灯翻墙软件，哪个好用用哪个。
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">下载1</a>、<a href="https://aa.gdrive.pw/ChromeGo-XP.7z" target="_blank">下载2</a>
+<li><a href="https://aa.gdrive.pw/ChromeGo-XP.7z" target="_blank">ChromeGo-XP.7z</a>
 </li>
 <li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：90,869,038 字节  MD5：d112efc952eb91b636e69e7e88cc58c6
+ <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：80,060,076 字节  MD5：5bee3d579957c99738874b7b96a8b6cf
 </li>
 </ul>
 </blockquote>
