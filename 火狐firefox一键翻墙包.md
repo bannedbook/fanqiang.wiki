@@ -9,6 +9,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<p><b>2018年6月19日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
 <p><b>2018年6月16日公告：</b>agent0国内部分地区受到干扰，如果在ip_Update文件夹里更新ip后也无法使用，建议换其它通道。</p>
 <p><b>2018年6月3日公告：</b>若干更新，欢迎下载。</p>
 <p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
