@@ -10,6 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
+<p><b>2018年6月19日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
 <p><b>2018年6月16日公告：</b>agent0国内部分地区受到干扰，如果在ip_Update文件夹里更新ip后也无法使用，建议换其它通道。</p>
 <p><b>2018年6月3日公告：</b>若干更新。</p>
 <p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
