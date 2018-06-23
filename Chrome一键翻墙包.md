@@ -10,6 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
+<p><b>2018年6月22日公告：</b> 更新<a href="https://github.com/bannedbook/fanqiang/wiki/IPV6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95%E5%A4%A7%E5%85%A8">ipv6开启方法</a> </p>
 <p><b>2018年6月21日公告：</b>agent0已被封锁，建议使用Agent3、蓝灯、v2ray、psiphon3、IPV6等通道</p>
 <p><b>2018年6月19日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
 <p><b>2018年6月3日公告：</b>若干更新。</p>
