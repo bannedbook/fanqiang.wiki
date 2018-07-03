@@ -11,20 +11,13 @@
 <h3>更新日志</h3>
 <ul class="task-list">
 <p><b>2018年6月22日公告：</b> 更新<a href="https://github.com/bannedbook/fanqiang/wiki/IPV6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95%E5%A4%A7%E5%85%A8">ipv6开启方法</a> </p>
+<p><strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
 <p><b>2018年6月21日公告：</b>agent0已被封锁，建议使用Agent3、蓝灯、v2ray、psiphon3、IPV6等通道</p>
 <p><b>2018年6月19日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
-<p><b>2018年6月3日公告：</b>若干更新。</p>
-<p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
-<p><b>2018年4月29日公告：</b>云端更新Agent0配置，解决首次打开YouTube出现空白页的问题。请进Agent0\ip_Update文件夹更新ip。</p>
-<p><b>2018年4月28日公告：</b>云端更新Agent3配置。请进Agent3\ip_Update文件夹更新ip。</p>
-<p><b>2018年4月7日公告</b>：ipv6-Agent1和ipv6-Agent0翻墙方式，请按照使用说明运行ip更新文件即可同步到最新的云端。如果你更新了最新的ip，且所有的teredo的服务器都尝试过，还是不能翻墙，浏览器提示"error": "dial tcp6 [xxxx:xxxx:xxxx:xxxx::xxxx]:443: i/o timeout"，推测是google ipv6 ip在你所在地区已被全部封锁，所以ipv6版用不了。建议换其它类型，比如Agent0翻墙.cmd、v2ray翻墙.cmd、Agent3翻墙.cmd等</p>
-
 <p><strong>关于ipv6版</strong>：如果你的电脑系统运行开启ipv6.bat文件无法成功开启ipv6，或者开启ipv6后不稳定，多半是开启ipv6.bat文件默认的teredo服务器在你所在地区被封的原因造成的，可以按照使用说明文档或<a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">最新的ipv6开启方法</a>手动替换开启ipv6.bat文件里面的teredo服务器地址，再重新运行它。</p>
 <li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，完善开启ipv6脚本，被墙网站列表更新,需要的网友可下载新版。</li>
-<li><strong>2018年3月31日更新：</strong>云端更新ipv6版google ipv6 ip、Quic版Quic ip,请进入相应的ip_Update目录做更新。<br><a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">ipv6开启方法（2018年3月15日增加teredo服务器地址）</a> </li>
 <li><strong>2018年3月19日更新：</strong>修复PAC翻墙，请参照ipv6-Agent的使用说明开启ipv6后使用，无需重新下载。</li>
 <li><strong>2018年3月14日更新：</strong>升级到最新版chrome浏览器，增加psiphon翻墙方法，欢迎下载使用。</li>
-<li><strong>2018年3月13日：</strong>云端更Agent3、Agent0的ip，按照使用说明运行ip-1或ip-2文件即可同步到最新的云端配置。由于之前ip-1文件更新地址受阻，如果你运行过ip-1文件出现过“找不到文件”提示，你需要运行ip-1或ip-2文件2～3次，直到不出现“找不到文件”提示，才算更新成功。
 <br><br>
 如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
 
