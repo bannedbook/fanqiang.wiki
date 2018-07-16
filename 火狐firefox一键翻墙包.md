@@ -55,7 +55,7 @@
 <a name="firefoxfq-down"></a>
 <blockquote>
 <ul class="task-list">
-<li><a href="https://aa.gdrive.pw/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a>
+<li><a href="https://github.com/killgcd/fg/raw/master/fqb/FirefoxFQ.7z" target="_blank">下载1</a>、<a href="https://aa.gdrive.pw/FirefoxFQ.7z" target="_blank">下载2</a>
 </li>
 
 <li>
