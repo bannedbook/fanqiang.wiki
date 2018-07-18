@@ -10,15 +10,11 @@
 <p>Chrome官网下载地址：<a href="https://www.google.cn/intl/zh-CN/chrome/browser/desktop/index.html" rel="nofollow">https://www.google.cn/intl/zh-CN/chrome/browser/desktop/index.html</a></p>
 </li>
 <li>
-<p>虽然是CN网站，但是挂了"google"这个敏感词，所以会经常抽风。那么下面就多提供几个下载地址。</p>
+<p>虽然是CN网站，但是挂了"google"这个敏感词，所以会经常抽风。那么下面就多提供2个下载地址。</p>
 <ul>
-<li>浏览迷网站：<a href="http://liulanmi.com/" rel="nofollow">http://liulanmi.com/</a>
-</li>
-<li>新浪软件中心：<a href="http://tech.sina.com.cn/down/" rel="nofollow">http://tech.sina.com.cn/down/</a>
-</li>
-<li>卡饭chrome区：<a href="http://bbs.kafan.cn/forum-214-1.html" rel="nofollow">http://bbs.kafan.cn/forum-214-1.html</a>
-</li>
 <li>chrome离线包：<a href="https://api.shuax.com/tools/getchrome" rel="nofollow">https://api.shuax.com/tools/getchrome</a>
+</li>
+<li>新浪软件中心：<a href="http://down.tech.sina.com.cn/content/40975.html" rel="nofollow">http://down.tech.sina.com.cn/content/40975.html</a>
 </li>
 </ul>
 </li>
