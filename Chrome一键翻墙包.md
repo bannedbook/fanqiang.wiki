@@ -65,7 +65,7 @@
 <h3>ChromeGo_SkyZip版</h3>SkyZip版 （适合win7、win8、win10系统）2018年1月3日第一次发布。
 <blockquote>
 <ul class="task-list">
-<li><a href="http://45.32.39.221/ChromeGo_SkyZip.7z" target="_blank">下载1</a>  <a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo_SkyZip.7z" target="_blank">下载2</a>
+<li><a href="http://45.32.39.221/ChromeGo_SkyZip.7z" target="_blank">下载1</a> 
 </li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo_SkyZip.7z ，文件大小：62,819,333 字节  MD5: aa8724c656920106ddaf7fc29ae8707c
