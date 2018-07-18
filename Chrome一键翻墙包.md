@@ -52,24 +52,12 @@
 
 <h3>本页软件如需解压密码，一律为：jww</h3>
 <a name="chromego-down"></a>
-<h3>轻便版下载地址</h3> 轻便版适合已安装chrome的网友，如果还没安装chrome，需自行下载安装Chrome，下载解压后请务必阅读其中的使用说明文档。
+<h3>ChromeGo下载地址</h3> 下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>。
 <blockquote>
 <ul class="task-list">
 <li><a href="http://45.32.39.221/ChromeGo-lite.7z" target="_blank">下载1</a>  <a href="https://github.com/killgcd/chromego" target="_blank">下载2</a></li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：40,829,885 字节 MD5: bde642dcf2f1460bd853d442d6d51aef
-</li>
-</ul>
-</blockquote>
-
-
-<h3>完整版下载地址</h3>完整版已包含Chrome绿色版器,支持win7以上操作系统，不支持xp。下载解压后请务必阅读其中的使用说明文档。
-<blockquote>
-<ul class="task-list">
-<li><a href="http://45.32.39.221/ChromeGo.7z" target="_blank">下载1</a> <a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo.7z" target="_blank">下载2</a>
-</li>
-<li>
- <b>文件信息：</b>文件名：ChromeGo.7z ，文件大小：92,126,420 字节  MD5: 3dd1e4f568ab5e42cb3864423f2c72c3
 </li>
 </ul>
 </blockquote>
