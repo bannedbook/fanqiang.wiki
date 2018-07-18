@@ -73,18 +73,6 @@
 </ul>
 </blockquote>
 
-<a name="ChromeGo-XP"></a>
-<h3>Chrome一键翻墙包for Windows XP下载地址</h3>Google Chrome 版本50之后不再支持XP，这个是打包的支持XP的最高版本Chrome49.0.2623.112翻墙包，包括Goagent和蓝灯翻墙软件，哪个好用用哪个。
-<blockquote>
-<ul class="task-list">
-<li>、<a href="http://45.32.39.221/ChromeGo-XP.7z" target="_blank">下载1</a>   <a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo-XP.7z" target="_blank">下载2</a>
-</li>
-<li>
- <b>文件信息：</b>文件名：ChromeGo-XP.7z  ，文件大小：80,060,076 字节  MD5：5bee3d579957c99738874b7b96a8b6cf
-</li>
-</ul>
-</blockquote>
-
 <h4>注意事项：</h4>
 <ul class="task-list">
 	<li>需要<strong>以管理员身份运行</strong>  GoAgent翻墙.cmd  才可以自动导入goagnt证书，如果没有导入证书，那么在访问YouTube、Facebook等https开头网址时就会出现SSL错误，如果是因为证书没有自动导入，那么你也可以手动导入证书。方法：<a href="http://goo.gl/SXaoej">http://goo.gl/SXaoej</a></li>
