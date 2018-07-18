@@ -55,7 +55,7 @@
 <h3>轻便版下载地址</h3> 轻便版适合已安装chrome的网友，如果还没安装chrome，需自行下载安装Chrome，下载解压后请务必阅读其中的使用说明文档。
 <blockquote>
 <ul class="task-list">
-<li><a href="http://45.32.39.221/ChromeGo-lite.7z" target="_blank">下载1</a>  <a href="https://github.com/killgcd/fg/raw/master/fqb/ChromeGo-lite.7z" target="_blank">下载2</a></li>
+<li><a href="http://45.32.39.221/ChromeGo-lite.7z" target="_blank">下载1</a>  <a href="https://github.com/killgcd/chromego" target="_blank">下载2</a></li>
 <li>
  <b>文件信息：</b>文件名：ChromeGo-lite.7z  ，文件大小：40,829,885 字节 MD5: bde642dcf2f1460bd853d442d6d51aef
 </li>
