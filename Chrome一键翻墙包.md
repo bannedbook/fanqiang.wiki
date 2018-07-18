@@ -76,19 +76,6 @@
 <h4>注意事项：</h4>
 <ul class="task-list">
 	<li>需要<strong>以管理员身份运行</strong>  GoAgent翻墙.cmd  才可以自动导入goagnt证书，如果没有导入证书，那么在访问YouTube、Facebook等https开头网址时就会出现SSL错误，如果是因为证书没有自动导入，那么你也可以手动导入证书。方法：<a href="http://goo.gl/SXaoej">http://goo.gl/SXaoej</a></li>
-
-<li>
-<b><a name="chromeupdate"></a>怎么更新Chrome：</b><br/>
-<ul>
-<li>1.下载<a href="https://raw.githubusercontent.com/killgfw/fg/master/fqb/ChromeUpdate.7z" target="_blank">Chrome升级包</a>到ChromeGo目录里</li>
-<li>2.右键点击ChromeUpdate.7z，选择“解压到当前文件夹”，注意不要选“解压到ChromeUpdate\”</li>
-<li>3.右键单击 GoAgent翻墙.cmd 或GoAgent2翻墙.cmd，以管理员身份启动；</li>
-<li>4.翻墙成功后关闭Chrome浏览器；</li>
-<li>5.右键点GoAgent图标，设置IE代理，127.0.0.1:8087</li>
-<li>6.在第2步解压出的ChromeUpdate文件夹内有个MyChrome.vbs程序，双击运行它(注意不是MyChrome.exe)，启动后,稍候片刻界面状态栏会出现“已成功获取Chrome更新信息”，然后点击“立即更新”按钮即可。</li>
-</ul>
-</li>
-
 </ul>
 <h4>GoAgent常见问题：</h4>
 <ol class="task-list">
