@@ -1,8 +1,7 @@
-<h3>
-<a id="user-content-说明" class="anchor" href="#%E8%AF%B4%E6%98%8E" aria-hidden="true"><span class="octicon octicon-link"></span></a>说明：</h3>
+<h2>说明</h2>
 
 <ul>
-<li>为了使用本项目提供的ChromeGo翻墙包，您首先需要下载和安装Chrome浏览器下载，如果您的电脑已经安装了Chrome浏览器，可以忽略本页面。</li>
+<li>为了使用本项目提供的<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>，您首先需要下载和安装Goolge Chrome浏览器，如果您的电脑已经安装了Chrome浏览器，可以忽略本页面。</li>
 </ul>
 
 <h2>下载</h2>
