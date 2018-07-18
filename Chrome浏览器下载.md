@@ -14,12 +14,12 @@
 <ul>
 <li>chrome离线包：<a href="https://api.shuax.com/tools/getchrome" rel="nofollow">https://api.shuax.com/tools/getchrome</a>
 </li>
-<li>新浪软件中心：<a href="http://down.tech.sina.com.cn/content/40975.html" rel="nofollow">http://down.tech.sina.com.cn/content/40975.html</a>
+<li>新浪软件中心：<a href="http://tech.sina.com.cn/down/" rel="nofollow">http://tech.sina.com.cn/down/</a> 
 </li>
 </ul>
 </li>
 </ul>
-<p>上面几个网站搜索或者点击chrome浏览器下载，建议用“Stable（稳定版）”</p>
+<p>上面几个网站搜索或者点击chrome浏览器或谷歌浏览器下载，建议用“Stable（稳定版）”</p>
 <h2>安装</h2>
 <ul>
 <li>为了不侮辱大家的智商，安装Chrome就不详解了，一路“确定”就ok了</li>
