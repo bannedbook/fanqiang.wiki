@@ -60,7 +60,7 @@
 </li>
 
 <li>
-<b>文件信息：</b>文件名：FirefoxFQ.7z md5: 0997d731db26dfc2af82cb3e661dd3a4，文件大小：92,848,738 字节
+<b>文件信息：</b>下载1 文件名：FirefoxFQ.7z md5: e20860f7d1576129e9b37a35adb9b46b，文件大小：92,632,856 字节
 </li>
 
 <li>
