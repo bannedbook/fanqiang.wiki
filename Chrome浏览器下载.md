@@ -1,7 +1,7 @@
 <h2>说明</h2>
 
 <ul>
-<li>为了使用本项目提供的<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>，您首先需要下载和安装Goolge Chrome浏览器，如果您的电脑已经安装了Chrome浏览器，可以忽略本页面。</li>
+<li>为了使用本项目提供的<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>，您首先需要下载和安装Goolge Chrome浏览器(如果已安装Chrome，但是仍然出现 “Windows找不到文件chrome.exe”，请看这里<a class="issue-link js-issue-link tooltipped tooltipped-ne" data-error-text="Failed to load issue title" data-id="267866303" data-permission-text="Issue title is private" href="https://github.com/bannedbook/fanqiang/issues/178" aria-label="#178, 系统一直提示windows找不到chrome.exe">#178</a>)，如果您的电脑已经安装了Chrome浏览器，可以忽略本页面。</li>
 </ul>
 
 <h2>下载</h2>
