@@ -49,7 +49,7 @@
 
 <h3>本页软件如需解压密码，一律为：jww</h3>
 <a name="chromego-down"></a>
-<h3>ChromeGo下载地址</h3> 下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>。
+<h3>ChromeGo下载地址</h3> 下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>(如果已安装Chrome，但是仍然出现 “Windows找不到文件chrome.exe”，请看这里<a class="issue-link js-issue-link tooltipped tooltipped-ne" data-error-text="Failed to load issue title" data-id="267866303" data-permission-text="Issue title is private" href="https://github.com/bannedbook/fanqiang/issues/178" aria-label="#178, 系统一直提示windows找不到chrome.exe">#178</a>)。
 <blockquote>
 <ul class="task-list">
 <li><a href="http://45.32.39.221/ChromeGo.7z" target="_blank">下载1</a>  <a href="https://github.com/killgcd/chromego" target="_blank">下载2</a></li>
