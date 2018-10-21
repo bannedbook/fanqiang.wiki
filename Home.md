@@ -92,5 +92,5 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 </div>
 
 <h2>
-本页面短网址：https://bit.ly/jinnews 或 https://git.io/jww
+本页面短网址：https://git.io/jww  或  https://bit.ly/jinnews 
 </h2>
