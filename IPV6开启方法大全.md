@@ -61,4 +61,4 @@
 'PFW'<br>
 }</p>
 <hr>
-<p><strong>其它开启ipv6方法</strong>：<a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">xx-net如何开启IPv6</a></p>
+<p><strong>更多开启ipv6方法</strong>：<a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">如何开启IPv6</a></p>
