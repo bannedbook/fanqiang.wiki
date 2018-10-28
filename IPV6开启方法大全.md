@@ -8,10 +8,9 @@
 <p>上面这一组是google的ipv6 dns，如果不好用（不好用可以通过是否能成功开启ipv6的结果来判定），可以换下面这组ipv6 DNS ：</p>
 <p>2620:0:ccc::2</p>
 <p>2620:0:ccd::2</p>
-<p>2、以管理员身份运行一键<strong>配置ipv6.bat</strong>脚本</p>
-<p>配置ipv6.bat  <a href="http://45.32.141.248:8000/f/06b0039dab/?raw=1" rel="nofollow">国外云盘1下载</a> <a href="http://108.61.224.82:8000/f/b246dea5b8/?raw=1" rel="nofollow">国外云盘2下载</a> <a href="https://nofile.io/f/SbesKuddq25/%E9%85%8D%E7%BD%AEIPv6.bat" rel="nofollow">国外云盘3下载</a> <a href="https://pan.baidu.com/s/1dJFdMZiSkfAK7XsTzUdtSQ" rel="nofollow">国内云盘下载</a></p>
-<p>关闭ipv6.bat  <a href="http://45.32.141.248:8000/f/6a0270b4eb/?raw=1" rel="nofollow">国外云盘1下载</a> <a href="https://nofile.io/f/v1GCKWvgS9z/%E5%85%B3%E9%97%ADipv6.bat" rel="nofollow">国外云盘2下载</a></p>
-<p>右键选择“以管理员身份运行<strong>配置ipv6.bat</strong>文件</p>
+<p>2、运行<strong>2.配置IPv6.bat</strong>脚本</p>
+<p>进入<a href="https://git.io/fanqiang">ChromeGo</a> 或 <a href="https://git.io/firefox">FirefoxFQ</a> 文件夹</p>
+<p>运行<strong>2.配置IPv6.bat</strong>文件</p>
 <p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-0.PNG" alt=""></p>
 <p><strong>之后会出现以下界面：</strong></p>
 <p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-1.PNG" alt=""></p>
