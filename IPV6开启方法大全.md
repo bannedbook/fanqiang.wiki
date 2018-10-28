@@ -61,13 +61,4 @@
 'PFW'<br>
 }</p>
 <hr>
-<p><strong>其它开启ipv6方法</strong>：</p>
-<p>各操作系统情况不同，方法也不一样。</p>
-<p><a href="https://github.com/XX-net/XX-Net/wiki/IPv6-Win10">IPv6-Win10</a></p>
-<p><a href="https://github.com/XX-net/XX-Net/wiki/IPV6-Win7">IPV6-Win7</a></p>
-<p><a href="https://github.com/XX-net/XX-Net/wiki/IPv6-WinXP">IPv6-WinXP</a></p>
-<p><a href="https://github.com/XX-net/XX-Net/wiki/IPv6-Linux">IPv6-Linux</a></p>
-<p><a href="https://github.com/XX-net/XX-Net/wiki/IPv6-Mac">IPv6-Mac</a></p>
-<p><a href="https://github.com/XX-net/XX-Net/wiki/IPV6-%E8%B7%AF%E7%94%B1%E5%99%A8">IPV6-路由器</a></p>
-<p><strong>注:如果你试了各种方法还是开启不了IPV6，说明你那里的网络环境开启不了IPV6。那么可以换其它类型的软件，比如GoProxy Quic版、v2ray版、SSR版、SkyZip版等。</strong></p>
-<p>转载：<a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">xx-net如何开启IPv6</a></p>
+<p><strong>其它开启ipv6方法</strong>：</p><a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">xx-net如何开启IPv6</a></p>
