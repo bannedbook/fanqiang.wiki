@@ -14,7 +14,7 @@
 <p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-0.PNG" alt=""></p>
 <p><strong>之后会出现以下界面：</strong></p>
 <p><img src="https://user-images.githubusercontent.com/12060194/39575935-dcbc7b26-4f0e-11e8-8bc1-b8fc6054523b.png" alt=""></p>
-<p><strong>输入数字1来启用IPV6，如果不工作可以手动设置Teredo服务器。启用后，可以翻墙试试看。</strong></p>
+<p><strong>输入数字1来启用IPV6，启用后，可以在 http://ipv6-test.com/ 这里查看是否启用成功，然后可以翻墙试试看。</strong></p>
 
 <p><strong>如果不工作，输入数字4来手动设置Teredo服务器，敲回车键会出现以下界面：</strong></p>
 <p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-2.PNG" alt=""></p>
