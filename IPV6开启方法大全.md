@@ -13,7 +13,7 @@
 <p>运行<strong>2.配置IPv6.bat</strong>文件</p>
 <p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-0.PNG" alt=""></p>
 <p><strong>之后会出现以下界面：</strong></p>
-<p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-1.PNG" alt=""></p>
+<p><img src="https://user-images.githubusercontent.com/12060194/39575935-dcbc7b26-4f0e-11e8-8bc1-b8fc6054523b.png" alt=""></p>
 <p><strong>输入数字1来手动设置Teredo服务器，敲回车键会出现以下界面：</strong></p>
 <p><img src="https://raw.githubusercontent.com/Alvin9999/pac2/master/softimag/new-ipv6-2.PNG" alt=""></p>
 <p><strong>脚本内置11个Teredo服务器，一次选1个服务器即可，可以从上往下依次测试。输入Teredo服务器对应前面的数字，之后敲回车键，耐心等待30秒～2分钟，会出现以下界面：</strong></p>
