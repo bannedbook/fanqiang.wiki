@@ -58,11 +58,6 @@
 <ul class="task-list">
 <li><a href="http://45.32.39.221/FirefoxFQ.7z" target="_blank">下载1</a>、<a href="https://github.com/killgcd/FirefoxFQ" target="_blank">下载2</a>
 </li>
-
-<li>
-<b>文件信息：</b>下载1 文件名：FirefoxFQ.7z md5: e20860f7d1576129e9b37a35adb9b46b，文件大小：92,632,856 字节
-</li>
-
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
 </li>
