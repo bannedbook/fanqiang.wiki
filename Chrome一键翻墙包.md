@@ -56,9 +56,6 @@
 <blockquote>
 <ul class="task-list">
 <li><a href="http://45.32.39.221/ChromeGo.7z" target="_blank">下载1</a>  <a href="https://github.com/killgcd/chromego" target="_blank">下载2</a></li>
-<li>
- <b>文件信息：</b>下载1 文件名：ChromeGo.7z  ，文件大小：38,407,016 字节 MD5: dbc924bee83b9228a6bb50b403d3aa23
-</li>
 </ul>
 </blockquote>
 
