@@ -9,14 +9,11 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<p><strong>2018年12月20日公告</strong>：云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
 <p><strong>2018年10月28日公告</strong>：更新IPV6配置脚本、蓝灯和psiphon3、Agent3配置，请下载更新。</p>
 <p><strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
 <p><b>2018年6月22日公告：</b> 更新<a href="https://github.com/bannedbook/fanqiang/wiki/IPV6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95%E5%A4%A7%E5%85%A8">ipv6开启方法</a> </p>
 <p><b>2018年6月21日公告：</b>agent0已被封锁，建议使用Agent3、蓝灯、v2ray、psiphon3、IPV6等通道</p>
-<p><b>2018年6月19日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
-<p><b>2018年5月3日公告：</b>云端更新GoProxy ipv6和GoAgent ipv6版google ipv6 ip。请进ip_Update文件夹更新ip。</p>
-<p><b>2018年4月29日公告：</b>云端更新Agent0配置，解决首次打开YouTube出现空白页的问题。请进Agent0\ip_Update文件夹更新ip。</p>
-<p><b>2018年4月28日公告：</b>云端更新Agent3配置。请进Agent3\ip_Update文件夹更新ip。</p>
 <p><b>2018年4月7日公告</b>：ipv6-Agent1和ipv6-Agent0翻墙方式，请按照使用说明运行ip更新文件即可同步到最新的云端。如果你更新了最新的ip，且所有的teredo的服务器都尝试过，还是不能翻墙，浏览器提示"error": "dial tcp6 [xxxx:xxxx:xxxx:xxxx::xxxx]:443: i/o timeout"，推测是google ipv6 ip在你所在地区已被全部封锁，所以ipv6版用不了。建议换其它类型，比如Agent0翻墙.cmd、v2ray翻墙.cmd、Agent3翻墙.cmd等</p>
 
 <p><strong>关于ipv6版</strong>：如果你的电脑系统运行开启ipv6.bat文件无法成功开启ipv6，或者开启ipv6后不稳定，多半是开启ipv6.bat文件默认的teredo服务器在你所在地区被封的原因造成的，可以按照使用说明文档或<a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">最新的ipv6开启方法</a>手动替换开启ipv6.bat文件里面的teredo服务器地址，再重新运行它。</p>
