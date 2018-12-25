@@ -10,7 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<p><b>2018年12月25日公告：</b>升级中，请晚点回来...</p>
+<p><b>2018年12月25日公告：</b>进入 ipv6-Agent0\ip_Update 目录后，执行 ip_1.bat 进行ip更新。更新后，ipv6-Agent0翻墙.cmd 可用。</p>
 <p><b>2018年12月20日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
 <p><strong>2018年10月28日公告</strong>：更新IPV6配置脚本、蓝灯和psiphon3、Agent3配置，请下载更新。</p>
 <strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
