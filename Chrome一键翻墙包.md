@@ -10,6 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
+<p><b>2018年12月29日公告：</b>云端更新v2ray配置信息，按照使用说明运行ip更新文件即可同步。</p>
 <p><b>2018年12月25日公告：</b>软件更新，请下载新版。</p>
 <p><b>2018年12月25日公告：</b>进入 ipv6-Agent0\ip_Update 目录后，执行 ip_1.bat 进行ip更新。更新后，ipv6-Agent0翻墙.cmd 可用。</p>
 <p><b>2018年12月20日公告：</b>云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
@@ -36,7 +37,6 @@
 
 <li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Chrome浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 <li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
-<li><strong>2017年5月12日</strong> 更新ChromeGo完整版和轻便版，升级chrome到58.0.3029.110版，解决<a href="https://github.com/bannedbook/fanqiang/issues/123">goagent在chrome 58.0.3029.110版下的证书问题</a>。</li>
 <li>内存低于2G的电脑建议用<a target="_blank"  href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐版（这里）</a>。</li>
 <li>
 <strong>安全提醒：</strong>最好别用360、QQ电脑管家等国内公司的软件，它搜集用户的上网行为，你访问哪个国外网站它都记录了，这就等于是窃取你的隐私，这些隐私暴露给它们对你一点好处也没有。我真的不是吓唬你。而且360这样的软件还会在你访问国外一些网站的时候进行拦截，QQ电脑管家有时还会直接删除本软件的主程序，很多反馈来的问题都是此类软件造成的。所以我建议你还是卸载国内公司的安全防护类软件，改用国外公司的吧。</li>
