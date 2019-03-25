@@ -9,11 +9,8 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<p><b>2019年3月25日公告：</b>增加ipv6-xxnet翻墙，众多更新，请下载新版。</p>
 <p><b>2018年12月29日公告：</b>云端更新v2ray配置信息，按照使用说明运行ip更新文件即可同步。</p>
-<p><b>2018年12月25日公告：</b>软件更新，请下载新版。</p>
-<p><b>2018年12月25日公告：</b>进入 ipv6-Agent0\ip_Update 目录后，执行 ip_1.bat 进行ip更新。更新后，ipv6-Agent0翻墙.cmd 可用。</p>
-<p><strong>2018年12月20日公告</strong>：云端更新IPV6版ip，请进对应的ip_Update文件夹更新ip。</p>
-<p><strong>2018年10月28日公告</strong>：更新IPV6配置脚本、蓝灯和psiphon3、Agent3配置，请下载更新。</p>
 <p><strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
 <p><b>2018年6月22日公告：</b> 更新<a href="https://github.com/bannedbook/fanqiang/wiki/IPV6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95%E5%A4%A7%E5%85%A8">ipv6开启方法</a> </p>
 <p><b>2018年6月21日公告：</b>agent0已被封锁，建议使用Agent3、蓝灯、v2ray、psiphon3、IPV6等通道</p>
