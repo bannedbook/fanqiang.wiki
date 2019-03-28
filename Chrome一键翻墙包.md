@@ -10,7 +10,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<p><b>2019年3月24日公告：</b>增加ipv6-xxnet翻墙，众多更新，请下载新版。</p>
+<p><b>2019年3月24日公告：</b>增加ipv6-xxnet翻墙(需[开启IPv6](https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6))，众多更新，请下载新版。</p>
 <p><strong>2018年10月28日公告</strong>：更新IPV6配置脚本、蓝灯和psiphon3、Agent3配置，请下载更新。</p>
 <strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
 <p><b>2018年6月22日公告：</b> 更新<a href="https://github.com/bannedbook/fanqiang/wiki/IPV6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95%E5%A4%A7%E5%85%A8">ipv6开启方法</a> </p>
