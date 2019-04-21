@@ -9,6 +9,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<p><b>2019年4月19日公告：</b>增加Brook翻墙，请下载新版。</p>
 <p><b>2019年3月25日公告：</b>增加ipv6-xxnet翻墙(需<a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">开启IPv6</a>)，众多更新，请下载新版。</p>
 <p><b>2018年12月29日公告：</b>云端更新v2ray配置信息，按照使用说明运行ip更新文件即可同步。</p>
 <p><strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
