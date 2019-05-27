@@ -3,6 +3,8 @@
 一个集成N多翻墙工具的电脑翻墙包。<br><br>
 <strong>特别注意：</strong>建议卸载国产杀毒或防火墙等软件，否则很大可能会翻墙失败！基本上所有国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰或阻断翻墙的作用，甚至会监控用户访问的网址，一旦发现敏感的禁网网址会直接禁止打开。国外免费杀毒软件有：Windows 自带的Windows Defender、微软杀毒软件MSE、小红伞、McAfee、Avast、Comodo等。
 
+<strong>选择指南：</strong>Trojan、Brook、v2ray、SSR、WuJie、FreeGate、赛风、SkyZip,可以按照顺序依次尝试。由于国内网络环境不同、地区不同，封锁强度会不同，所以使用效果会有差别，有的地区几乎所有的软件都能使用，有的只能用几款，因此具体哪款软件适合你的网络环境，需要你自己来尝试。
+
 <div>
 <a href="#chromego-down">Chrome一键翻墙包下载</a>、<a href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐一键翻墙包</a>、
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
