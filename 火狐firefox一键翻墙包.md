@@ -10,6 +10,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<p><strong>2019年6月7日公告：</strong>云端更新SSR版、Brook版配置信息,请到相应的ip_Update目录执行更新。</p>
 <p><b>2019年5月27日公告：</b>增加Trojan翻墙，请下载新版。</p>
 <p><b>2019年4月19日公告：</b>增加Brook翻墙，请下载新版。</p>
 <p><b>2019年3月25日公告：</b>增加ipv6-xxnet翻墙(需<a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">开启IPv6</a>)，众多更新，请下载新版。</p>
@@ -19,9 +20,7 @@
 <li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，完善开启ipv6脚本，被墙网站列表更新,需要的网友可下载新版。</li>
 <li><strong>2018年3月19日更新：</strong>修复PAC翻墙，请参照ipv6-Agent的使用说明开启ipv6后使用，无需重新下载。</li>
 <li><strong>2018年3月15日更新：</strong>增加2种IPV6翻墙方式，以及psiphon翻墙方法，欢迎下载使用。</li>
-<li><strong>2018年3月13日：</strong>云端更Agent3、Agent0的ip，按照使用说明运行ip-1或ip-2文件即可同步到最新的云端配置。由于之前ip-1文件更新地址受阻，如果你运行过ip-1文件出现过“找不到文件”提示，你需要运行ip-1或ip-2文件2～3次，直到不出现“找不到文件”提示，才算更新成功。
-<br><br>
-如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
+
 
 <strong>重要通告：</strong>
 <ul class="task-list">
