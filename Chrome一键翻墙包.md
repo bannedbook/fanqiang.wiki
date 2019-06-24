@@ -11,7 +11,8 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<li><strong>2019年6月10日公告：</strong>更新trojan和v2ray，增加抗封锁性，请下载最新版使用。</li>
+<p><strong>2019年6月14日公告</strong>云端更新SSR版配置信息</p>
+<p><strong>2019年6月10日公告：</strong>更新trojan和v2ray，增加抗封锁性，请下载最新版使用。</p>
 <p><strong>2019年6月7日公告：</strong>云端更新SSR版、Brook版配置信息,请到相应的ip_Update目录执行更新。</p>
 <p><b>2019年5月27日公告：</b>增加Trojan翻墙，请下载新版。</p>
 <p><b>2019年4月19日公告：</b>增加Brook翻墙，请下载新版。</p>
