@@ -11,6 +11,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
+<li><strong>2019年6月27日更新：</strong>增加Goflyway翻墙，以及若干更新，请下载更新。</li>
 <p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
 <p><strong>2019年6月10日公告：</strong>更新trojan和v2ray，增加抗封锁性，请下载最新版使用。</p>
 <p><strong>2019年6月7日公告：</strong>云端更新SSR版、Brook版配置信息,请到相应的ip_Update目录执行更新。</p>
@@ -23,7 +24,7 @@
 <p><strong>关于ipv6版</strong>：如果你的电脑系统运行开启ipv6.bat文件无法成功开启ipv6，或者开启ipv6后不稳定，多半是开启ipv6.bat文件默认的teredo服务器在你所在地区被封的原因造成的，可以按照使用说明文档或<a href="https://github.com/Alvin9999/new-pac/wiki/ipv6%E5%BC%80%E5%90%AF%E6%96%B9%E6%B3%95">最新的ipv6开启方法</a>手动替换开启ipv6.bat文件里面的teredo服务器地址，再重新运行它。</p>
 <li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，完善开启ipv6脚本，被墙网站列表更新,需要的网友可下载新版。</li>
 <li><strong>2018年3月19日更新：</strong>修复PAC翻墙，请参照ipv6-Agent的使用说明开启ipv6后使用，无需重新下载。</li>
-<li><strong>2018年3月14日更新：</strong>升级到最新版chrome浏览器，增加psiphon翻墙方法，欢迎下载使用。</li>
+
 <br><br>
 如果你将Agent0版更新到最新的ip，但仍然用不了，浏览器提示"error": "read udp: closing session in order to recreate it with a new version"，说明这种翻墙方式已失效，请更换其它类型的软件。</li>
 
