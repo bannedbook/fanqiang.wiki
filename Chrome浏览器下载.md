@@ -24,3 +24,5 @@
 <ul>
 <li>为了不侮辱大家的智商，安装Chrome就不详解了，一路“确定”就ok了</li>
 </ul>
+
+本页面短网址：https://git.io/dchrome
