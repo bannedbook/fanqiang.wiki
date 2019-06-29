@@ -10,6 +10,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<li><strong>2019年6月29日更新：</strong>升级Trojan至1.12.3，提高软件的流畅性，请下载更新。</li>
 <li><strong>2019年6月27日更新：</strong>若干更新，欢迎下载新版。</li>
 <p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
 <p><strong>2019年6月7日公告：</strong>云端更新SSR版、Brook版配置信息,请到相应的ip_Update目录执行更新。</p>
