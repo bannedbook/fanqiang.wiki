@@ -11,7 +11,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<li><strong>2019年6月29日更新：</strong>增加Goflyway翻墙，升级Trojan至1.12.3，提高软件的流畅性。</li>
+<li><strong>2019年6月29日更新：</strong>升级Trojan至1.12.3，提高软件的流畅性，请下载更新。</li>
 <li><strong>2019年6月27日更新：</strong>增加Goflyway翻墙，以及若干更新，请下载更新。</li>
 <p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
 <p><strong>2019年6月10日公告：</strong>更新trojan和v2ray，增加抗封锁性，请下载最新版使用。</p>
