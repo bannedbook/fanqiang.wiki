@@ -1,8 +1,8 @@
 <h1>苹果iPhone、ios翻墙方法</h1>
 
 <ul class="task-list">
-<li> 特别推出，iOS (iPhone/iPad) pac 翻墙,请点击下面的链接： 
-
+特别推出，iOS (iPhone/iPad) pac 翻墙,请点击下面的链接
+http://ip1.qqapp.cf/1/
 https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6
 
 </ul>
