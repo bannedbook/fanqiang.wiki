@@ -10,6 +10,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
+<li><strong>2019年8月18日更新：</strong>云端更新了Goflyway版、Trojan版、Brook版、v2ray版、SSR版配置信息，按照使用说明,进入相应目录的ip_Update文件夹运行ip更新。</li>
 <li><strong>2019年7月2日更新：</strong>升级Trojan，提高软件的流畅性，请下载更新。</li>
 <li><strong>2019年6月27日更新：</strong>若干更新，欢迎下载新版。</li>
 <p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
@@ -21,9 +22,6 @@
 <p><strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
 <p><b>2018年6月21日公告：</b>agent0已被封锁，建议使用Agent3、蓝灯、v2ray、psiphon3、IPV6等通道</p>
 <li><strong>2018年4月3日更新：</strong>增加v2ray翻墙方式，完善开启ipv6脚本，被墙网站列表更新,需要的网友可下载新版。</li>
-<li><strong>2018年3月19日更新：</strong>修复PAC翻墙，请参照ipv6-Agent的使用说明开启ipv6后使用，无需重新下载。</li>
-<li><strong>2018年3月15日更新：</strong>增加2种IPV6翻墙方式，以及psiphon翻墙方法，欢迎下载使用。</li>
-
 
 <strong>重要通告：</strong>
 <ul class="task-list">
