@@ -30,12 +30,7 @@
 <li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），<strong>解压目标路径中不要包含中文或空格</strong></li>
 <li>第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题</li>
 <li><b>视频下载</b>：Agent0、ipv6-Agent1无法下载超过32M的文件。</li>
-</ul>
-
-<strong>更新云端配置方法：</strong>如果Agent0、Agent2、Agent3、ipv6-Agent0、ipv6-Agent1 不好用，可进入相应目录的ip_Update文件夹运行 ip更新 试试看。Agent1和Agent4自动扫描IP无须手工更新。<br>
-
 <li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Chrome浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
-<li><strong>2017年5月19日</strong> 更新goagent，解决部分id失效问题。为了保证本翻墙包持续可用，协助新手一键翻墙，请大家<a href="https://github.com/bannedbook/fanqiang/blob/master/DonateAppid.md">捐献appid<a/></li>
 <li>内存低于2G的电脑建议用<a target="_blank"  href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐版（这里）</a>。</li>
 <li>
 <strong>安全提醒：</strong>最好别用360、QQ电脑管家等国内公司的软件，它搜集用户的上网行为，你访问哪个国外网站它都记录了，这就等于是窃取你的隐私，这些隐私暴露给它们对你一点好处也没有。我真的不是吓唬你。而且360这样的软件还会在你访问国外一些网站的时候进行拦截，QQ电脑管家有时还会直接删除本软件的主程序，很多反馈来的问题都是此类软件造成的。所以我建议你还是卸载国内公司的安全防护类软件，改用国外公司的吧。</li>
