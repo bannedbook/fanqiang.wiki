@@ -8,5 +8,5 @@
 </ul>
 
 <h2>
-本页短网址：https://git.io/ifq
+本页短网址：https://git.io/macfq
 </h2>
