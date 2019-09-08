@@ -11,8 +11,7 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<li><strong>2019年8月30日</strong> 云端更新v2ray版配置信息，按照使用说明,进入相应目录的ip_Update文件夹运行ip更新。</li>
-<li><strong>2019年8月18日更新：</strong>云端更新了Goflyway版、Trojan版、Brook版、v2ray版、SSR版配置信息，按照使用说明,进入相应目录的ip_Update文件夹运行ip更新。如果你更新ip后还是无法使用，请关闭防火墙、杀毒软件、安全卫士，删掉文件夹，重新解压后再更新ip试试看。</li>
+<li><strong>2019年9月7日</strong> 云端更新trojan版配置信息；2019年8月30日云端更新v2ray版配置信息；2019年8月18日云端更新Brook版、v2ray版、SSR版配置信息；2019年8月17日云端更新trojan版、Goflyway版配置信息。如果你更新ip后还是无法使用，请关闭防火墙、杀毒软件、安全卫士，删掉文件夹，重新解压后再更新ip试试看。</li>
 <li><strong>2019年7月2日更新：</strong>升级Trojan，提高软件的流畅性，请下载更新。</li>
 <li><strong>2019年6月27日更新：</strong>增加Goflyway翻墙，以及若干更新，请下载更新。</li>
 <p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
