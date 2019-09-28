@@ -10,7 +10,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
 <h3>更新日志：</h3>
-<li>2019年9月24日云端更新Goflyway版和Brook版配置信息，2019年9月21日云端更新v2ray版配置信息；2019年9月16日云端更新trojan版、SSR版配置信息；请到相应的ip_Update目录执行更新。</li>
+<li><strong>2019年9月27日</strong>云端更新v2ray版配置信息，抗封锁性明显增强；2019年9月24日云端更新Goflyway版和Brook版配置信息，2019年9月21日云端更新v2ray版配置信息；2019年9月16日云端更新trojan版、SSR版配置信息；请到相应的ip_Update目录执行更新。</li>
 <li><strong>2019年9月7日</strong> 云端更新trojan版配置信息；2019年8月30日云端更新v2ray版配置信息；2019年8月18日云端更新Brook版、v2ray版、SSR版配置信息；2019年8月17日云端更新trojan版、Goflyway版配置信息。如果你更新ip后还是无法使用，请关闭防火墙、杀毒软件、安全卫士，删掉文件夹，重新解压后再更新ip试试看。</li>
 <li><strong>2019年7月2日更新：</strong>升级Trojan，提高软件的流畅性，请下载更新。</li>
 <li><strong>2019年6月27日更新：</strong>若干更新，欢迎下载新版。</li>
