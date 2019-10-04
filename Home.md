@@ -50,8 +50,7 @@
       <strong><a href="https://git.io/fgma" target="_blank">最新自由门安卓版</a></strong> 
     </li> 
 
- <li><strong><a href="https://raw.githubusercontent.com/opipe/Up/master/Tools/oGate.apk" target="_blank">网门安卓版</a></strong>      
-    </li> 
+ 
 <li><b>安卓版 iNTD TV：</b>
       发封电子邮件给 intd.1234@gmail.com，主题为1234 (目前无法发送到QQ邮箱)。几分钟后即可收到安卓版 iNTD TV。
 注：iNTD TV只能用于Android 3.0以上操作系统，在Android 2.X 操作系统系统上可能不能正常运行。
