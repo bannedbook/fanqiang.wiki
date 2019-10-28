@@ -54,6 +54,4 @@ iOS：目前大陆App Store商店很多SS/SSR软件都被下架了，我们需�
 
 [其它翻墙方法](https://github.com/Alvin9999/new-pac/wiki/)
 
-***
-
-有问题可以发邮件至海外邮箱kebi2014@gmail.com
+关于免费账号问题可以发邮件至海外邮箱kebi2014@gmail.com
