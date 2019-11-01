@@ -44,7 +44,7 @@
 <h3>ChromeGo下载地址</h3> 
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/chromego" target="_blank">下载1</a> </li>
+<li><a href="https://github.com/killgcd/chromego" target="_blank">下载1</a>、 <a href="http://45.32.39.221/ChromeGo.7z" target="_blank">下载2</a></li>
 </ul>
 </blockquote>
 下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>
