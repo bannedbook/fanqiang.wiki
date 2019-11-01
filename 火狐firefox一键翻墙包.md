@@ -52,7 +52,7 @@
 <a name="firefoxfq-down"></a>
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">下载1</a>
+<li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">下载1</a>、<a href="http://45.32.39.221/FirefoxFQ.7z" target="_blank">下载2</a>
 </li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
