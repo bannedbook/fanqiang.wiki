@@ -1,5 +1,6 @@
 <h1><a href="#fanqiangsoft">电脑翻墙软件</a>、<a href="#androidfq">安卓手机翻墙</a>、<a href="#allsoft">所有软件下载</a></h1> 
-
+<b>推荐：</b><br>
+<a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
