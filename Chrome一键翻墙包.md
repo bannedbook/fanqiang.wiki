@@ -8,7 +8,8 @@
 <a href="#chromego-down">Chrome一键翻墙包下载</a>、<a href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐一键翻墙包</a>、
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
-
+<b>推荐：</b><br>
+<a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志</h3>
 <ul class="task-list">
 <li><strong>2019年10月31日公告：</strong>云端更新trojan版和brook版配置信息；2019年10月28日发布新软Lightsocks版，云端更新brook版配置信息；2019年10月26日云端更新trojan版配置信息；2019年10月22日云端更新SSR版、trojan版配置信息；2019年10月14日云端更新SSR版配置信息；2019年10月11日云端更新v2ray版配置信息；2019年10月10日云端更新goflyway版配置信息；2019年10月9日云端更新trojan版配置信息；2019年10月7日云端更新brook版配置信息；请到相应的ip_Update目录执行更新。</li>
