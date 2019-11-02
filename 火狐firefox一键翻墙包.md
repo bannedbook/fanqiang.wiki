@@ -9,6 +9,8 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>、
 <a href="https://github.com/bannedbook/fanqiang/wiki#fanqiangsoft">电脑翻墙软件</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#androidfq">安卓手机翻墙</a>、<a href="https://github.com/bannedbook/fanqiang/wiki#allsoft">所有软件下载</a>
 </div>
+<b>推荐：</b><br>
+<a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志：</h3>
 <li>2019年10月14日云端更新SSR版配置信息；2019年10月11日云端更新v2ray版配置信息；2019年10月10日云端更新goflyway版配置信息；2019年10月9日云端更新trojan版配置信息；2019年10月7日云端更新brook版配置信息；请到相应的ip_Update目录执行更新。</li>
 <li><strong>2019年9月7日</strong> 云端更新trojan版配置信息；2019年8月30日云端更新v2ray版配置信息；2019年8月18日云端更新Brook版、v2ray版、SSR版配置信息；2019年8月17日云端更新trojan版、Goflyway版配置信息。如果你更新ip后还是无法使用，请关闭防火墙、杀毒软件、安全卫士，删掉文件夹，重新解压后再更新ip试试看。</li>
