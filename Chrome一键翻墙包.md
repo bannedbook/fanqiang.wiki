@@ -12,6 +12,7 @@
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志</h3>
 <ul class="task-list">
+<li><strong>2019年11月15日公告</strong>：云端更新v2ray版配置信息。</li>
 <li><strong>2019年11月14日公告</strong>：云端更新goflyway版配置信息。</li>
 <li><strong>2019年11月12日公告</strong>：云端更新trojan版配置信息。</li>
 <li><strong>2019年11月1日发布新版</strong>，新版的启动脚本集成了更新ip功能，可在启动时选择更新ip或跳过；请下载新版。</li>
