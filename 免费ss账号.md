@@ -18,6 +18,8 @@ google.com(谷歌；搜索类） dongtaiwang.com(动态网；新闻及网址导�
 
 [自建brook服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAbrook%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （图文教程，很详细，适合新手）
 
+[自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （防封高阶篇）
+
 VPS推荐：
 
 [Vultr](https://www.vultr.com/?ref=7777564-4F) （vultr2019年1月的活动，新用户赠送50美元，有效期1个月。vultr全球15个服务器位置可选，KVM框架。支持支付宝和paypal付款。）
