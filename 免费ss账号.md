@@ -38,7 +38,7 @@ VPS推荐：
 
 
 
-**洛杉矶1**：38.131.99.251      端口:6666          密码: bannedbook.org
+**洛杉矶1**：38.131.99.251      端口:6666          密码: dongtaiwang.com
 
 加密方式: aes-256-cfb          协议:origin         混淆:plain
 
