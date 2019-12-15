@@ -47,7 +47,7 @@ VPS推荐：
 
 加密方式: aes-256-cfb          协议:origin         混淆:plain
 
-**如果你觉得免费账号速度不能满足自己的需求，同时也不想自己搭建服务器，那么你可以考虑搬瓦工官方付费ss服务-[Just My Socks](https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg)。要想保证自己未来100%能翻墙上网，最好掌握搭建翻墙服务器技能，同时也可以多备用不同的翻墙工具或者付费账号，以备不时之需。**
+**如果你觉得免费账号速度不能满足自己的需求，同时也不想自己搭建服务器，那么你可以考虑搬瓦工官方付费ss服务-[Just My Socks](https://github.com/killgcd/justmysocks/blob/master/README.md)。要想保证自己未来100%能翻墙上网，最好掌握搭建翻墙服务器技能，同时也可以多备用不同的翻墙工具或者付费账号，以备不时之需。**
 
 ***
 
@@ -62,6 +62,6 @@ Mac SSR客户端 [下载地址](https://github.com/shadowsocksr-backup/Shadowsoc
 
 [Linux客户端一键安装配置使用脚本](https://github.com/the0demiurge/CharlesScripts/blob/master/charles/bin/ssr) (使用方法见注释)
 
-安卓SSR客户端 [下载地址](https://github.com/shadowsocksr-backup/shadowsocksr-android/releases/download/3.4.0.8/shadowsocksr-release.apk) 
+安卓SSR客户端(推荐SpeedUp.VPN) [下载地址](https://git.io/afq) 
 
 iOS：目前大陆App Store商店很多SS/SSR软件都被下架了，我们需要美区的ID，然后到美区的商店就可以自由下载软件了。关于美区ID的申请方法网上有很多，可以自己搜一下。如果不想自己注册，可以去淘宝购买或者网上找别人共享的ID。SS/SSR软件有很多，比如：Potatso Lite、Potatso、wingy等。或者用爱思助手PC端安装Shadowrocket的ipa文件，[Shadowrocket IPA文件下载及教程地址](https://github.com/gfw-breaker/guides/wiki/iPhone%E4%BD%BF%E7%94%A8Shadowsocks%E7%BF%BB%E5%A2%99)。
