@@ -32,7 +32,9 @@
 <a name="androidfq"></a><h2>安卓手机翻墙</h2>短网址:https://x.co/fqiang
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-
+ <li>
+      <strong><a href="https://github.com/bannedbook/SpeedUp.VPN" class="wiki-page-link">SpeedUp VPN</a></strong> 
+    </li>
  <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">推荐：动网翻墙新闻APP</a></strong> 
     </li>
