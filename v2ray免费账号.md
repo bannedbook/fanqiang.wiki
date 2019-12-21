@@ -30,7 +30,7 @@ VPS推荐：
 
 V2Ray跟Shadowsocks有什么区别？Shadowsocks 只是一个简单的代理工具，而 V2Ray 定位为一个平台，任何开发者都可以利用 V2Ray 提供的模块开发出新的代理软件。简单来说，Shadowsocks 功能单一，V2Ray 功能强大。相对来说，V2Ray 有以下优势：更完善的协议: V2Ray 使用了新的自行研发的 VMess 协议，改正了 Shadowsocks 一些已有的缺点，更难被墙检测到；更强大的性能: 网络性能更好；更丰富的功能：mKCP、动态端口、路由功能、传出代理、数据包伪装、WebSocket 协议、Mux。
 
-### === 推荐免费翻墙软件（内置免费高速Goflyway服务器），长期更新
+### === 推荐免费翻墙软件（内置免费高速V2ray服务器），长期更新
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、Goflyway、SSR在内的N种翻墙软件及免费高速服务器；如果您使用安卓系统，推荐直接下载我们免费提供的[安卓SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（兼容SSR/SS协议，内置免费高速SSR服务器）。
 
