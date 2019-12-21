@@ -30,7 +30,7 @@ VPS推荐：
 
 免费账号用的人多，所以有速度限制，如果想高速翻墙上网、学习翻墙技能，可以按照上面的教程自己搭建服务器。禁止使用账号进行BT下载！BT下载会导致服务器被投诉而被封！单个用户限速100～150kb/s。以下账号SSR客户端和SS客户端都能使用。
 
-### === 推荐免费告诉翻墙软件（内置免费SSR服务器），长期更新
+### === 推荐免费翻墙软件（内置免费高速SSR服务器），长期更新
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括SSR、V2ray在内的N种翻墙软件，免费不限速；如果您使用安卓系统，推荐直接下载我们免费提供的[安卓SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（兼容SSR/SS协议，内置免费高速SSR服务器）。
 
