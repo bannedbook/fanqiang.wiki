@@ -32,7 +32,7 @@
 <a name="androidfq"></a><h2>安卓手机翻墙</h2>短网址:https://x.co/fqiang
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
- <li><strong><a href="https://github.com/bannedbook/SpeedUp.VPN/blob/master/README.md" class="wiki-page-link">SpeedUp VPN</a></strong><br>
+ <li><strong>SpeedUp VPN</strong><br>
 Android版SpeedUp VPN，基于ShadowsocksRb，兼容ShadowsocksR(SSR)和Shadowsocks协议（不支持aead加密和simple_obfs），内置免费SSR服务器。 如果您对内置SSR VPN服务器不满意，则可以自行添加或导入自己的ShadowsocksR(SSR)或Shadowsocks服务器使用。<ul class="task-list"><li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=free.ssr.proxy.SpeedUp.VPN">SpeedUp VPN</a></li>
 <li>Github下载：<a href="https://github.com/bannedbook/SpeedUp.VPN/releases">SpeedUp VPN</a></li>
 <li>网盘下载：<a href="http://45.32.39.221/SpeedUp.VPN.apk">SpeedUp VPN</a></li>
