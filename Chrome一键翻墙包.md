@@ -33,9 +33,7 @@
 <h3>重要通告：</h3>
 <ul class="task-list">
 <li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），<strong>解压目标路径中不要包含中文或空格</strong></li>
-<li>第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题</li>
-<li><b>视频下载</b>：Agent0、ipv6-Agent1无法下载超过32M的文件。</li>
-<li><strong>2017年8月18日</strong> 更新Agent、Agent2、蓝灯以及Chrome浏览器到最新版。同时增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
+<li><strong>2017年8月18日</strong> 增加Firefly翻墙，因可能部分杀毒软件总报这个软件，所以目前采取的方法是第一次使用时自动下载，并没有打包在包里（大家自己把握这个软件）。</li>
 <li>内存低于2G的电脑建议用<a target="_blank"  href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐版（这里）</a>。</li>
 <li>
 <strong>安全提醒：</strong>最好别用360、QQ电脑管家等国内公司的软件，它搜集用户的上网行为，你访问哪个国外网站它都记录了，这就等于是窃取你的隐私，这些隐私暴露给它们对你一点好处也没有。我真的不是吓唬你。而且360这样的软件还会在你访问国外一些网站的时候进行拦截，QQ电脑管家有时还会直接删除本软件的主程序，很多反馈来的问题都是此类软件造成的。所以我建议你还是卸载国内公司的安全防护类软件，改用国外公司的吧。</li>
@@ -71,33 +69,5 @@
 </ul>
 </blockquote>
 
-<h4>注意事项：</h4>
-<ul class="task-list">
-	<li>需要<strong>以管理员身份运行</strong>  GoAgent翻墙.cmd  才可以自动导入goagnt证书，如果没有导入证书，那么在访问YouTube、Facebook等https开头网址时就会出现SSL错误，如果是因为证书没有自动导入，那么你也可以手动导入证书。方法：<a href="http://goo.gl/SXaoej">http://goo.gl/SXaoej</a></li>
-</ul>
-<h4>GoAgent常见问题：</h4>
-<ol class="task-list">
-	<li>访问https开头的网址出现SSL错误，解决方法：<a href="http://goo.gl/SXaoej">http://goo.gl/SXaoej</a>
-</li>
-<li>
-<strong>Over Quota、Hosts DenyURL 或 /_gh/ was not found或者只能访问谷歌 </strong>
-
-<ul>
-<li>1）网页上显示“Over Quota”，说明你用的版本当天的流量已用光，你可以等到北京时间下午四点流量重置后再用；或者依照“<a href="https://github.com/bannedbook/fanqiang/wiki/GoAgent-v3.2.3---%E8%87%AA%E5%BB%BA%E7%BF%BB%E5%A2%99%E6%9C%8D%E5%8A%A1%E5%99%A8">GoAgent自建流量教程</a>”来创建自己的流量，建议有一点电脑基础的朋友自建流量。</li>
-<li>2）网页上显示“Hosts Deny”的网站本软件现在不支持。你可以通过自建流量来解决这个问题。
-</li>
-<li>3）网页上显示“Error: Not Found-The requested URL /_gh/ was not found on this server.”说明当前使用的appid可能失效了。你也可以通过自建流量来解决这个问题。
-</li>
-<li>4）只能访问谷歌，不能访问其他网址,说明当前使用的appid流量可能暂且用尽。你也可以通过自建流量来解决这个问题。
-</li>
-
-</ul>
-</li>
-
-<li>
-<B>扫描和更新IP</B><BR>
-虽然这个翻墙包都已携带4种翻墙软件，其中2个版本的GoAgent都会每日自动更新IP，大多数网友都可以利用来成功翻墙。但大陆网络环境错综复杂，个别网友反馈GoAgent翻墙不太稳定甚至无法翻墙，因此向大家介绍<a href="https://github.com/bannedbook/fanqiang/wiki/GoAgent%E6%89%AB%E6%8F%8Fip%E6%95%99%E7%A8%8B" target="_blank">GoAgent扫描IP教程</a>。让对电脑有一定基础的使用者可以自己扫描和更新IP，从而在自己的网络环境更加快速的翻墙，没有电脑基础的朋友，如果你有耐心，严格按照教程的步骤操作，也是可以成功的。
-</li>
-</ol>
 <h2>本页面短网址：https://bit.ly/ChromeGo    https://git.io/fanqiang    https://x.co/chromefq</h2>
 </div>
