@@ -40,11 +40,10 @@
 Google Play下载：<a href="https://play.google.com/store/apps/details?id=free.ssr.proxy.SpeedUp.VPN">SpeedUp VPN</a> 
 </li>
 <li>Github下载：<a href="https://github.com/bannedbook/SpeedUp.VPN/releases">SpeedUp VPN</a></li>
-<li>网盘下载：<a href="http://45.32.39.221/0.SpeedUp.VPN-v1.0.0.apk">SpeedUp VPN</a></li>
+<li>网盘下载：<a href="http://45.32.39.221/SpeedUp.VPN.apk">SpeedUp VPN</a></li>
 </ul>
 </p>
- <li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">推荐：动网翻墙新闻APP</a></strong> 
+ <li><strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">推荐：动网翻墙新闻APP</a></strong> 
     </li>
  <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E7%A6%81%E9%97%BB%E7%BD%91%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E6%96%B0%E9%97%BBAPP" class="wiki-page-link">禁闻网安卓翻墙新闻APP</a></strong>
