@@ -34,7 +34,15 @@
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
  <li>
       <strong><a href="https://github.com/bannedbook/SpeedUp.VPN/blob/master/README.md" class="wiki-page-link">SpeedUp VPN</a></strong> </li>
-<p>Android版SpeedUp VPN，基于ShadowsocksRb，兼容ShadowsocksR(SSR)协议，内置免费SSR服务器。 如果您对内置SSR VPN服务器不满意，则可以自行添加或导入任何ShadowsocksR(SSR)服务器使用。</p>
+<p>Android版SpeedUp VPN，基于ShadowsocksRb，兼容ShadowsocksR(SSR)协议，内置免费SSR服务器。 如果您对内置SSR VPN服务器不满意，则可以自行添加或导入任何ShadowsocksR(SSR)服务器使用。
+<ul class="task-list">
+<li>
+Google Play下载：<a href="https://play.google.com/store/apps/details?id=free.ssr.proxy.SpeedUp.VPN">SpeedUp VPN</a> 
+</li>
+<li>Github下载：<a href="https://github.com/bannedbook/SpeedUp.VPN/releases">SpeedUp VPN</a></li>
+<li>网盘下载：<a href="http://45.32.39.221/0.SpeedUp.VPN-v1.0.0.apk">SpeedUp VPN</a></li>
+</ul>
+</p>
  <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">推荐：动网翻墙新闻APP</a></strong> 
     </li>
