@@ -25,7 +25,9 @@
 <li>
       <strong><a href="/bannedbook/fanqiang/wiki/TorBrowser%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">TorBrowser一键翻墙包</a></strong> 
     </li>
-
+<li>
+      <strong><a href="https://black-meadow-cad2.fqb.workers.dev/" class="wiki-page-link">高度在线翻墙代理，无需任何软件</a></strong> 
+    </li>
   </ul>
 </div>
 
