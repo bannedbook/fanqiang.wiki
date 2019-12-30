@@ -31,41 +31,7 @@
   </ul>
 </div>
 
-<a name="androidfq"></a><h2>安卓手机翻墙</h2>短网址:https://x.co/fqiang
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
- <li><strong>SpeedUp VPN</strong><br>
-Android版SpeedUp VPN，基于ShadowsocksRb，兼容ShadowsocksR(SSR)和Shadowsocks协议（不支持aead加密和simple_obfs），内置免费SSR服务器。 如果您对内置SSR VPN服务器不满意，则可以自行添加或导入自己的ShadowsocksR(SSR)或Shadowsocks服务器使用。<ul class="task-list"><li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=free.ssr.proxy.SpeedUp.VPN">SpeedUp VPN</a></li>
-<li>Github下载：<a href="https://github.com/bannedbook/SpeedUp.VPN/releases">SpeedUp VPN</a></li>
-<li>网盘下载：<a href="http://45.32.39.221/SpeedUp.VPN.apk">SpeedUp VPN</a></li>
-</ul></li>
- <li><strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%8A%A8%E6%80%81%E7%BD%91%E6%96%B0%E9%97%BB-%E5%8A%A8%E6%80%81%E7%BD%91%E7%BF%BB%E5%A2%99-%E5%AE%89%E5%8D%93%E5%BA%94%E7%94%A8" class="wiki-page-link">推荐：动网翻墙新闻APP</a></strong> 
-    </li>
- <li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E7%A6%81%E9%97%BB%E7%BD%91%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E6%96%B0%E9%97%BBAPP" class="wiki-page-link">禁闻网安卓翻墙新闻APP</a></strong>
-    </li>   
-    
-
-     
-
-
- <li>
-      <strong><a href="https://s3.amazonaws.com/wujie/um.apk" target="_blank">最新无界一点通</a></strong>
-    </li> 
- <li>
-      <strong><a href="https://git.io/fgma" target="_blank">最新自由门安卓版</a></strong> 
-    </li> 
-
- 
-<li><b>安卓版 iNTD TV：</b>
-      发封电子邮件给 intd.1234@gmail.com，主题为1234 (目前无法发送到QQ邮箱)。几分钟后即可收到安卓版 iNTD TV。
-注：iNTD TV只能用于Android 3.0以上操作系统，在Android 2.X 操作系统系统上可能不能正常运行。
-
-</li>
-  </ul>
-</div>
-
-
+<a name="androidfq"></a><h2><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6" >安卓手机翻墙</a></h2>短网址:https://x.co/fqiang
 <a name="allsoft"></a><h2>所有软件下载</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
