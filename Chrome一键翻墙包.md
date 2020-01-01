@@ -45,7 +45,7 @@
 <ul class="task-list">
 <li>全新推出BT Sync（RESILIO SYNC）下载，非常好用方便，永久自动同步，我们发布新版翻墙软件后，您会自动获得同步更新。BT Sync同步密钥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ，<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync（RESILIO SYNC）-下载神器，P2P同步利器和分布式网盘</a></li>
 </ul>
-
+<h1>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a></h1>
 <a name="chromego-down"></a>
 <h3>ChromeGo下载地址</h3> 
 <blockquote>
@@ -53,7 +53,7 @@
 <li><a href="https://github.com/killgcd/chromego" target="_blank">下载1</a>、 <a href="http://45.32.39.221/ChromeGo.7z" target="_blank">下载2</a></li>
 </ul>
 </blockquote>
-下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>
+<h1>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a></h1>
 <h3>
 (如果已安装Chrome，但是仍然出现 “Windows找不到文件chrome.exe”，请看这里<a class="issue-link js-issue-link tooltipped tooltipped-ne" data-error-text="Failed to load issue title" data-id="267866303" data-permission-text="Issue title is private" href="https://github.com/bannedbook/fanqiang/issues/178" aria-label="#178, 系统一直提示windows找不到chrome.exe">#178</a>)。</h3>
 
