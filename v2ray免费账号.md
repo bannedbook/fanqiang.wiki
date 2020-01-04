@@ -45,7 +45,7 @@ V2Ray跟Shadowsocks有什么区别？Shadowsocks 只是一个简单的代理工�
 
       Address(地址): 216.244.76.219
 
-      Port（端口）: 12345
+      Port（端口）: 54321
 
       UUID（用户id）: 3cf35a68-ea46-11e9-9cab-003048d37a3c
 
@@ -57,25 +57,27 @@ V2Ray跟Shadowsocks有什么区别？Shadowsocks 只是一个简单的代理工�
 
       提醒：没有的参数不要填即可。
 
+
 **V2ray账号2:**
 
-      Address(地址): www.free6666.net
+     Address(地址): www.free6666.net
 
-      Port（端口）: 443
+     Port（端口）: 443
 
-      UUID（用户id）: 1382eedb-da7e-4f4f-87d4-29ad00e8187b
+     UUID（用户id）: 1382eedb-da7e-4f4f-87d4-29ad00e8187b
 
-      alterId（额外ID）: 64
+     alterId（额外ID）: 64
 
-      security（加密方式）: auto
+     security（加密方式）: auto
 
-      network（传输协议）: ws
+     network（传输协议）: ws
 
-      headerType（伪装类型）: none
+     headerType（伪装类型）: none
 
-      path（路径）: /18425739/
+     path（路径）: /18425739/
 
-      streamSecurity（底层传输安全）: tls
+     streamSecurity（底层传输安全）: tls
+
 
 
 ***
