@@ -13,6 +13,7 @@
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志</h3>
 <ul class="task-list">
+<li><strong>2020年1月12日公告</strong>：云端更新Brook和Goflyway配置信息。</li>
 <li><strong>2019年12月21日公告</strong>：更新ip时，如果ip-1文件无法成功更新ip的话，请运行ip-2来更新ip。云端更新v2ray版配置信息。</li>
 <li><strong>2019年12月20日公告</strong>：云端更新trojan版配置信息。</li>
 <li><strong>2019年11月22日公告</strong>：云端更新trojan版配置信息。</li>
