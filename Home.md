@@ -13,7 +13,7 @@
     </li>  
 
 <li>
-      <strong><a href="https://black-meadow-cad2.fqb.workers.dev/" class="wiki-page-link">高速在线翻墙代理，无需任何软件</a></strong> 
+      <strong><a href="https://lihi1.com/p2dGu" class="wiki-page-link">高速在线翻墙代理，无需任何软件</a></strong> 
     </li>
   
  <li>
