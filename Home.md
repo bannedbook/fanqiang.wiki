@@ -13,7 +13,7 @@
     </li>  
 
 <li>
-      <strong><a href="https://lihi1.com/p2dGu" class="wiki-page-link">禁闻一键翻墙</a></strong> 
+      <strong><a href="https://lihi.cc/p0kRT" class="wiki-page-link">禁闻一键翻墙</a></strong> 
     </li>
   
  <li>
