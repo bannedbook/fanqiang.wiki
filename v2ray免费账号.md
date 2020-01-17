@@ -94,7 +94,7 @@ Mac客户端[v2rayX（第三方开发）](https://github.com/insisttech/v2rayX-c
 
 Linux客户端[Qv2ray](https://github.com/lhy0403/Qv2ray/releases) 或 [v2ray](https://github.com/v2ray/v2ray-core/releases)
 
-安卓客户端[v2rayNG](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#v2vpn)
+安卓客户端[v2ray VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#v2vpn)
 
 iOS客户端kitsunebi或Kitsunebi Lite
 
