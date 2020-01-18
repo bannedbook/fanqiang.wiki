@@ -13,7 +13,7 @@
     </li>  
 
 <li>
-      <strong><a href="https://lihi.cc/p0kRT" class="wiki-page-link">禁闻一键翻墙</a></strong> 
+      <strong><a href="https://lihi1.com/p2dGu" class="wiki-page-link">禁闻一键翻墙</a></strong> 
     </li>
   
  <li>
@@ -55,7 +55,7 @@ http后一定要跟s，如果微信里直接打不开，请先点击微信右上
 <h2>禁闻直连翻墙</h2><a name="to-juyuange"></a>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-<li><strong><a href="https://lihi.cc/SCn7g" class="wiki-page-link" target="_blank">禁闻直连</a></strong>
+<li><strong><a href="https://lihi1.com/p2dGu" class="wiki-page-link" target="_blank">禁闻直连</a></strong>
  <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">聚缘阁</a></strong>
     </li>
   </ul>
