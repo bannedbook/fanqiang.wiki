@@ -11,15 +11,13 @@
 <li>
       <strong><a href="/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">火狐firefox一键翻墙包</a></strong> 
     </li>  
-
-<li>
-      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/jww" class="wiki-page-link">禁闻一键翻墙</a></strong> 
-    </li>
   
  <li>
       <strong><a href="https://git.io/fgp" target="_blank">最新自由门PC版</a></strong> 
     </li> 
-
+<li>
+      <strong><a href="https://github.com/bannedbook/fanqiang/wiki/jww" class="wiki-page-link">禁闻翻墙</a></strong> 
+    </li>
 
  <li>
       <strong><a href="https://git.io/vEJlj" target="_blank">最新无界PC版</a></strong> 
