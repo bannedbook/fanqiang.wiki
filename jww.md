@@ -1,1 +1,2 @@
-[禁闻直连网址](https://shy-333-6688.fqb.workers.dev)
+禁闻直连网址
+[https://hello-math-168.fqb.workers.dev](https://hello-math-168.fqb.workers.dev)
