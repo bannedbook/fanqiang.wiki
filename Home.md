@@ -29,7 +29,6 @@
   </ul>
 </div>
 
-<a name="androidfq"></a><h2><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6" >安卓手机翻墙</a></h2>短网址:https://x.co/fqiang
 <a name="allsoft"></a><h2>所有软件下载</h2>
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
