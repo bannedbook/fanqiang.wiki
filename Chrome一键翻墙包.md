@@ -19,22 +19,7 @@
 <li><strong>2020年1月12日公告</strong>：云端更新SSR、V2ray配置信息。</li>
 <li><strong>2020年1月12日公告</strong>：云端更新Brook、Goflyway、Trojan配置信息。</li>
 <li><strong>2019年12月21日公告</strong>：更新ip时，如果ip-1文件无法成功更新ip的话，请运行ip-2来更新ip。云端更新v2ray版配置信息。</li>
-<li><strong>2019年12月20日公告</strong>：云端更新trojan版配置信息。</li>
-<li><strong>2019年11月22日公告</strong>：云端更新trojan版配置信息。</li>
-<li><strong>2019年11月20日公告</strong>：云端更新ssr版和brook版配置信息。</li>
-<li><strong>2019年11月15日公告</strong>：云端更新v2ray版配置信息。</li>
-<li><strong>2019年11月14日公告</strong>：云端更新goflyway版配置信息。</li>
-<li><strong>2019年11月12日公告</strong>：云端更新trojan版配置信息。</li>
 <li><strong>2019年11月1日发布新版</strong>，新版的启动脚本集成了更新ip功能，可在启动时选择更新ip或跳过；请下载新版。</li>
-<li><strong>2019年10月31日公告：</strong>云端更新trojan版和brook版配置信息；2019年10月28日发布新软Lightsocks版，云端更新brook版配置信息；2019年10月26日云端更新trojan版配置信息；2019年10月22日云端更新SSR版、trojan版配置信息；2019年10月14日云端更新SSR版配置信息；2019年10月11日云端更新v2ray版配置信息；2019年10月10日云端更新goflyway版配置信息；2019年10月9日云端更新trojan版配置信息；2019年10月7日云端更新brook版配置信息；请到相应的ip_Update目录执行更新。</li>
-<li><strong>2019年9月7日公告：</strong> 云端更新trojan版配置信息；2019年8月30日云端更新v2ray版配置信息；2019年8月18日云端更新Brook版、v2ray版、SSR版配置信息；2019年8月17日云端更新trojan版、Goflyway版配置信息。如果你更新ip后还是无法使用，请关闭防火墙、杀毒软件、安全卫士，删掉文件夹，重新解压后再更新ip试试看。</li>
-<li><strong>2019年7月2日更新：</strong>升级Trojan，提高软件的流畅性，请下载更新。</li>
-<li><strong>2019年6月27日更新：</strong>增加Goflyway翻墙，以及若干更新，请下载更新。</li>
-<p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
-<p><strong>2019年6月10日公告：</strong>更新trojan和v2ray，增加抗封锁性，请下载最新版使用。</p>
-<p><strong>2019年6月7日公告：</strong>云端更新SSR版、Brook版配置信息,请到相应的ip_Update目录执行更新。</p>
-<p><b>2019年5月27日公告：</b>增加Trojan翻墙，请下载新版。</p>
-<p><b>2019年4月19日公告：</b>增加Brook翻墙，请下载新版。</p>
 </ul>
 <h3>重要通告：</h3>
 <ul class="task-list">
