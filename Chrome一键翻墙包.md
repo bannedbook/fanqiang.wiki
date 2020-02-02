@@ -41,23 +41,12 @@
 <h3>ChromeGo下载地址</h3> 
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/chromego" target="_blank">下载1</a>、 <a href="http://45.32.39.221/ChromeGo.7z" target="_blank">下载2</a></li>
+<li><a href="https://github.com/killgcd/chromego" target="_blank">ChromeGo下载下载</a></li>
 </ul>
 </blockquote>
 <h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
 <h3>
 (如果已安装Chrome，但是仍然出现 “Windows找不到文件chrome.exe”，请看这里<a class="issue-link js-issue-link tooltipped tooltipped-ne" data-error-text="Failed to load issue title" data-id="267866303" data-permission-text="Issue title is private" href="https://github.com/bannedbook/fanqiang/issues/178" aria-label="#178, 系统一直提示windows找不到chrome.exe">#178</a>)。</h3>
-
-<h3>ChromeGo_SkyZip版</h3>SkyZip版 （适合win7、win8、win10系统）2018年1月3日第一次发布。
-<blockquote>
-<ul class="task-list">
-<li><a href="http://45.32.39.221/ChromeGo_SkyZip.7z" target="_blank">下载1</a> 
-</li>
-<li>
- <b>文件信息：</b>文件名：ChromeGo_SkyZip.7z ，文件大小：62,819,333 字节  MD5: aa8724c656920106ddaf7fc29ae8707c
-</li>
-</ul>
-</blockquote>
 
 <h2>本页面短网址：https://bit.ly/ChromeGo    https://git.io/fanqiang    https://x.co/chromefq</h2>
 </div>
