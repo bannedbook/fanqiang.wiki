@@ -64,30 +64,5 @@
 </ul>
 </blockquote>
 
-<h3>GoAgent常见问题：</h3>
-<ol class="task-list">
-	<li>访问https开头的网址出现SSL错误，解决方法：<a href="http://goo.gl/SXaoej">http://goo.gl/SXaoej</a>
-</li>
-<li>
-<strong>Over Quota、Hosts DenyURL 或 /_gh/ was not found 或者 只能访问谷歌</strong>
-
-<ul>
-<li>1）网页上显示“Over Quota”，说明你用的版本当天的流量已用光，你可以等到北京时间下午四点流量重置后再用；或者依照“<a href="https://github.com/bannedbook/fanqiang/wiki/GoAgent-v3.2.3---%E8%87%AA%E5%BB%BA%E7%BF%BB%E5%A2%99%E6%9C%8D%E5%8A%A1%E5%99%A8">GoAgent自建流量教程</a>”来创建自己的流量，建议有一点电脑基础的朋友自建流量。</li>
-<li>2）网页上显示“Hosts Deny”的网站本软件现在不支持。你可以通过自建流量来解决这个问题。
-</li>
-<li>3）网页上显示“Error: Not Found-The requested URL /_gh/ was not found on this server.”说明当前使用的appid可能失效了。你也可以通过自建流量来解决这个问题。
-</li>
-<li>4）只能访问谷歌，不能访问其他网址,说明当前使用的appid流量可能暂且用尽。你也可以通过自建流量来解决这个问题。
-</li>
-</ul>
-</li>
-
-<li>
-<B>扫描和更新IP</B><BR>
-虽然这个翻墙包都已携带4种翻墙软件，其中2个版本的GoAgent都会每日自动更新IP，大多数网友都可以利用来成功翻墙。但大陆网络环境错综复杂，个别网友反馈GoAgent翻墙不太稳定甚至无法翻墙，因此向大家介绍<a href="https://github.com/bannedbook/fanqiang/wiki/GoAgent%E6%89%AB%E6%8F%8Fip%E6%95%99%E7%A8%8B" target="_blank">GoAgent扫描IP教程</a>。让对电脑有一定基础的使用者可以自己扫描和更新IP，从而在自己的网络环境更加快速的翻墙，没有电脑基础的朋友，如果你有耐心，严格按照教程的步骤操作，也是可以成功的。
-</li>
-
-</ol>
-
 <h4>本页面短网址：https://bit.ly/firefoxgo   https://git.io/firefox    或   https://x.co/firefq</h4>
     </div>
