@@ -16,7 +16,7 @@
       <strong><a href="https://git.io/fgp" target="_blank">最新自由门PC版</a></strong> 
     </li> 
 <li>
-      <strong><a href="https://mbaiek3o.fqb.workers.dev/-----https://www.bannedbook.org/" class="wiki-page-link">禁闻翻墙</a></strong> 
+      <strong><a href="https://65rspc6h.fqb.workers.dev/-----https://www.bannedbook.org/" class="wiki-page-link">禁闻翻墙</a></strong> 
     </li>
 
  <li>
