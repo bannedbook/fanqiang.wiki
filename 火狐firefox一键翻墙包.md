@@ -43,9 +43,7 @@
 
 <li><strong>电脑上需要安装用于火狐的flash插件才可以播放网页视频。请及时更新flash插件，用于火狐的最新版flash插件官网下载地址：</strong> <a href="http://fpdownload.macromedia.com/pub/flashplayer/latest/help/install_flash_player.exe">http://fpdownload.macromedia.com/pub/flashplayer/latest/help/install_flash_player.exe</a></li>
 
-<li>将压缩包解压出来，解压路径中不要包含中文或空格，否则可能会出现运行火狐后闪退的情况，比如解压到桌面就有可能出现这个情况。本翻墙包包括GoAgent和蓝灯2个翻墙工具，哪个好用就用哪个。
-1、 双击运行GoAgent翻墙.bat（Win7以上系统需要右键点击GoAgent翻墙.bat，然后再点“以管理员身份运行”），就可以同时启动GoAgent和浏览器。代理软件GoAgent打开后是个黑色窗口，翻墙过程中不要关闭此黑色窗口，可以点托盘图标将其最小化。
-2、 双击运行蓝灯翻墙.bat就可以同时启动蓝灯和浏览器开始翻墙。
+<li>将压缩包解压出来，解压路径中不要包含中文或空格，否则可能会出现运行火狐后闪退的情况，比如解压到桌面就有可能出现这个情况。
 </li>
 </ul>
 
