@@ -53,12 +53,12 @@
 <a name="firefoxfq-down"></a>
 <blockquote>
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">下载1</a></a>
+<li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">FirefoxFQ下载1</a></a>
 </li>
+<li><a href="http://45.32.39.221/FirefoxFQ.7z" target="_blank">FirefoxFQ下载2</a></li>
 <li>
  <a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a>
 </li>
-<li><b>BT Sync下载</b>：全新推出BT Sync下载，非常好用方便，永久自动同步，我们发布新版翻墙软件后，您会自动获得同步更新。BT Sync同步密钥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ，<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync（RESILIO SYNC）-下载神器，P2P同步利器和分布式网盘</a></li>
 </ul>
 </blockquote>
 
