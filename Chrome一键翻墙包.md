@@ -1,7 +1,6 @@
 <div class="markdown-body">
 <h1>ChromeGo，Chrome一键翻墙包</h1>
 一个集成N多翻墙工具的电脑翻墙包。<br><br>
-<h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
 <p><strong>注意</strong>：软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与共匪金盾工程还有千丝万缕的关系!其实win10自带的defender就有杀毒的功能，如果还需要安全软件，可以用<a href="https://tiandixing.org/viewtopic.php?f=25&t=193535" rel="nofollow">推荐的杀毒软件</a>，免费的，而且不会干扰翻墙。</p>
 <strong>选择指南：</strong>Trojan、Brook、v2ray、SSR、WuJie、FreeGate、赛风、SkyZip,可以按照顺序依次尝试。由于国内网络环境不同、地区不同，封锁强度会不同，所以使用效果会有差别，有的地区几乎所有的软件都能使用，有的只能用几款，因此具体哪款软件适合你的网络环境，需要你自己来尝试。
 
@@ -12,7 +11,7 @@
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志</h3>
 <ul class="task-list">
-<li><strong>2020年2月11日公告</strong>：新增xx-net翻墙，请下载新版，或者<a href="http://45.32.39.221/xxjw.7z">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
+<li><strong>2020年2月11日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="http://45.32.39.221/xxjw.7z">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
 <li><strong>2020年2月1日公告</strong>：云端更新v2ray、SSR、brook、lightsocks配置信息。</li>
 <li><strong>2020年1月26日公告</strong>：云端更新v2ray配置信息。</li>
 <li><strong>2020年1月25日公告</strong>：云端更新SSR配置信息。</li>
