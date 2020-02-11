@@ -23,12 +23,6 @@
 <li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），<strong>解压目标路径中不要包含中文或空格</strong></li>
 <li>内存低于2G的电脑建议用<a target="_blank"  href="https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">火狐版（这里）</a>。</li>
 </ul>
-
-
-<h3>公告：</h3>
-<ul class="task-list">
-<li>全新推出BT Sync（RESILIO SYNC）下载，非常好用方便，永久自动同步，我们发布新版翻墙软件后，您会自动获得同步更新。BT Sync同步密钥: BG2G54AGRNPC5YXSTLQV5PNWL7ULYRIPC  ，<a target="_blank" href="https://github.com/bannedbook/fanqiang/blob/master/RESILIO-SYNC/readme.md">BT Sync（RESILIO SYNC）-下载神器，P2P同步利器和分布式网盘</a></li>
-</ul>
 <h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
 <a name="chromego-down"></a>
 <h3>ChromeGo下载地址</h3> 
