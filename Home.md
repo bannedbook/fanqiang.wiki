@@ -15,10 +15,6 @@
  <li>
       <strong><a href="https://git.io/fgp" target="_blank">最新自由门PC版</a></strong> 
     </li> 
-<li>
-      <strong><a href="https://xbo5oxbz.fqb.workers.dev/-----https://www.bannedbook.org/" class="wiki-page-link">禁闻翻墙</a></strong> 
-    </li>
-
  <li>
       <strong><a href="https://git.io/vEJlj" target="_blank">最新无界PC版</a></strong> 
     </li>
