@@ -51,7 +51,7 @@ YouTue视频推荐：[一个修行人对疫情的反思和避难之道](https://
 
 加密方式: RC4          协议:origin         混淆:plain
 
-**日本2**：45.32.42.19 端口:12345  密码: dongtaiwang.com
+**日本2**：45.32.42.19 端口:999  密码: dongtaiwang.com
 
 加密方式: RC4 协议:origin  混淆:plain
 
