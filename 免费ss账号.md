@@ -53,7 +53,7 @@ YouTue视频推荐：[一个修行人对疫情的反思和避难之道](https://
 
 **日本2**：45.32.42.19 端口:12345  密码: dongtaiwang.com
 
-加密方式: AES-256-CFB 协议:origin  混淆:plain
+加密方式: RC4 协议:origin  混淆:plain
 
 **如果你觉得免费账号速度不能满足自己的需求，同时也不想自己搭建服务器，那么你可以考虑搬瓦工官方付费ss服务-[Just My Socks](https://github.com/killgcd/justmysocks/blob/master/README.md)。要想保证自己未来100%能翻墙上网，最好掌握搭建翻墙服务器技能，同时也可以多备用不同的翻墙工具或者付费账号，以备不时之需。**
 
