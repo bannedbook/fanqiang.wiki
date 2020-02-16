@@ -36,7 +36,7 @@ VPS推荐：
 
 ***
 
-**北京时间2020年2月14日10点15分更新账号2端口。如果你不能看到最新的账号信息，把浏览器缓存清理了。**
+**北京时间2020年2月16日20点55分更新账号。如果你不能看到最新的账号信息，把浏览器缓存清理了。**
 
 
 **YouTube频道推荐**： [新闻拍案惊奇](https://www.youtube.com/user/NTDEducation/videos) [江峰时刻](https://www.youtube.com/channel/UCa6ERCDt3GzkvLye32ar89w/videos) [文昭谈古论今](https://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/featured)  [天亮时分](https://www.youtube.com/channel/UCjvjNeHndz4PGs9JXhzdHqw/videos) 
@@ -45,23 +45,26 @@ VPS推荐：
 
 **V2ray账号1:**
 
+**V2ray账号1:**
+
      Address(地址): 216.244.76.218
 
-     Port（端口）: 8099
+     Port（端口）: 12340
 
-     UUID（用户id）: dee70042-c386-42fa-831d-605eb3cc8f1a
+     UUID（用户id）: 6ac6bf90-50ba-11ea-af83-003048d37a3c
 
-     alterId（额外ID）: 2
+     alterId（额外ID）: 23
 
      security（加密方式）: aes-128-gcm
 
-     network（传输协议）: tcp
+     network（传输协议）: ws
 
      headerType（伪装类型）: none
 
      没有的参数不填
 
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpL3YycmF55YWN6LS56LSm5Y+3IiwNCiAgImFkZCI6ICIyMTYuMjQ0Ljc2LjIxOCIsDQogICJwb3J0IjogIjgwOTkiLA0KICAiaWQiOiAiZGVlNzAwNDItYzM4Ni00MmZhLTgzMWQtNjA1ZWIzY2M4ZjFhIiwNCiAgImFpZCI6ICIyMyIsDQogICJuZXQiOiAidGNwIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAiIg0KfQ==
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpL3YycmF55YWN6LS56LSm5Y+3IiwNCiAgImFkZCI6ICIyMTYuMjQ0Ljc2LjIxOCIsDQogICJwb3J0IjogIjEyMzQwIiwNCiAgImlkIjogIjZhYzZiZjkwLTUwYmEtMTFlYS1hZjgzLTAwMzA0OGQzN2EzYyIsDQogICJhaWQiOiAiMjMiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAiIg0KfQ==
+
 
 
 **V2ray账号2:**
