@@ -50,7 +50,7 @@ VPS推荐：
 
       端口：8080
 
-      密码：?www.free6666.com:8080
+      密码：?cwww.free6666.com:8080
 
       客户端协议：CDN（HTTP协议）
 
