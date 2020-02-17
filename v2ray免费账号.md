@@ -36,7 +36,7 @@ VPS推荐：
 
 ***
 
-**北京时间2020年2月16日21点13分更新账号1和2。如果你不能看到最新的账号信息，把浏览器缓存清理了。**
+**北京时间2020年2月18日6点25分更新账号2。如果你不能看到最新的账号信息，把浏览器缓存清理了。**
 
 
 **YouTube频道推荐**： [新闻拍案惊奇](https://www.youtube.com/user/NTDEducation/videos) [江峰时刻](https://www.youtube.com/channel/UCa6ERCDt3GzkvLye32ar89w/videos) [文昭谈古论今](https://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/featured)  [天亮时分](https://www.youtube.com/channel/UCjvjNeHndz4PGs9JXhzdHqw/videos) 
@@ -47,7 +47,7 @@ VPS推荐：
 
      Address(地址): 216.244.76.218
 
-     Port（端口）: 12340
+     Port（端口）: 96
 
      UUID（用户id）: 6ac6bf90-50ba-11ea-af83-003048d37a3c
 
@@ -61,7 +61,7 @@ VPS推荐：
 
      没有的参数不填
 
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpL3YycmF55YWN6LS56LSm5Y+3IiwNCiAgImFkZCI6ICIyMTYuMjQ0Ljc2LjIxOCIsDQogICJwb3J0IjogIjEyMzQwIiwNCiAgImlkIjogIjZhYzZiZjkwLTUwYmEtMTFlYS1hZjgzLTAwMzA0OGQzN2EzYyIsDQogICJhaWQiOiAiMjMiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAiIg0KfQ==
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpIiwNCiAgImFkZCI6ICI0NS44OS4xOTcuNzEiLA0KICAicG9ydCI6ICI5NiIsDQogICJpZCI6ICI2OGM1NWUyYS00YzU3LTExZWEtYTNiOC0wMDE2M2NmNmI5M2EiLA0KICAiYWlkIjogIjIiLA0KICAibmV0IjogInRjcCIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICIiLA0KICAicGF0aCI6ICIiLA0KICAidGxzIjogIiINCn0=
 
 
 
