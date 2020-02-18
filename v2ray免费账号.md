@@ -43,7 +43,7 @@ VPS推荐：
 
      Address(地址): 216.244.76.218
 
-     Port（端口）: 96
+     Port（端口）: 12340
 
      UUID（用户id）: 6ac6bf90-50ba-11ea-af83-003048d37a3c
 
