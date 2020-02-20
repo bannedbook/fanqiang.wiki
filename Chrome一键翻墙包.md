@@ -9,6 +9,7 @@
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志</h3>
 <ul class="task-list">
+<li><strong>2020年2月20日公告</strong>：旧版ip更新文件已失效，请下载新版软件来使用。</li>
 <li><strong>2020年2月14日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="http://45.32.39.221/xxjw.7z">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
 <li><strong>2020年2月1日公告</strong>：云端更新v2ray、SSR、brook、lightsocks配置信息。</li>
 <li><strong>2020年1月26日公告</strong>：云端更新v2ray配置信息。</li>
