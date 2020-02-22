@@ -7,9 +7,7 @@
 <b>广告（跟本库无关）：</b><br>
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 
-<b>下载本项目的方法参考（网址差异请忽略）</b><br>
-<img src="https://github.com/killgcd/chromego/blob/master/%E4%B8%8B%E8%BD%BDchromego.jpg?raw=true" alt="下载chromego.jpg">
-<blockquote>更多下载点：
+<blockquote><b>下载本项目</b>
 <ul class="task-list">
 <li><a href="http://45.140.168.13/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
 <li><a href="http://45.32.39.221/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
