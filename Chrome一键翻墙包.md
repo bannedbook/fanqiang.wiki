@@ -10,7 +10,7 @@
 <h3>更新日志</h3>
 <ul class="task-list">
 <li><strong>2020年2月20日公告</strong>：旧版ip更新文件已失效，请下载新版软件来使用。</li>
-<li><strong>2020年2月14日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="http://45.32.39.221/xxjw.7z">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
+<li><strong>2020年2月14日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="https://github.com/bannedbook/xxjw">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
 <li><strong>2020年2月1日公告</strong>：云端更新v2ray、SSR、brook、lightsocks配置信息。</li>
 <li><strong>2020年1月26日公告</strong>：云端更新v2ray配置信息。</li>
 <li><strong>2020年1月25日公告</strong>：云端更新SSR配置信息。</li>
@@ -27,11 +27,14 @@
 <h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
 <a name="chromego-down"></a>
 <h3>ChromeGo下载地址</h3> 
-<blockquote>
+<blockquote>可以多试几个下载点：
 <ul class="task-list">
-<li><a href="https://github.com/killgcd/chromego" target="_blank">ChromeGo下载1</a></li>
-<li><a href="http://45.32.39.221/ChromeGo.7z" target="_blank">ChromeGo下载2</a></li>
-<li><a href="http://45.32.39.221/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版</a></li>
+<li><a href="https://github.com/killgcd/chromego" target="_blank">ChromeGo下载点</a></li>
+<li><a href="http://45.140.168.13/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
+<li><a href="http://45.32.39.221/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
+
+<li><a href="http://45.140.168.13/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
+<li><a href="http://45.32.39.221/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 </ul>
 </blockquote>
 <h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
