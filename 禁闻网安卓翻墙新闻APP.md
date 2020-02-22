@@ -11,6 +11,7 @@
 <li>google安卓市场下载（请大家在gogole 安卓市场举报五毛的留言评价，谢谢！）：<a href="https://play.google.com/store/apps/details?id=org.bannedbook.app.news4dalu" target="_blank">禁闻网安卓翻墙新闻APP</a></li>
 <li>下载点：<a href="http://45.140.168.13/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="http://45.32.39.221/jinwen.apk" target="_blank">点击下载</a></li>
+<li>下载点：<a href="http://d1.bdrive.tk/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://github.com/bannedbook/fanqiang/raw/master/apk/jinwen.apk" target="_blank">点击下载</a></li>
 </ul>
 </blockquote>
