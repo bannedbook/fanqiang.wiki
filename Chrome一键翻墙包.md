@@ -27,7 +27,7 @@
 <h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
 <a name="chromego-down"></a>
 <h3>ChromeGo下载地址</h3> 
-<blockquote>可以多试几个下载点：
+<blockquote>如果下载速度慢，可以百度搜索下载一个：FDM下载工具。可以多试几个下载点：
 <ul class="task-list">
 <li><a href="https://github.com/killgcd/chromego" target="_blank">ChromeGo下载点</a></li>
 <li><a href="http://45.140.168.13/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
