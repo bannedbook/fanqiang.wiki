@@ -1,0 +1,5 @@
+# Gradle & Android Studio
+local.properties
+.gradle/
+.externalNativeBuild/
+*.bak
