@@ -49,7 +49,7 @@
 
 <h3>下载地址</h3>
 <a name="firefoxfq-down"></a>
-<blockquote>
+<blockquote>如果下载速度慢，可以用 <a href="https://www.freedownloadmanager.org/zh/">FDM下载工具</a>来下载，这个FDM下载工具如果官方网站下载慢，也可以百度搜索下载安装。然后用这个FDM来下载这里的软件：
 <ul class="task-list">
 <li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">FirefoxFQ下载</a></li>
 <li><a href="http://45.140.168.13/FirefoxFQ.7z" target="_blank">FirefoxFQ下载</a></li>
