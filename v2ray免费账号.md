@@ -10,28 +10,27 @@ google.com(谷歌；搜索类） dongtaiwang.com(动态网；新闻及网址导�
 <b>推荐：</b><br>
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 
-### ===自己搭建SS/SSR或v2ray或brook服务器教程===
+***
 
-[自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （图文教程，2020年2月20日更新）
+### 自己搭建服务器教程（SS、v2ray、brook、trojan） 
 
-[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （图文教程，2020年2月12日更新）
+**图文教程，步骤详细，适合新手**
 
-[自建brook服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAbrook%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （图文教程，2020年2月12日更新）
-
-[自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （图文教程，2020年2月12日更新）
-
+[自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
+[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
+[自建brook服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAbrook%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
+[自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
 VPS推荐：
 
 [Vultr](https://www.vultr.com/?ref=7777564-4F) （新用户通过此[活动链接](https://www.vultr.com/?ref=7777564-4F)赠送50美元，有效期1个月。vultr全球15个服务器位置可选，KVM框架。支持支付宝和paypal付款。）
 
 <a href="https://www.vultr.com/?ref=7777564-4F"><img src="https://www.vultr.com/media/banner_2.png" width="468" height="60"></a>
 
-### === 推荐免费翻墙软件（内置免费高速V2ray服务器），长期更新
+### 推荐免费翻墙软件（内置免费高速V2ray服务器，长期更新）
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、Goflyway、SSR在内的N种翻墙软件及免费高速服务器；如果您使用安卓系统，推荐直接下载我们免费提供的[安卓翻墙APP](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（三个版本分别内置免费SSR/SS/V2RAY服务器）。
 
-### ===免费v2ray节点列表===（不定期更新账号ip或端口或密码）
-
+### 免费v2ray节点列表（长期更新）
 
 **北京时间2020年2月23日21点00分更新账号1。如果你不能看到最新的账号信息，把浏览器缓存清理了。**
 
