@@ -22,9 +22,9 @@ google.com(谷歌；搜索类） dongtaiwang.com(动态网；新闻及网址导�
 [自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
 VPS推荐：
 
-[Vultr](https://www.vultr.com/?ref=7777564-4F) （新用户通过此[活动链接](https://www.vultr.com/?ref=7777564-4F)赠送50美元，有效期1个月。vultr全球15个服务器位置可选，KVM框架。支持支付宝和paypal付款。）
+[Vultr](https://www.vultr.com/?ref=7048874) （最低2.5美元/月，vultr全球15个服务器位置可选，KVM框架。支持支付宝和paypal付款。）
 
-<a href="https://www.vultr.com/?ref=7777564-4F"><img src="https://www.vultr.com/media/banner_2.png" width="468" height="60"></a>
+<a href="https://www.vultr.com/?ref=7048874"><img src="https://www.vultr.com/media/banner_2.png" width="468" height="60"></a>
 
 ***
 
