@@ -9,6 +9,7 @@
 
 <blockquote><b>下载本项目</b>
 <ul class="task-list">
+<li><a href="https://github.com/bannedbook/xxjw/releases" target="_blank">XX-Net翻墙下载点</a></li>
 <li><a href="http://d1.bdrive.tk/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
 <li><a href="http://45.140.168.13/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
 <li><a href="http://45.32.39.221/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
