@@ -10,4 +10,4 @@
 <h2>
 本页短网址：https://bit.ly/iphonefq      https://git.io/ifq
 </h2>
-<img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/ios/jw.jpg" border="0" alt="iphone翻墙">
+<img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/deprecated/ios/jw.jpg" border="0" alt="iphone翻墙">
