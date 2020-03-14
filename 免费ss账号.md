@@ -74,4 +74,4 @@ Mac SSR客户端 [下载地址](https://github.com/shadowsocksr-backup/Shadowsoc
 
 安卓SSR客户端(推荐SpeedUp.VPN) [下载地址](https://git.io/afq) 
 
-[iOS SS](https://itunes.apple.com/app/outline-app/id1356177741) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
+[iOS-SS](https://itunes.apple.com/app/outline-app/id1356177741) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
