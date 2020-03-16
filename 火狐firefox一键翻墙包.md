@@ -11,6 +11,7 @@
 <b>推荐：</b><br>
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志：</h3>
+<li><strong>2020年3月16日公告</strong>：若干更新，请下载新版。</li>
 <li><strong>2020年2月11日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="https://github.com/bannedbook/xxjw">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
 <li><strong>2019年11月1日发布新版</strong>，新版的启动脚本集成了更新ip功能，可在启动时选择更新ip或跳过；更新ip时，如果ip-1文件无法成功更新ip的话，请运行ip-2来更新ip。请下载新版。今后此页面不再发布云端更新ip的通知。云端更新ip时，一般firefox一键翻墙包和Chrome一键翻墙包会同时更新，请关注<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>的更新通知。</li>
 <li>2019年10月14日云端更新SSR版配置信息；2019年10月11日云端更新v2ray版配置信息；2019年10月10日云端更新goflyway版配置信息；2019年10月9日云端更新trojan版配置信息；2019年10月7日云端更新brook版配置信息；请到相应的ip_Update目录执行更新。</li>
