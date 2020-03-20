@@ -56,14 +56,7 @@
 https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
 
-<h2>禁闻直连翻墙</h2><a name="to-juyuange"></a>
-<div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
-
- <li><strong><a href="https://git.io/gfree" class="wiki-page-link" target="_blank">聚缘阁</a></strong>
-    </li>
-  </ul>
-</div>
+[禁闻直连](https://github.com/gfw-breaker/banned-news1/blob/master/indexes/E%E5%A4%A7%E9%99%86%E6%96%B0%E9%97%BB.md?t=03201401)
 
 <h2>
 本页面短网址：https://git.io/jww  或  https://bit.ly/jinnews 、https://x.co/fqiang
