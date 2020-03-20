@@ -54,6 +54,7 @@ VPS推荐：
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/ssimage/ss2020.3.19.PNG)
 
+**提醒：帐号1和帐号2的rc4加密方式只有SSR客户端有，所以要用SSR客户端。帐号3的aes-256-gcm只有SS客户端有，所以要用SS客户端。**
 
 ***
 
