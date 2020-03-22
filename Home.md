@@ -4,6 +4,9 @@
 <a name="fanqiangsoft"></a><h2>电脑翻墙软件</h2>短网址:https://x.co/killgfw
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
+  <li>
+      <strong><a href="https://github.com/fqnews/bnews" class="wiki-page-link">免翻墙，看禁闻</a></strong>
+    </li>
 <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">Chrome一键翻墙包</a></strong>
     </li>
@@ -55,8 +58,6 @@
 <img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/deprecated/jw/qr.jpg" /><br>
 https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
-
-[禁闻直连](https://github.com/gfw-breaker/banned-news1/blob/master/indexes/E%E5%A4%A7%E9%99%86%E6%96%B0%E9%97%BB.md?t=03201401)
 
 <h2>
 本页面短网址：https://git.io/jww  或  https://bit.ly/jinnews 、https://x.co/fqiang
