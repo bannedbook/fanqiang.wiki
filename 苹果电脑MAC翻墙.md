@@ -6,7 +6,12 @@
 <li>
       <strong><a href="https://github.com/fqnews/bnews" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
     </li>
-<li><a href="https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6">苹果电脑MAC翻墙方法2</a></li>
+ <li>
+          <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%85%8D%E8%B4%B9ss%E8%B4%A6%E5%8F%B7">免费ss账号</a></strong>
+        </li>  
+          <li>
+          <strong><a href="https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7">v2ray免费账号</a></strong>
+        </li>
 </ul>
 
 <h2>
