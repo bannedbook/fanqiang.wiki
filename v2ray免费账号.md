@@ -50,29 +50,69 @@ VPS推荐：
 ***
 
 
-**账号1**:
+**账号1**:                                                        
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2rayimage/v2ray3.PNG)
+ Address(地址): tr3.free9999.net
 
-可复制的参数：UUID（用户id）: 4d0e5248-015c-494e-92e5-38cb6be611e7
+ Port（端口）: 443
 
-路径（不要落下/）：/df40c300/
+ UUID（用户id）: 4d0e5248-015c-494e-92e5-38cb6be611e7
 
+ alterId（额外ID）: 2
+
+ security（加密方式）: auto
+
+ network（传输协议）: ws
+
+ headerType（伪装类型）: none
+
+ 路径（不要落下/）： /df40c300/
+
+ 底层传输安全： tls 
+ 
+------
+ 
 **账号2**:
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2rayimage/v2ray8.PNG)
+ Address(地址): tr6.free6666.net 
 
-可复制的参数：UUID（用户id）: 8c072383-ad46-4045-91bf-64885c3e8967
+ Port（端口）: 443
 
-路径（不要落下/）：/dbae47c3/
+ UUID（用户id）: 8c072383-ad46-4045-91bf-64885c3e8967
+
+ alterId（额外ID）: 2
+
+ security（加密方式）: auto
+
+ network（传输协议）: ws
+
+ headerType（伪装类型）: none
+
+ 路径（不要落下/）： /dbae47c3/
+
+ 底层传输安全： tls 
+
+------
 
 **账号3**:
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2rayimage/v2ray5.PNG)
+ Address(地址): tr8.free6666.net 
 
-可复制的参数：UUID（用户id）: c94b0262-a272-4e0c-bfd7-292e7f327943
+ Port（端口）: 443
 
-路径（不要落下/）：/c3e707df/ 
+ UUID（用户id）: c94b0262-a272-4e0c-bfd7-292e7f327943
+
+ alterId（额外ID）: 2
+
+ security（加密方式）: auto
+
+ network（传输协议）: ws
+
+ headerType（伪装类型）: none
+
+ 路径（不要落下/）： /c3e707df/
+
+ 底层传输安全： tls 
 
 ***
 
