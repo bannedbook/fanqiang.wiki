@@ -33,7 +33,6 @@
 <li><a href="http://d1.bdrive.tk/cg.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="http://45.140.168.13/cg.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="http://45.32.39.221/cg.7z" target="_blank">ChromeGo下载点</a></li>
-<li><a href="https://github.com/bannedbook/fanqiang" target="_blank">Github ChromeGo</a></li>
 
 <li><a href="http://d1.bdrive.tk/cgs.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="http://45.140.168.13/cgs.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
