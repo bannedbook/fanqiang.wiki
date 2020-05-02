@@ -11,7 +11,6 @@ TOR Browser 自发布了全新的 4.0 版本后，已完全复活。该版本有
 <blockquote>
 <ul class="task-list">
 <li><a href="http://d1.bdrive.tk/TorBrowserPortable.7z" target="_blank">TorBrowserPortable.7z</a></li>
-<li><a href="http://45.140.168.13/TorBrowserPortable.7z" target="_blank">TorBrowserPortable.7z</a></li>
 <li><a href="http://45.32.39.221/TorBrowserPortable.7z" target="_blank">TorBrowserPortable.7z</a></li>
 <li><a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a></li>
 </ul>
