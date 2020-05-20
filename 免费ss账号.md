@@ -9,7 +9,13 @@
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、Goflyway、SSR在内的N种翻墙软件及免费高速服务器；
 
-如果您使用安卓系统，推荐直接下载我们免费提供的[安卓翻墙APP](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（三个版本分别内置免费SSR/SS/V2RAY服务器）。
+## 免费SS/SSR免费账号（长期更新）
+
+###获取免费SS账号的方法，下载[安卓版SSVPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssvpn)，并在设置中开启第三方服务器，会下载到很多免费SS服务器，然后可以在APP里面做批量测试校验，然后就可以使用了，也可以从APP导出到其它平台使用。
+
+###获取免费SSR账号的方法，下载[安卓版SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssrvpn)，，并在设置中开启第三方服务器，会下载到很多免费SS服务器，然后可以在APP里面做批量测试校验，然后就可以使用了，也可以从APP导出到其它平台使用。
+
+如果你没有安卓手机，[请点这里](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)。
 
 **文章及视频推荐**：[《刘伯温碑记》预言避开武汉肺炎的妙招](https://www.bannedbook.org/bnews/comments/20200207/1272816.html) （禁闻网或pdf[在线观看&下载](http://173.0.55.66/html/book/lbw.pdf)）[揭秘：武汉肺炎会过去，但更大更猛烈的瘟疫会再来](https://www.bannedbook.org/bnews/comments/20200211/1275071.html)（禁闻网或pdf[在线观看&下载](http://173.0.55.66/html/book/lunwy.pdf)）
 
