@@ -13,7 +13,7 @@
 
 ### 获取免费SS账号的方法，下载[安卓版SSVPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssvpn)，并在设置中开启第三方服务器，会下载到很多免费SS服务器，然后可以在APP里面做批量测试校验，然后就可以使用了，也可以从APP导出到其它平台使用。
 
-### 获取免费SSR账号的方法，下载[安卓版SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssrvpn)，，并在设置中开启第三方服务器，会下载到很多免费SS服务器，然后可以在APP里面做批量测试校验，然后就可以使用了，也可以从APP导出到其它平台使用。
+### 获取免费SSR账号的方法，下载[安卓版SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssrvpn)，并在设置中开启第三方服务器，会下载到很多免费SSR服务器，然后可以在APP里面做批量测试校验，然后就可以使用了，也可以从APP导出到其它平台使用。
 
 如果你没有安卓手机，[请点这里](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)。
 
