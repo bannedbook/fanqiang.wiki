@@ -9,17 +9,15 @@
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志</h3>
 <ul class="task-list">
-<li><strong>2020年3月16日公告</strong>：若干更新，请下载新版软件来使用。</li>
-<li><strong>2020年2月20日公告</strong>：旧版ip更新文件已失效，请下载新版软件来使用。</li>
-<li><strong>2020年2月14日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="https://github.com/bannedbook/xxjw">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
-<li><strong>2020年2月1日公告</strong>：云端更新v2ray、SSR、brook、lightsocks配置信息。</li>
-<li><strong>2020年1月26日公告</strong>：云端更新v2ray配置信息。</li>
-<li><strong>2020年1月25日公告</strong>：云端更新SSR配置信息。</li>
-<li><strong>2020年1月12日公告</strong>：云端更新SSR、V2ray配置信息。</li>
-<li><strong>2020年1月12日公告</strong>：云端更新Brook、Goflyway、Trojan配置信息。</li>
-<li><strong>2019年12月21日公告</strong>：更新ip时，如果ip-1文件无法成功更新ip的话，请运行ip-2来更新ip。云端更新v2ray版配置信息。</li>
-<li><strong>2019年11月1日发布新版</strong>，新版的启动脚本集成了更新ip功能，可在启动时选择更新ip或跳过；请下载新版。</li>
-</ul>
+<li><strong>2020年6月4日公告</strong>：若干更新，增加V2rayB翻墙通道，请下载新版软件来使用。
+<b>
+------注意注意注意，必读必读必读------
+1、启动后如果Chrome页面打不开，点桌面右下角托盘区蓝色V图标，打开V2rayN软件；
+2、然后在V2rayN主界面，按Ctrl+A键选中所有服务器，然后点右键，再点：测试服务器真连接延迟（多选）
+3、测试完毕后，测试结果为数字的是可用服务器，测试结果数字越小越快,点测试结果列头可排序;
+4、鼠标点击选中一个可用服务器，按回车键激活，然后回到已打开的chrome浏览器刷新页面；如果还打不开页面可从最快到最慢的服务器挨个尝试；
+5、如果第4步挨个测试所有可用服务器都不行，那么点V2rayN左上角“订阅/更新订阅”，然后重复第2-4步。
+------注意注意注意，必读必读必读------</b></li>
 <h3>重要通告：</h3>
 <ul class="task-list">
 <li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），<strong>解压目标路径中不要包含中文或空格</strong></li>
