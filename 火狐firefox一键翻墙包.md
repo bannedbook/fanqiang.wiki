@@ -11,22 +11,25 @@
 <b>推荐：</b><br>
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志：</h3>
-<li><strong>2020年3月16日公告</strong>：若干更新，请下载新版。</li>
-<li><strong>2020年2月11日公告</strong>：新增xx-net翻墙、Daze翻墙，请下载新版，或者<a href="https://github.com/bannedbook/xxjw">下载xx-net独立版</a>。近期云端更新IP很频繁，如果连不上，请更新ip。</li>
-<li><strong>2019年11月1日发布新版</strong>，新版的启动脚本集成了更新ip功能，可在启动时选择更新ip或跳过；更新ip时，如果ip-1文件无法成功更新ip的话，请运行ip-2来更新ip。请下载新版。今后此页面不再发布云端更新ip的通知。云端更新ip时，一般firefox一键翻墙包和Chrome一键翻墙包会同时更新，请关注<a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">Chrome一键翻墙包</a>的更新通知。</li>
-<li>2019年10月14日云端更新SSR版配置信息；2019年10月11日云端更新v2ray版配置信息；2019年10月10日云端更新goflyway版配置信息；2019年10月9日云端更新trojan版配置信息；2019年10月7日云端更新brook版配置信息；请到相应的ip_Update目录执行更新。</li>
-<li><strong>2019年9月7日</strong> 云端更新trojan版配置信息；2019年8月30日云端更新v2ray版配置信息；2019年8月18日云端更新Brook版、v2ray版、SSR版配置信息；2019年8月17日云端更新trojan版、Goflyway版配置信息。如果你更新ip后还是无法使用，请关闭防火墙、杀毒软件、安全卫士，删掉文件夹，重新解压后再更新ip试试看。</li>
-<li><strong>2019年7月2日更新：</strong>升级Trojan，提高软件的流畅性，请下载更新。</li>
-<li><strong>2019年6月27日更新：</strong>若干更新，欢迎下载新版。</li>
-<p><strong>2019年6月14日公告：</strong>云端更新SSR版配置信息</p>
-<p><strong>2019年6月7日公告：</strong>云端更新SSR版、Brook版配置信息,请到相应的ip_Update目录执行更新。</p>
-<p><b>2019年5月27日公告：</b>增加Trojan翻墙，请下载新版。</p>
-<p><b>2019年4月19日公告：</b>增加Brook翻墙，请下载新版。</p>
-<p><b>2019年3月25日公告：</b>增加ipv6-xxnet翻墙(需<a href="https://github.com/XX-net/XX-Net/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AFIPv6">开启IPv6</a>)，众多更新，请下载新版。</p>
-<p><b>2018年12月29日公告：</b>云端更新v2ray配置信息，按照使用说明运行ip更新文件即可同步。</p>
-<p><strong>2018年6月30日公告</strong>：云端更Agent3配置信息，请进Agent3\ip_Update文件夹更新配置。</p>
-<p><b>2018年6月21日公告：</b>agent0已被封锁，建议使用Agent3、蓝灯、v2ray、psiphon3、IPV6等通道</p>
+<li><strong>2020年6月4日公告</strong>：若干更新，增加V2rayB翻墙通道，请下载新版软件来使用。
 
+<b>------注意注意注意，V2rayB翻墙通道必读必读必读------</b>
+
+<b>------注意注意注意，V2rayB翻墙通道的服务器收集自互联网免费分享，不是本库直接提供！！！------</b>
+
+1、启动后如果Chrome页面打不开，点桌面右下角托盘区蓝色V图标，打开V2rayN软件；
+
+2、然后在V2rayN主界面，按Ctrl+A键选中所有服务器，然后点右键，再点：测试服务器真连接延迟（多选）
+
+3、测试完毕后，测试结果为数字的是可用服务器，测试结果数字越小越快,点测试结果列头可排序;
+
+4、鼠标点击选中一个可用服务器，按回车键激活，然后回到已打开的chrome浏览器刷新页面；如果还打不开页面可从最快到最慢的服务器挨个尝试；
+
+5、如果第4步挨个测试所有可用服务器都不行，那么点V2rayN左上角“订阅/更新订阅”，然后重复第2-4步。
+
+<b>------注意注意注意，V2rayB翻墙通道必读必读必读------</b>
+</li>
+</ul>
 <strong>重要通告：</strong>
 <ul class="task-list">
 <li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），解压目标路径中不要包含中文或空格</li>
