@@ -2,7 +2,7 @@
 
 <ul class="task-list">
 特别推出，苹果电脑MAC翻墙链接,请点击下面的链接
-<li><a href="http://mc1.qqapp.cf/1/">苹果电脑MAC翻墙链接1</a></li>
+<li><a href="http://mc1.bdrive.gq/1/">苹果电脑MAC翻墙链接1</a></li>
 <li>
       <strong><a href="https://github.com/fqnews/bnews" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
     </li>
