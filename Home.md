@@ -5,7 +5,7 @@
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
   <li>
-      <strong><a href="https://github.com/fqnews/bnews/blob/master/readme.md" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
+      <strong><a href="https://github.com/fqnews/bnews/blob/master/readme.md#tt" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
     </li>
 <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85" class="wiki-page-link">Chrome一键翻墙包</a></strong>
