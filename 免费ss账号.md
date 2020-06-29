@@ -23,6 +23,8 @@
 
 [预言铁口，句句惊心，2020下半年是否更可怕？疫情是否有第二波？](https://www.youtube.com/watch?v=xk0s2XTfrVQ) （YouTube）
 
+[尚未实现的2020年预言（一）](https://www.youtube.com/watch?v=dSFyJvQPKmQ) （YouTube）
+
 ***
 
 **如果你觉得免费账号速度不能满足自己的需求，同时也不想自己搭建服务器，那么你可以考虑搬瓦工官方付费ss服务-[Just My Socks](https://github.com/killgcd/justmysocks/blob/master/README.md)。要想保证自己未来100%能翻墙上网，最好掌握搭建翻墙服务器技能，同时也可以多备用不同的翻墙工具或者付费账号，以备不时之需。**
