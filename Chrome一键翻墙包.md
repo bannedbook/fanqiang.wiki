@@ -10,7 +10,9 @@
 <h3>更新日志</h3>
 <ul class="task-list">
 <li><strong>2020年7月9日更新公告</strong>
+
 1、新增翻墙通道，分别是clash翻墙（注意阅读启动窗口提示）、SS翻墙、Naiveproxy翻墙、Trojan-go翻墙和Etgo翻墙；
+
 2、去掉不好用的翻墙通道，包括trojan、lightsocks、SSROT、xx-net。
 </li>
 <li><strong>2020年6月4日更新公告</strong>：若干更新，增加V2rayB翻墙通道，请下载新版软件来使用。
