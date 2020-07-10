@@ -14,6 +14,8 @@
 1、新增翻墙通道，分别是clash翻墙（注意阅读启动窗口提示）、SS翻墙、Naiveproxy翻墙、Trojan-go翻墙和Etgo翻墙；
 
 2、去掉不好用的翻墙通道，包括trojan、lightsocks、SSROT、xx-net。
+
+请下载新版。
 </li>
 <li><strong>2020年6月4日更新公告</strong>：若干更新，增加V2rayB翻墙通道，请下载新版软件来使用。
 
