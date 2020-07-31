@@ -17,7 +17,7 @@
 
 如果你没有安卓手机，[请点这里](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)。
 
-**文章及视频推荐**：[《刘伯温碑记》预言避开新冠病毒的妙招](https://www.bannedbook.org/bnews/comments/20200207/1272816.html) （禁闻网或pdf[在线观看&下载](http://tr1.freedown7.club/html/book/lbw.pdf)）[揭秘：新冠病毒会过去，但更大更猛烈的瘟疫会再来](https://www.bannedbook.org/bnews/comments/20200211/1275071.html)（禁闻网或pdf[在线观看&下载](http://tr1.freedown7.club/html/book/lunwy.pdf)）
+**视频推荐**
 
 [切尔诺贝利核泄漏（比核辐射更有杀伤力的竟然是谎言）](https://www.youtube.com/watch?v=nfGt6ugUgpo&t=4s) （YouTube或本地[在线观看&下载](http://tr1.freedown7.club/html/video/Chernobyl_nuclear_leak.mp4)） 
 
