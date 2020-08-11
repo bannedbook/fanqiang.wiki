@@ -2,7 +2,7 @@
 
 <ul class="task-list">
 特别推出，iOS (iPhone/iPad) pac 翻墙,请点击下面的链接
-<li><a href="http://ip1.bdrive.gq/1/">iOS (iPhone/iPad)翻墙链接1</a></li>
+<li><a href="http://ip2.bdrive.gq/1/">iOS (iPhone/iPad)翻墙链接1</a></li>
 <li>
       <strong><a href="https://github.com/fqnews/bnews" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
     </li>
