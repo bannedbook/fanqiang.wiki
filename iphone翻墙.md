@@ -2,9 +2,8 @@
 
 <ul class="task-list">
 特别推出，iOS (iPhone/iPad) pac 翻墙,请点击下面的链接
-<li><a href="http://ip2.bdrive.gq/1/">iOS (iPhone/iPad)翻墙链接1</a></li>
 <li>
-      <strong><a href="https://github.com/fqnews/bnews" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
+      <strong><a href="https://github.com/fqnews/bnews/blob/master/readme.md#tt" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
     </li>
  <li>
           <strong><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%85%8D%E8%B4%B9ss%E8%B4%A6%E5%8F%B7">免费ss账号</a></strong>
@@ -12,6 +11,7 @@
           <li>
           <strong><a href="https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7">v2ray免费账号</a></strong>
         </li>
+<li><a href="http://ip2.bdrive.gq/1/">iOS (iPhone/iPad)翻墙链接1</a></li>
 </ul>
 
 <h2>
