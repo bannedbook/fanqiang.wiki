@@ -11,7 +11,6 @@
           <li>
           <strong><a href="https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7">v2ray免费账号</a></strong>
         </li>
-<li>iOS (iPhone/iPad)翻墙网址：<img src="https://github.com/bannedbook/fanqiang/" alt="ip5.bdrive.gq/8/" /></li>
 </ul>
 
 <h2>
