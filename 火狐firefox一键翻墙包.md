@@ -1,6 +1,6 @@
 ﻿<div class="markdown-body">
       <h2>FirefoxFQ，火狐firefox一键翻墙包</h2>
-集成11种翻墙通道，包括Goflyway、clash、v2ray、v2rayb、SSR、SS、SS-Kcptun、Naiveproxy、Brook、Trojan-go、Etgo。
+<p>集成11种翻墙通道，包括Goflyway、clash、v2ray、v2rayb、SSR、SS、SS-Kcptun、Naiveproxy、Brook、Trojan-go、Etgo。</p>
 
 <p><strong>注意</strong>：软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与共匪金盾工程还有千丝万缕的关系!其实win10自带的defender就有杀毒的功能，如果还需要安全软件，可以用<a href="https://tiandixing.org/viewtopic.php?f=25&t=193535" rel="nofollow">推荐的杀毒软件</a>，免费的，而且不会干扰翻墙。</p>
 <strong>选择指南：</strong>按照翻墙启动脚本的数字序号依次尝试。由于国内网络环境不同、地区不同，封锁强度会不同，所以使用效果会有差别，有的地区几乎所有的软件都能使用，有的只能用几款，因此具体哪款软件适合你的网络环境，需要你自己来尝试。
