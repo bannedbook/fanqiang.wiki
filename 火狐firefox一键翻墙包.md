@@ -11,6 +11,21 @@
 <b>推荐：</b><br>
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志：</h3>
+<li><strong>2020年8月19日更新公告</strong>
+1、修复clash、v2rayb；
+2、新增Goflyway两个ip更新地址；
+3、新增SS-Kcptun工具；
+4、去掉失效的工具Daze；
+5、升级v2ray、SS、Naiveproxy、Brook、Trojan-go客户端版本至最新版；
+6、Naiveproxy最新客户端版本支持最新服务器配置信息，老版本已失效。
+
+注意：
+第一次使用Trojan时，如果提示缺少找不到vcruntime140.dll或找不到msvcp140.dll，原因缺少运行库，点击此链接中的两个软件，一个是32位一个是64位，请全部安装即可。
+
+同理，第一次使用SSR时，需要安装 NET Framework 4.0 ，不然无法正常运行，微软官网下载。
+
+使用方法：下载后解压，按文件夹里面的《使用说明（必看）》操作。不好用的时候记得按照使用说明更新一下ip。
+</li>
 <li><strong>2020年7月10日更新公告</strong>
 
 1、新增翻墙通道，分别是clash翻墙（注意阅读启动窗口提示）、SS翻墙、Naiveproxy翻墙、Trojan-go翻墙和Etgo翻墙；
