@@ -13,6 +13,7 @@
 <a href="https://github.com/killgcd/justmysocks/blob/master/README.md"><img src="https://raw.githubusercontent.com/killgcd/justmysocks/master/images/bwgss.jpg" alt="搬瓦工翻墙 Just My Socks"></a>
 <h3>更新日志：</h3>
 <li><strong>2020年8月19日更新公告</strong>
+
 1、修复clash、v2rayb；
 2、新增Goflyway两个ip更新地址；
 3、新增SS-Kcptun工具；
