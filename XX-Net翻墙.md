@@ -1,4 +1,5 @@
 # XX-Net 翻墙包
+* 本项目暂且失效了。
 * 2020年2月28日，更新到xxnet V3.15.9，请下载新版。
 * 基于XX-Net定制，感谢XX-Net
 * 内置appid，点击 启动翻墙.bat 或 start.bat,一键启动翻墙，退出时，请右键点击托盘区XXNET图标，然后点退出，不要直接关闭dos窗口，否则程序会自动重启动。
@@ -11,8 +12,6 @@
 <blockquote><b>下载本项目</b>
 <ul class="task-list">
 <li><a href="https://github.com/bannedbook/xxjw/releases" target="_blank">XX-Net翻墙下载点</a></li>
-<li><a href="http://d1.bdrive.tk/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
-<li><a href="http://45.32.39.221/xxjw.7z" target="_blank">XX-Net翻墙下载点</a></li>
 </ul>
 
 
