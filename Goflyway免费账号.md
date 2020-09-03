@@ -38,22 +38,33 @@ VPS推荐：
 
 ***
 
-**北京时间2020年9月1日0点30分更换帐号。禁止使用账号进行BT下载、滥发垃圾邮件、DDOS攻击！这些行为会导致服务器被投诉而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
+**北京时间2020年9月3日23点23分增加1个莫斯科帐号，注意协议更换成了HTTP协议，非CDN协议，相应的图形界面客户端和命令行命令需要进行修改。禁止使用账号进行BT下载、滥发垃圾邮件、DDOS攻击！这些行为会导致服务器被投诉而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
 
 备用网址：https://tr1.freeair888.club/Goflyway免费账号 
 
 ***
 
 
-**Goflyway账号**:
+**Goflyway账号1**:
 
-服务器地址：67.21.94.231
+洛杉矶：67.21.94.231
 
-端口：8880
+端口：12345
 
-密码：?ctr54.free5555.xyz:8880
+密码：ntdtv.com
 
-客户端协议：CDN（HTTP协议）
+客户端协议：**HTTP默认协议**
+
+
+**Goflyway账号2**:
+
+莫斯科：45.147.200.161
+
+端口：23456
+
+密码：dongtaiwang.com
+
+客户端协议：**HTTP默认协议**
 
 ***
 
@@ -62,11 +73,11 @@ VPS推荐：
 
 **一、电脑版**
 
-Goflyway Windows图形界面客户端 [下载地址1](http://45.147.201.142/Goflyway.7z) [下载地址2](http://89.163.224.142/Goflyway.7z)  操作方法和ss/ssr客户端类似。下载后解压出来，打开Goflyway文件夹里面的GoflywayTools.exe客户端，填写**上面最新的goflyway账号信息**后，点击“启动”按钮，浏览器代理设置成http 127.0.0.1 8100即可。
+Goflyway Windows图形界面客户端 [下载地址1](http://45.147.201.142/Goflyway.7z) [下载地址2](http://89.163.224.142/Goflyway.7z) 操作方法和ss/ssr客户端类似。下载后解压出来，打开Goflyway文件夹里面的GoflywayTools.exe客户端，填写**上面最新的goflyway账号信息**后，点击“启动”按钮，浏览器代理设置成http 127.0.0.1 8100即可。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/gy2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/gy1.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/gy1.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/goflyway-001.jpg)
 
 **目前只有Windows图形界面的客户端，其它电脑系统，比如Mac、Linux要使用命令行来使用。**
 
@@ -76,9 +87,9 @@ Mac和Linux系统的电脑可以参考下面的**goflyway命令行**使用方法
 
 [下载命令行客户端](https://github.com/coyove/goflyway/releases)。
 
-**启动命令**：./goflyway -up="cf://服务器地址:端口" -k="密码" -l=":8100"
+**启动命令**：./goflyway -up="服务器地址:端口" -k="密码" -l=":8100"
 
-Mac：cloudflare 里面 SSL/TLS 菜单里面 选上 Flexible，不要关闭成off。
+Mac：cloudflare 里面 SSL/TLS 菜单里面关闭成off。
 
 **二、安卓版**
 
