@@ -47,15 +47,23 @@ VPS推荐：
 
 **账号1（洛杉矶，TCP）**:                                                        
 
- Address(地址): 195.123.241.117  Port（端口）:54321
+ Address(地址): 195.123.241.117  
+
+ Port（端口）:54321
 
  UUID（用户id）: 5821a0a0-ef78-11ea-b9a9-52ac006718a2
 
- alterId（额外ID）: 16 security（加密方式）: auto
+ alterId（额外ID）: 16 
+ 
+ security（加密方式）: auto
 
- network（传输协议）: tcp headerType（伪装类型）: none
+ network（传输协议）: tcp 
 
- 伪装域名（host）：不填  路径：不填
+ headerType（伪装类型）: none
+
+ 伪装域名（host）：不填  
+
+ 路径：不填
 
  底层传输安全：不填
 
