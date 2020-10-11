@@ -66,10 +66,10 @@
 <li><a href="http://109.166.36.123/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="http://45.32.39.221/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">ChromeGo下载点</a></li>
-<li><a href="http://d1.bdrive.tk/ChromeGo.7z" target="_blank">ChromeGo下载点（已墙，需翻墙下载）</a></li>
+<li><a href="https://d1.bdrive.tk/ChromeGo.7z" target="_blank">ChromeGo下载点（已墙，需翻墙下载）</a></li>
 <li><a href="http://109.166.36.123/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="http://45.32.39.221/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
-<li><a href="http://d1.bdrive.tk/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点（已墙，需翻墙下载）</a></li>
+<li><a href="https://d1.bdrive.tk/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点（已墙，需翻墙下载）</a></li>
 
 </ul>
 </blockquote>
