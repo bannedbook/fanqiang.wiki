@@ -8,8 +8,8 @@
 <ul >
 <li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=jww.feed.fqnews">翻墙新闻（FQNews）</a></li>
 <li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=jwproxy.browser.bnews">禁闻浏览器</a></li>
-<li>下载点：<a href="http://109.166.36.123/jinwen.apk" target="_blank">点击下载</a></li>
-<li>下载点：<a href="http://45.32.39.221/jinwen.apk" target="_blank">点击下载</a></li>
+<li>下载点：<a href="https://d1.bdrive.cf/jinwen.apk" target="_blank">点击下载</a></li>
+<li>下载点：<a href="https://d2.bdrive.cf/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://d1.bdrive.tk/jinwen.apk" target="_blank">点击下载（已墙，需翻墙下载）</a></li>
 </ul>
