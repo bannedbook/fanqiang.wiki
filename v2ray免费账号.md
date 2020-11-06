@@ -37,42 +37,64 @@ VPS推荐：
 
 ### 免费v2ray账号/节点列表（长期更新）
 
-**YouTube频道推荐**： [新闻拍案惊奇](https://www.youtube.com/user/NTDEducation/videos) [江峰时刻](https://www.youtube.com/channel/UCa6ERCDt3GzkvLye32ar89w/videos) [文昭谈古论今](https://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/featured)  [大纪元-新闻看点](https://www.youtube.com/channel/UCPMqbkR35zZV1ysWGXJPW-w/videos)  [天亮时分](https://www.youtube.com/channel/UCjvjNeHndz4PGs9JXhzdHqw/videos)   [薇羽看世間](https://www.youtube.com/c/%E8%96%87%E7%BE%BD%E7%9C%8B%E4%B8%96%E9%96%93/videos) [睿眼看世界](https://www.youtube.com/channel/UCcWBxfaO69GPOFHSArNET2Q/videos)   [石濤TV-聚焦/NEWS](https://www.youtube.com/channel/UC6zxZTv5ZbMmEg5GqBmXAUQ/videos) [世界的十字路口](https://www.youtube.com/channel/UC-A9OzmRcS-SlXIQmvwMf8w/videos) [第三隻眼睛](https://www.youtube.com/c/%E7%AC%AC%E4%B8%89%E9%9A%BB%E7%9C%BC%E7%9D%9B/videos) [财经冷眼](https://www.youtube.com/c/%E8%B4%A2%E7%BB%8F%E5%86%B7%E7%9C%BC/videos)  [老高与小茉](https://www.youtube.com/channel/UCMUnInmOkrWN4gof9KlhNmQ/videos) 
+**YouTube频道推荐**： [新闻拍案惊奇](https://www.youtube.com/user/NTDEducation/videos) [江峰时刻](https://www.youtube.com/channel/UCa6ERCDt3GzkvLye32ar89w/videos) [文昭谈古论今](https://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/featured)  [大纪元-新闻看点](https://www.youtube.com/channel/UCPMqbkR35zZV1ysWGXJPW-w/videos) [新闻最嘲点Mr.姜光宇](https://www.youtube.com/channel/UC83_OQeEhmLZYsvJ7aTG3Bg/videos)  [天亮时分](https://www.youtube.com/channel/UCjvjNeHndz4PGs9JXhzdHqw/videos)   [薇羽看世間](https://www.youtube.com/c/%E8%96%87%E7%BE%BD%E7%9C%8B%E4%B8%96%E9%96%93/videos) [睿眼看世界](https://www.youtube.com/channel/UCcWBxfaO69GPOFHSArNET2Q/videos)   [石濤TV-聚焦/NEWS](https://www.youtube.com/channel/UC6zxZTv5ZbMmEg5GqBmXAUQ/videos) [世界的十字路口](https://www.youtube.com/channel/UC-A9OzmRcS-SlXIQmvwMf8w/videos) [第三隻眼睛](https://www.youtube.com/c/%E7%AC%AC%E4%B8%89%E9%9A%BB%E7%9C%BC%E7%9D%9B/videos) [财经冷眼](https://www.youtube.com/c/%E8%B4%A2%E7%BB%8F%E5%86%B7%E7%9C%BC/videos)  [老高与小茉](https://www.youtube.com/channel/UCMUnInmOkrWN4gof9KlhNmQ/videos) 
 
 ***
 
-**北京时间2020年10月25日19点42分更新节点。为了让每个人都能获得一定的带宽资源，节点进行了限速。禁止使用节点进行BT下载、滥发垃圾邮件、DDOS攻击！如果不能看到最新的节点信息，把浏览器缓存清理一下。**
+**北京时间2020年11月5日11点10分更新节点2。为了让每个人都能获得一定的带宽资源，节点进行了限速。禁止使用节点进行BT下载、滥发垃圾邮件、DDOS攻击！如果不能看到最新的节点信息，把浏览器缓存清理一下。**
 
 备用网址：https://tr1.freeair888.club/v2ray免费账号  
 
 ***
+                                                    
+**节点1**
 
+Address(地址):141.164.55.114
 
-**洛杉矶**:                                                        
+Port（端口）:40330
 
- Address(地址):ntdtv.kebi2014.workers.dev
+UUID（用户id）: 7585acab-b2e6-4810-b8cb-1ddcd148c508
 
- Port（端口）:443
+alterId（额外ID）: 0
 
- UUID（用户id）: e109ea50-1749-4b92-8945-b6c9e0351d02
+security（加密方式）: auto
 
- alterId（额外ID）: 0
+network（传输协议）: ws
 
- security（加密方式）: auto
+headerType（伪装类型）: none
 
- network（传输协议）: ws
+伪装域名（host）：不填
 
- headerType（伪装类型）: none
+路径：不填
 
- 伪装域名（host）：不填
+底层传输安全：不填
 
- 路径：/dongtaiwang.com
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpL3YycmF55YWN6LS56LSm5Y+3IGlwMSIsDQogICJhZGQiOiAiMTQxLjE2NC41NS4xMTQiLA0KICAicG9ydCI6ICI0MDMzMCIsDQogICJpZCI6ICI3NTg1YWNhYi1iMmU2LTQ4MTAtYjhjYi0xZGRjZDE0OGM1MDgiLA0KICAiYWlkIjogIjAiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIiIsDQogICJ0bHMiOiAiIg0KfQ==
 
- 底层传输安全：tls
+                                                    
+**节点2**
 
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpL3YycmF55YWN6LS56LSm5Y+3IOa0m+adieeftiIsDQogICJhZGQiOiAibnRkdHYua2ViaTIwMTQud29ya2Vycy5kZXYiLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiZTEwOWVhNTAtMTc0OS00YjkyLTg5NDUtYjZjOWUwMzUxZDAyIiwNCiAgImFpZCI6ICIwIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICIiLA0KICAicGF0aCI6ICIvZG9uZ3RhaXdhbmcuY29tIiwNCiAgInRscyI6ICJ0bHMiDQp9
+Address(地址):tr6.free5555.xyz
 
+Port（端口）:80
 
+UUID（用户id）:250f94c4-1f11-11eb-aeae-00163c133f3d
+
+alterId（额外ID）: 0
+
+security（加密方式）: auto
+
+network（传输协议）: ws
+
+headerType（伪装类型）: none
+
+伪装域名（host）：tr6.free5555.xyz
+
+路径：/OYbiBlfy/
+
+底层传输安全：不填
+
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkvbmV3LXBhYy93aWtpL3YycmF55YWN6LS56LSm5Y+3IGlwMua0m+adieeftjY3IiwNCiAgImFkZCI6ICJ0cjYuZnJlZTU1NTUueHl6IiwNCiAgInBvcnQiOiAiODAiLA0KICAiaWQiOiAiMjUwZjk0YzQtMWYxMS0xMWViLWFlYWUtMDAxNjNjMTMzZjNkIiwNCiAgImFpZCI6ICIwIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ0cjYuZnJlZTU1NTUueHl6IiwNCiAgInBhdGgiOiAiL09ZYmlCbGZ5LyIsDQogICJ0bHMiOiAiIg0KfQ==
 
 
 ***
