@@ -12,7 +12,6 @@
           <strong><a href="https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7">v2ray免费账号</a></strong>
         </li>
 </ul>
-***
 
 **一、无需国外ID，利用TestFlight安装免费Fair VPN**
 
