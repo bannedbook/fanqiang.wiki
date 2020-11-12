@@ -1,7 +1,7 @@
 <h1>苹果iPhone、ios翻墙方法</h1>
 
 <ul class="task-list">
-特别推出，iOS (iPhone/iPad) pac 翻墙,请点击下面的链接
+特别推出，iOS (iPhone/iPad) 翻墙
 <li>
       <strong><a href="https://github.com/fqnews/bnews/blob/master/readme.md#tt" class="wiki-page-link">免翻墙：每日热点禁闻</a></strong>
     </li>
