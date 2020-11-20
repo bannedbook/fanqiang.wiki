@@ -101,14 +101,14 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImh0dHBzOi8vZ2l0aHViLmNvbS9BbHZpbjk5OTkv
 
 ### v2ray客户端下载及使用方法
 
-windows客户端[v2rayN(第三方开发)](https://github.com/2dust/v2rayN/releases/latest) 或[v2ray](https://github.com/v2ray/v2ray-core/releases)
+windows客户端[v2rayN(第三方开发)](https://v2free.org/doc/#/Windows/V2RayN)
 
-Mac客户端[v2rayX（第三方开发）](https://github.com/insisttech/v2rayX-copy/releases) 或 [v2rayU（第三方开发）](https://github.com/yanue/V2rayU/releases) 或 [v2ray](https://github.com/v2ray/v2ray-core/releases)
+Mac客户端[v2rayX（第三方开发）](https://v2free.org/doc/#/macOS/V2rayX.html) 或 [v2rayU（第三方开发）](https://v2free.org/doc/#/macOS/V2RayU) 
 
-Linux客户端[Qv2ray](https://github.com/lhy0403/Qv2ray/releases) 或 [v2ray](https://github.com/v2ray/v2ray-core/releases)
+Linux客户端[Qv2ray](https://github.com/lhy0403/Qv2ray/releases)
 
 安卓客户端[v2ray VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#v2vpn)
 
-iOS客户端kitsunebi或Kitsunebi Lite [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
+iOS客户端 [Shadowrocket小火箭配置使用教程](https://v2free.org/doc/#/iOS/Shadowrocket) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
 
-使用方法参考[v2ray各平台图文使用教程](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%90%84%E5%B9%B3%E5%8F%B0%E5%9B%BE%E6%96%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+路由器 [OpenWRT路由器翻墙教程](https://v2free.org/doc/#/Router/OpenWRT) 、 [梅林路由器翻墙教程](https://v2free.org/doc/#/Router/Merlin)
