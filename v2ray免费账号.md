@@ -109,6 +109,6 @@ Linux客户端：[Qv2ray](https://github.com/lhy0403/Qv2ray/releases)
 
 安卓客户端：[v2ray VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#v2vpn)
 
-iOS客户端：[Shadowrocket小火箭配置使用教程](https://v2free.org/doc/#/iOS/Shadowrocket) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
+iOS客户端：[Shadowrocket小火箭配置使用教程](https://v2free.org/doc/#/iOS/Shadowrocket) 、[iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
 
 路由器：[OpenWRT路由器翻墙教程](https://v2free.org/doc/#/Router/OpenWRT) 、 [梅林路由器翻墙教程](https://v2free.org/doc/#/Router/Merlin)
