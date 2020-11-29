@@ -1,4 +1,4 @@
-[V2free.org](https://v2free.org/auth/register?code=cd79)由海外人士运营，不存在关站风险，安全、可靠、稳定。注册即可获得免费V2ray/vmess订阅节点。
+[V2free.org](https://v2free.org/auth/register?code=cd79)由海外人士运营，不存在关站风险，安全、可靠、稳定。注册即可获得免费SS/V2ray/vmess订阅节点。
 
 ![](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg)
 
