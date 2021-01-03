@@ -1,12 +1,6 @@
 [![免费SS免费v2ray节点](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg)](https://v2rss.ga/auth/register?code=cd79)
 
-[v2rss.ga](https://v2rss.ga/auth/register?code=cd79)机场是海外人士运营的翻墙服务，注册即可获得免费SS/V2ray/vmess翻墙节点。该机场并推出25%引荐返利计划，引荐者可获得被引荐用户首单25%的返利，例：用户首单购买168元年付套餐，引荐人赚得42元。
-
-***
-
-**介绍**
-
-超低延迟、4k视频秒开、解锁流媒体。目前有38个v2ray节点，包括台湾、香港、韩国、日本、美国等。32个高速倍率节点，6个无限流量节点。根据使用情况，节点数量会不定期增加。
+[v2rss.ga](https://v2rss.ga/auth/register?code=cd79)是海外人士运营的高速翻墙服务，支持Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙：解锁大多数流媒体，1080P高清视频、4K高清视频秒开，超低延迟。普通无限流量节点+高速倍率流量优质节点二者相配合，可很好的平衡用户的预算和高端需求。时间就是金钱，花一点小钱，[提升翻墙体验](https://v2rss.ga/auth/register?code=cd79)非常划算，也可节省大把时间。注册也可获得免费SS/V2ray/vmess翻墙节点。
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/v2ray-001.PNG)
 
