@@ -11,7 +11,7 @@
 <li>下载点：<a href="https://d1.bdrive.cf/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://d2.bdrive.cf/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">点击下载</a></li>
-<li>下载点：<a href="https://d1.bdrive.tk/jinwen.apk" target="_blank">点击下载（已墙，需翻墙下载）</a></li>
+<li>下载点：<a href="https://d1.v2rss.gq/jinwen.apk" target="_blank">点击下载</a></li>
 </ul>
 </blockquote>
 
