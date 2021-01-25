@@ -67,9 +67,9 @@
 <li><a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">ChromeGo下载点</a></li>
 </ol>
 <ol>
+<li><a href="https://d2.w2rss.ml/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="https://d1.w2rss.ml:58443/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="https://d1.v2rss.gq/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
-<li><a href="https://d2.w2rss.ml/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="https://d1.bdrive.cf/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="https://d2.bdrive.cf/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 </ol>
