@@ -1,9 +1,11 @@
-﻿<div class="markdown-body">
-      <h2>FirefoxFQ，火狐firefox一键翻墙包</h2>
+﻿<h2>FirefoxFQ，火狐firefox一键翻墙包</h2>
 <p>集成11种翻墙通道，包括Goflyway、clash、v2ray、v2rayb、SSR、SS、SS-Kcptun、Naiveproxy、Brook、Trojan-go、Etgo。</p>
 
 <p><strong>注意</strong>：软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与共匪金盾工程还有千丝万缕的关系!其实win10自带的defender就有杀毒的功能，如果还需要安全软件，可以用<a href="https://tiandixing.org/viewtopic.php?f=25&t=193535" rel="nofollow">推荐的杀毒软件</a>，免费的，而且不会干扰翻墙。</p>
 <strong>选择指南：</strong>按照翻墙启动脚本的数字序号依次尝试。由于国内网络环境不同、地区不同，封锁强度会不同，所以使用效果会有差别，有的地区几乎所有的软件都能使用，有的只能用几款，因此具体哪款软件适合你的网络环境，需要你自己来尝试。
+
+<p>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），解压目标路径中不要包含中文或空格，否则可能会出现运行火狐后闪退的情况，比如解压到桌面就有可能出现这个情况。
+</p>
 
 <div>
 <a href="#firefoxfq-down">火狐一键翻墙包下载</a>、
@@ -49,26 +51,6 @@ win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新
 5、如果第4步挨个测试所有可用服务器都不行，那么点V2rayN左上角“订阅/更新订阅”，然后重复第2-4步。
 
 <b>------注意注意注意，V2rayB翻墙通道必读必读必读------</b>
-</li>
-</ul>
-<h3>重要通告：</h3>
-<ul class="task-list">
-<li>所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（<a href="https://sparanoid.com/lab/7z/">7z解压软件下载地址</a>），解压目标路径中不要包含中文或空格</li>
-<li>第一次启动Agent0，Agent1，Agent2，Agent4，及ipv6-Agent0、ipv6-Agent1时，请点右键，以管理员身份启动，否则可能出现https不是私密链接问题</li>
-<li><b>视频下载</b>：Agent0、ipv6-Agent1无法下载超过32M的文件。</li>
-</ul>
-
-<strong>更新云端配置方法：</strong>如果Agent0、Agent2、Agent3、ipv6-Agent0、ipv6-Agent1 不好用，可进入相应目录的ip_Update文件夹运行 ip更新 试试看。Agent1和Agent4自动扫描IP无须手工更新。<br>
-
-</li>
-
-<h3>公告和注意：</h3>
-
-<ul class="task-list">
-
-<li><strong>电脑上需要安装用于火狐的flash插件才可以播放网页视频。请及时更新flash插件，用于火狐的最新版flash插件官网下载地址：</strong> <a href="http://fpdownload.macromedia.com/pub/flashplayer/latest/help/install_flash_player.exe">http://fpdownload.macromedia.com/pub/flashplayer/latest/help/install_flash_player.exe</a></li>
-
-<li>将压缩包解压出来，解压路径中不要包含中文或空格，否则可能会出现运行火狐后闪退的情况，比如解压到桌面就有可能出现这个情况。
 </li>
 </ul>
 
