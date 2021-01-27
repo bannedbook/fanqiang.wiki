@@ -13,21 +13,11 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA"><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg" height="300" alt="V2free翻墙-不限流量、高速稳定、性价比超强"></a>
 
 <h3>更新日志：</h3>
-<li><strong>2020年8月19日更新公告 win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新ip后无法正常使用，可以把防火墙和杀毒软件关闭再试试看。</strong>
+<li><strong>2021年1月27日更新公告 win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新ip后无法正常使用，可以把防火墙和杀毒软件关闭再试试看。</strong>
 
-1、修复clash、v2rayb；
-2、新增Goflyway两个ip更新地址；
-3、新增SS-Kcptun工具；
-4、去掉失效的工具Daze；
-5、升级v2ray、SS、Naiveproxy、Brook、Trojan-go客户端版本至最新版；
-6、Naiveproxy最新客户端版本支持最新服务器配置信息，老版本已失效。
+第一次使用SSR时，需要安装 NET Framework 4.0 ，不然无法正常运行，微软官网下载。
 
-注意：
-第一次使用Trojan时，如果提示缺少找不到vcruntime140.dll或找不到msvcp140.dll，原因缺少运行库，点击此链接中的两个软件，一个是32位一个是64位，请全部安装即可。
-
-同理，第一次使用SSR时，需要安装 NET Framework 4.0 ，不然无法正常运行，微软官网下载。
-
-使用方法：下载后解压，按文件夹里面的《使用说明（必看）》操作。不好用的时候记得按照使用说明更新一下ip。
+使用方法：下载后解压，按文件夹里面的《使用说明（必看）》操作。第一次使用或发现不好用的时候记得按照使用说明更新一下ip。
 </li>
 <li><strong>2020年7月10日更新公告</strong>
 
