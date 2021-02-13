@@ -63,7 +63,7 @@
 <li><a href="https://d1.w2rss.ml:58443/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://d1.v2rss.gq/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://d1.bdrive.cf/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
-<li><a href="https://d2.bdrive.cf/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
+<li><a href="https://d2.w2rss.tk/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">ChromeGo下载点</a></li>
 </ol>
 <ol>
@@ -71,7 +71,7 @@
 <li><a href="https://d1.w2rss.ml:58443/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="https://d1.v2rss.gq/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 <li><a href="https://d1.bdrive.cf/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
-<li><a href="https://d2.bdrive.cf/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
+<li><a href="https://d2.w2rss.tk/ChromeGo_Skyzip.7z" target="_blank">ChromeGo-Skyzip版下载点</a></li>
 </ol>
 </blockquote>
 <h2>下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行<a  href="https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD">下载安装Chrome浏览器</a>，已安装Chrome浏览器，但仍然<a href="https://github.com/bannedbook/fanqiang/issues/432">提示找不到Chrome.exe的解决办法</a>。</h2>
