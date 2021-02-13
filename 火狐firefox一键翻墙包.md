@@ -60,7 +60,7 @@ win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新
 <ul class="task-list">
 <li><a href="https://d1.w2rss.ml:58443/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
 <li><a href="https://d1.v2rss.gq/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
-<li><a href="https://d2.w2rss.ml/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
+<li><a href="https://d1.v2rss.gq/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
 <li><a href="https://d1.w2rss.tk/FirefoxFQ.7z" target="_blank">FirefoxFQ下载</a></li>
 <li><a href="https://d2.w2rss.tk/FirefoxFQ.7z" target="_blank">FirefoxFQ下载</a></li>
 <li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">FirefoxFQ下载</a></li>

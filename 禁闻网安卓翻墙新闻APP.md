@@ -10,7 +10,7 @@
 <li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=jwproxy.browser.bnews">禁闻浏览器</a></li>
 <li><a href="https://d1.w2rss.ml:58443/jinwen.apk" target="_blank">jinwen.apk</a></li>
 <li><a href="https://d1.v2rss.gq/jinwen.apk" target="_blank">jinwen.apk</a></li>
-<li><a href="https://d2.w2rss.ml/jinwen.apk" target="_blank">jinwen.apk</a></li>
+<li><a href="https://d1.v2rss.gq/jinwen.apk" target="_blank">jinwen.apk</a></li>
 <li>下载点：<a href="https://d1.w2rss.tk/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://d2.w2rss.tk/jinwen.apk" target="_blank">点击下载</a></li>
 <li>下载点：<a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">点击下载</a></li>
