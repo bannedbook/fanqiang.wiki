@@ -8,10 +8,7 @@
 
 月付20元、年付A套餐168元、年付B套餐258元、年付C套餐338元，[套餐购买](https://v2rss.ga/auth/register?code=cd79)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/1.PNG)
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/2.PNG)
-
+![](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free-shop.jpg)
 
 ***
 
