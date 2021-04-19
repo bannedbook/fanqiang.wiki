@@ -21,7 +21,7 @@
 
 先在苹果机上点击并安装[TestFlight](https://apps.apple.com/us/app/testflight/id899247664)软件，TestFlight下载地址：https://apps.apple.com/us/app/testflight/id899247664
 
-然后[安装Fair VPN](https://testflight.apple.com/join/fWkpjVXZ)
+然后[安装Fair VPN](https://testflight.apple.com/join/Ao0G8UZD)
 
 Fair VPN安装步骤及使用方法：
 
