@@ -13,9 +13,9 @@
 
 <h3>更新日志</h3>
 <ul class="task-list">
-<li><strong>2021年4月20日更新公告 win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新ip后无法正常使用，可以把防火墙和杀毒软件关闭再试试看。</strong>
+<li><strong>2021年5月2日更新公告。 win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新ip后无法正常使用，可以把防火墙和杀毒软件关闭再试试看。</strong>
 
-更新ip，一些工具升级。
+更新ip，一些工具升级，添加v2free翻墙通道。
 
 注意：第一次使用SSR时，需要安装 NET Framework 4.0 ，不然无法正常运行，微软官网下载。
 
@@ -60,6 +60,7 @@
 <blockquote>如果下载速度慢，可以用 <a href="https://www.freedownloadmanager.org/zh/">FDM下载工具</a>来下载，这个FDM下载工具如果官方网站下载慢，也可以百度搜索下载安装。然后用这个FDM来下载这里的软件。如果chrome提示此文件存在危险，请选择保留危险文件，是误报。
 <ol class="task-list">
 <li><a href="https://d1.w2rss.tk/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
+<li><a href="https://download.ru/files/bmRhFmk2" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://d2.w2rss.tk/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">ChromeGo下载点</a></li>
 </ol>
