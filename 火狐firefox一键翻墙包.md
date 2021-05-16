@@ -15,7 +15,7 @@
 <a href="https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA"><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg" height="300" alt="V2free翻墙-不限流量、高速稳定、性价比超强"></a>
 
 <h3>更新日志：</h3>
-<li><strong>2021年4月20日更新公告 更新若干翻墙工具。
+<li><strong>2021年5月16日更新公告 更新若干翻墙工具。
 
 win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新ip后无法正常使用，可以把防火墙和杀毒软件关闭再试试看。</strong>
 
