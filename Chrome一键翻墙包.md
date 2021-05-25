@@ -60,7 +60,7 @@
 <blockquote>如果下载速度慢，可以用 <a href="https://www.freedownloadmanager.org/zh/">FDM下载工具</a>来下载，这个FDM下载工具如果官方网站下载慢，也可以百度搜索下载安装。然后用这个FDM来下载这里的软件。如果chrome提示此文件存在危险，请选择保留危险文件，是误报。
 <ol class="task-list">
 <li><a href="https://d1.w2rss.tk/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
-<li><a href="https://download.ru/files/Sqfq7mVr" target="_blank">ChromeGo下载点</a></li>
+<li><a href="https://download.ru/files/FXMfUpK3" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://d2.w2rss.tk/ChromeGo.7z" target="_blank">ChromeGo下载点</a></li>
 <li><a href="https://github.com/bannedbook/fanqiang/releases" target="_blank">ChromeGo下载点</a></li>
 </ol>
