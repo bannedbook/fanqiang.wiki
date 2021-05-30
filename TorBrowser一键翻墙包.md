@@ -1,6 +1,6 @@
 TOR Browser 自发布了全新的 4.0 版本后，已完全复活。该版本有一个重大的新特性是——内置了 meek 流量混淆插件。
 <br><br>
-[TorBrowser+V2ray配置使用教程](https://v2free.net/doc/#/Windows/tor-v2ray)
+[TorBrowser+V2ray配置使用教程](https://v2free.org/doc/#/Windows/tor-v2ray)
 
 依靠 meek 插件，可以把 TOR 流量伪装成访问云计算平台的流量。当你的数据流量到达云计算平台之后，会经过一系列中转（具体的技术原理，本文末尾有简介），最终转向你真正访问的网站。这么做的好处在于：<br><br>1. 由于传输流量经过伪装，GFW 比较难区分“伪装的TOR流量”和“真正访问云计算的普通流量”。<br>2. 由于 meek 依赖的这几个云计算平台都是大公司（亚马逊、微软）提供的，GFW 不太敢随便封杀。<br><br>
 
