@@ -29,8 +29,8 @@ win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新
 <a name="firefoxfq-down"></a>
 <blockquote>如果下载速度慢，可以用 <a href="https://www.freedownloadmanager.org/zh/">FDM下载工具</a>来下载，这个FDM下载工具如果官方网站下载慢，也可以百度搜索下载安装。然后用这个FDM来下载这里的软件：
 <ol class="task-list">
-<li><a href="https://d1.w2rss.tk/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
-<li><a href="https://d2.w2rss.tk/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
+<li><a href="https://d1.dns888.ml/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
+<li><a href="https://d2.dns888.ml/FirefoxFQ.7z" target="_blank">FirefoxFQ.7z</a></li>
 <li><a href="https://github.com/killgcd/FirefoxFQ" target="_blank">FirefoxFQ下载</a></li>
 <li><a href="https://github.com/bannedbook/fanqiang/wiki" target="_blank">更多翻墙软件</a></li>
 </ol>
