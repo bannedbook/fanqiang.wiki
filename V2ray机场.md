@@ -31,3 +31,17 @@
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/8.jpg)
 
 有任何问题都可以发工单进行咨询。
+
+**关于V2free机场隐私安全性的说明**
+
+对于使用我们机场的绝大多数的网友，似乎并不太关注这个问题，他们翻墙只是娱乐、工作查技术资料、外贸、追剧、玩游戏、看看新闻等等，对于这种情况而言，基本上不存在安全问题。
+
+但不管怎么样，我们都力争把隐私安全做到最好，优于绝大多数机场吧，下面把我们在隐私安全方面的加强措施介绍一下：
+1. 关闭后端节点的访问日志，后端v2ray节点不记录访问日志；
+2. 后端节点内套web，经过web server时滤除用户真实ip，后端节点程序根本看不到真实的用户ip；
+3. 对于中转节点，专线节点，在中转时滤除用户真实ip，落地节点只看到中转服务器ip，看不到用户真实ip；
+4. 前端面板web服务器关闭访问日志，不记录用户访问记录；
+5. 前端面板程序经过特殊优化，数据库不记录用户登录和访问日志，不记录用户ip。
+![](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/noip1.jpg)
+![](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/noip2.jpg)
+![](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/noip3.jpg)
