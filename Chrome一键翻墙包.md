@@ -31,9 +31,8 @@ ChromeGo，Chrome一键翻墙包
 > 
 > 1.  [ChromeGo下载点](https://d1.dns999.cf/ChromeGo.7z)
 > 2.  [ChromeGo下载点](https://d1.dns888.ml/ChromeGo.7z)
-> 3.  [ChromeGo下载点](https://download.ru/files/FXMfUpK3)
-> 4.  [ChromeGo下载点](https://d2.dns888.ml/ChromeGo.7z)
-> 5.  [ChromeGo下载点](https://github.com/bannedbook/fanqiang/releases)
+> 3.  [ChromeGo下载点](https://d2.dns888.ml/ChromeGo.7z)
+> 4.  [ChromeGo下载点](https://github.com/bannedbook/fanqiang/releases)
 
 下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行[下载安装Chrome浏览器](https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD)，已安装Chrome浏览器，但仍然[提示找不到Chrome.exe的解决办法](https://github.com/bannedbook/fanqiang/issues/432)。
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
