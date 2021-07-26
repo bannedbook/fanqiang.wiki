@@ -1,7 +1,10 @@
 ## v2ray免费账号（长期更新）
 
-<b>推荐：</b><br>
-<a href="https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA"><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg" height="300" alt="V2free翻墙-不限流量、高速稳定、性价比超强"></a>
+[![免费公益机场-不限流量](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/freenode.jpg)](https://2rss.cf/auth/register?code=cd79)
+
+点击注册链接：<a href="https://2rss.cf/auth/register?code=cd79" target="_blank">2rss.cf</a>，注册后在该网站用户中心获取订阅链接或拷贝全部节点 URL，根据其用户中心的快速使用帮助下的相应操作系统的帮助文档操作即可。
+注册后免费获得1024M初始流量，每日签到可获得300-500M免费流量。更有不限流量节点可用。
+注册登录后，用个人邀请链接 邀请新用户注册还可获得流量奖励，如果新用户成为付费用户，你还可以赚取高达20%终生佣金奖励。
 
 ***
 
@@ -28,9 +31,6 @@ VPS推荐：
 ### 推荐免费翻墙软件（内置免费高速V2ray服务器，长期更新）
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、Goflyway、SSR在内的N种翻墙软件及免费高速服务器；如果您使用安卓系统，推荐直接下载我们免费提供的[安卓翻墙APP](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（三个版本分别内置免费SSR/SS/V2RAY服务器）。
-
-### 免费v2ray账号/节点列表（长期更新）
-填写Email注册[V2free](https://v2free.org/auth/register?code=cd79) 免费帐号，在V2free节点列表中获取V2ray免费订阅，免费v2ray订阅长期更新，如果失效请发工单反馈。
 
 ### v2ray客户端下载及使用方法
 
