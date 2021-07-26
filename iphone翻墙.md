@@ -3,6 +3,7 @@
 **一、注册机场，获取免费翻墙节点**
 [![免费公益机场-不限流量](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/freenode.jpg)](https://2rss.cf/auth/register?code=cd79)
 点击注册链接：<a href="https://2rss.cf/auth/register?code=cd79">https://2rss.cf/</a>，注册后在该网站用户中心获取订阅链接，根据其用户中心的快速使用帮助下的iOS栏的文档操作即可。
+注册后免费获得1024M初始流量，每日签到可获得300-500M免费流量。更有不限流量节点可用。
 
 <ul class="task-list">
 相关阅读：
