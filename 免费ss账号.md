@@ -10,7 +10,11 @@
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、Goflyway、SSR在内的N种翻墙软件及免费高速服务器；
 
-## 免费SS/SSR免费账号（长期更新）
+## SS+v2ray插件免费账号（长期更新）
+
+`ss://YWVzLTI1Ni1nY206eVVpQVNJ@v111.v2dns.xyz:443/?plugin=v2ray%3btls%3bpath%3d%2fssv2113%3bhost%3dv111.v2dns.xyz#%e5%be%b7%e5%9b%bd-%e8%a7%a3%e9%94%81%e9%ab%98%e9%80%9f%e8%8a%82%e7%82%b9%3ahttps%3a%2f%2fgit.io%2fv2gogo`
+
+`ss://YWVzLTI1Ni1nY206eVVpQVNJ@v111.v2dns.xyz:443/?plugin=v2ray%3btls%3bpath%3d%2fssv2113%3bhost%3dv111.v2dns.xyz#%e5%be%b7%e5%9b%bd-%e8%a7%a3%e9%94%81%e9%ab%98%e9%80%9f%e8%8a%82%e7%82%b9%3ahttps%3a%2f%2fgit.io%2fv2gogo`
 
 ### 获取免费SS账号的方法，下载[安卓版SSVPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssvpn)，并在设置中开启第三方服务器，会下载到很多免费SS服务器，然后可以在APP里面做批量测试校验，然后就可以使用了，也可以从APP导出到其它平台使用。
 
