@@ -2,7 +2,7 @@
 
 <b>推荐：</b><br>
 <a href="https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA"><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg" height="300" alt="V2free翻墙-不限流量、高速稳定、性价比超强"></a>
-
+值此七夕情人节之际V2free翻墙服务推出专属9折优惠码:qixi ,有效期至2021-08-24 13:13:56。您在充值后购买套餐时输入此优惠码即可获得9折优惠。
 
 ***
 
