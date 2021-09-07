@@ -5,15 +5,11 @@
 
 ***
 
+### [注册机场，获取免费SS账号](https://w1.v2dns.xyz/auth/register?code=cd79)
+
 ### 推荐免费翻墙软件（内置免费高速SSR服务器，长期更新）
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、SSR在内的N种翻墙软件及免费高速服务器；
-
-## SS+v2ray插件免费账号（长期更新）
-
-`ss://YWVzLTI1Ni1nY206eVVpQVNJ@v111.v2dns.xyz:443/?plugin=v2ray%3btls%3bpath%3d%2fssv2113%3bhost%3dv111.v2dns.xyz#%e5%be%b7%e5%9b%bd-%e8%a7%a3%e9%94%81%e9%ab%98%e9%80%9f%e8%8a%82%e7%82%b9%3ahttps%3a%2f%2fgit.io%2fv2gogo`
-
-`ss://YWVzLTI1Ni1nY206eVVpQVNJ@v111.v2dns.xyz:443/?plugin=v2ray%3btls%3bpath%3d%2fssv2113%3bhost%3dv111.v2dns.xyz#%e5%be%b7%e5%9b%bd-%e8%a7%a3%e9%94%81%e9%ab%98%e9%80%9f%e8%8a%82%e7%82%b9%3ahttps%3a%2f%2fgit.io%2fv2gogo`
 
 [v2ray免费翻墙（长期更新）](https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
