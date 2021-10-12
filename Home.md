@@ -47,6 +47,50 @@
 * <a title="自建Shadowsocks服务器简明教程" href="https://github.com/bannedbook/fanqiang/blob/master/v2ss/%E8%87%AA%E5%BB%BAShadowsocks%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AE%80%E6%98%8E%E6%95%99%E7%A8%8B.md">自建Shadowsocks服务器简明教程</a>
 * <a href="https://subconverter.speedupvpn.com/">机场翻墙订阅转换器-V2ray,Clash,SSR,SS等订阅链接在线转换</a>
 
+## [Windows V2ray/SS/SSR 翻墙教程](windows)
+
+  * [Clash for Windows 翻墙教程](windows/ClashDotNetFramework.md)
+  * [V2rayN 教程](windows/V2RayN.md)
+  * [SSTap教程](windows/SSTap.md)
+  * [Windows翻墙之SSR教程](windows/ShadowsocksR.md)
+  * [TorBrowser+V2rayN配置使用教程](windows/tor-v2ray.md)
+
+## [iPhone/iPad/iOS V2ray/SS 翻墙APP教程](ios)
+
+  * [iphone翻墙](https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99)
+  * [注册苹果美区 Apple ID 帐号并购买APP指南](ios/AppleID.md)
+  * [Iphone/iPad通过电脑局域网共享翻墙](ios/fqByLan.md)
+  * [Potatso Lite 教程](ios/PotatsoLite.md)
+  * [Shadowrocket小火箭配置使用教程](ios/Shadowrocket.md)
+  * [Kitsunebi 教程](ios/Kitsunebi.md)
+  * [Quantumult X 配置使用简易教程](ios/QuantumultX.md)
+  * [iOS翻墙之Surge教程](ios/Surge.md)
+  * [iOS翻墙之Quantumult教程](ios/Quantumult_sub.md)
+  * [iOS翻墙之导入 Quantumult 完整配置教程](ios/Quantumult_conf.md)
+
+## [Android 安卓翻墙APP教程](android)
+
+  * [V2free安卓翻墙教程](android/v2free.md)
+  * [Clash for android 教程](android/clash.md)
+  * [BifrostV 教程](android/BifrostV.md)
+  * [Shadowsocks for android 教程](android/Shadowsocks.md)
+  * [SSR 安卓翻墙教程](android/ShadowsocksR.md)
+  * [Surfboard 教程](android/Surfboard.md)
+  * [V2RayNG 教程](android/V2RayNG.md)
+
+## [Mac翻墙软件教程](macos)
+
+  * [苹果电脑MAC翻墙](https://github.com/bannedbook/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99)
+  * [macOS翻墙之ClashX翻墙教程](macos/ClashX.md)
+  * [macOS翻墙之V2rayU教程](macos/V2RayU.md)
+  * [macOS翻墙之Surge教程](macos/Surge.md)
+  * [macOS翻墙之V2rayX教程](macos/V2rayX.md)
+  
+## [路由器翻墙教程](router)
+
+  * [梅林路由器翻墙教程](router/Merlin.md)
+  * [OpenWRT路由器翻墙教程](router/OpenWRT.md)  
+
 <h2>点赞分享</h2>
 <strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
 <strong>收藏：</strong>也推荐您可以将当前页面网址放入您的浏览器收藏夹、书签栏等<br>
