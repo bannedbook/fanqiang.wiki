@@ -1,5 +1,18 @@
 <h1>苹果iPhone、ios翻墙方法</h1>
 
+## [iPhone/iPad/iOS V2ray/SS 翻墙APP教程](https://github.com/bannedbook/fanqiang/tree/master/ios)
+
+  * [iphone翻墙](https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99)
+  * [注册苹果美区 Apple ID 帐号并购买APP指南](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)
+  * [Iphone/iPad通过电脑局域网共享翻墙](https://github.com/bannedbook/fanqiang/tree/master/ios/fqByLan.md)
+  * [Potatso Lite 教程](https://github.com/bannedbook/fanqiang/tree/master/ios/PotatsoLite.md)
+  * [Shadowrocket小火箭配置使用教程](https://github.com/bannedbook/fanqiang/tree/master/ios/Shadowrocket.md)
+  * [Kitsunebi 教程](https://github.com/bannedbook/fanqiang/tree/master/ios/Kitsunebi.md)
+  * [Quantumult X 配置使用简易教程](https://github.com/bannedbook/fanqiang/tree/master/ios/QuantumultX.md)
+  * [iOS翻墙之Surge教程](https://github.com/bannedbook/fanqiang/tree/master/ios/Surge.md)
+  * [iOS翻墙之Quantumult教程](https://github.com/bannedbook/fanqiang/tree/master/ios/Quantumult_sub.md)
+  * [iOS翻墙之导入 Quantumult 完整配置教程](https://github.com/bannedbook/fanqiang/tree/master/ios/Quantumult_conf.md)
+
 **一、注册机场，获取免费翻墙节点**
 
 [![免费公益机场-不限流量](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/freenode.jpg)](https://w1.v2dns.xyz/auth/register?code=cd79)
