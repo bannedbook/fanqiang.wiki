@@ -27,6 +27,6 @@
   * [macOS翻墙之Surge教程](https://github.com/bannedbook/fanqiang/tree/master/macos/Surge.md)
   * [macOS翻墙之V2rayX教程](https://github.com/bannedbook/fanqiang/tree/master/macos/V2rayX.md)
 
-<h2>
-本页短网址：https://git.io/macfq
-</h2>
+## 本页短网址
+
+https://git.io/macfq
