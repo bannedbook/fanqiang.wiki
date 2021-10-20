@@ -7,6 +7,11 @@
 
 ### [注册机场，获取免费SS账号](https://w1.v2dns.xyz/auth/register?code=cd79)
 
+[V2free机场](https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA)庆祝开业一周年，推出9折优惠码一枚：1year
+除3元试用套餐外的所有套餐都可以使用，有效期至:2021-10-30 21:24:42
+该优惠码每个用户限使用一次。
+
+
 ### 推荐免费翻墙软件（内置免费高速SSR服务器，长期更新）
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、SSR在内的N种翻墙软件及免费高速服务器；
