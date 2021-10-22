@@ -19,7 +19,7 @@ ChromeGo，Chrome一键翻墙包
     
 ### 重要通告：
 
-*   所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（[7z解压软件下载地址](https://sparanoid.com/lab/7z/)），**解压目标路径中不要包含中文或空格**
+*   所有软件的解压密码一律为：jww,压缩包文件的格式是7z，如果解压出错，用7z解压软件来解压（[7z解压软件下载地址](https://www.7-zip.org/download.html)），**解压目标路径中不要包含中文或空格**
 *   内存低于2G的电脑建议用[火狐版（这里）](https://github.com/bannedbook/fanqiang/wiki/%E7%81%AB%E7%8B%90firefox%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)。
 
 下载解压后请务必阅读其中的使用说明文档。本软件需要调用Chrome浏览器翻墙，如果还没安装chrome，需自行[下载安装Chrome浏览器](https://github.com/bannedbook/fanqiang/wiki/Chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B%E8%BD%BD)，已安装Chrome浏览器，但仍然[提示找不到Chrome.exe的解决办法](https://github.com/bannedbook/fanqiang/issues/432)。
