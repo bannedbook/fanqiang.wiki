@@ -10,9 +10,9 @@
 
 ***
 
-### 推荐免费翻墙软件（内置免费高速Goflyway服务器，长期更新）
+### 推荐免费翻墙软件（长期更新）
 
-如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、Goflyway、SSR在内的N种翻墙软件及免费高速服务器；如果您使用安卓系统，推荐直接下载我们免费提供的[安卓SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（兼容SSR/SS协议，内置免费高速SSR服务器）。
+如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、SSR在内的N种翻墙软件及免费高速服务器；如果您使用安卓系统，推荐直接下载我们免费提供的[安卓SpeedUp VPN](https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（兼容SSR/SS协议，内置免费高速SSR服务器）。
 
 ### 免费Goflyway节点列表（长期更新）
 
