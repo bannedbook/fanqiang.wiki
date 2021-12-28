@@ -2,7 +2,7 @@
 
 ### 翻墙后推荐网站：
 
-[Google](https://www.google.com)(搜索类） [动态网](http://dongtaiwang.com)(新闻及网址导航类） [YouTube](https://www.youtube.com)(视频类）  [新唐人电视台](https://www.ntdtv.com)(视频新闻娱乐类）   [大纪元](https://www.epochtimes.com)（新闻类）  [阿波罗新闻网](https://www.aboluowang.com)(新闻类） [禁书网](https://www.bannedbook.org)（新闻书籍类）   [神韵](https://zh-cn.shenyun.com)（文化艺术类） [三退保平安](https://www.tuidang.org)
+[Google](https://www.google.com)(搜索类） [动态网](http://dongtaiwang.com)(新闻及网址导航类） [YouTube](https://www.youtube.com)(视频类）  [新唐人电视台](https://www.ntdtv.com)(视频新闻娱乐类）   [大纪元](https://www.epochtimes.com)（新闻类）  [阿波罗新闻网](https://www.aboluowang.com)(新闻类） [禁书网](https://www.bannedbook.org)（新闻书籍类）   [神韵](https://zh-cn.shenyun.com)（文化艺术类） 
   
 
 <b>推荐：</b><br>
@@ -24,13 +24,13 @@
 
 ***
 
-**北京时间2021年12月6日22点26分更新账号。禁止使用BT下载电影、滥发垃圾邮件、DDOS攻击！BT下载电影会导致服务器被投诉版权而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
+**北京时间2021年12月25日22点17分更新账号。禁止使用BT下载电影、滥发垃圾邮件、DDOS攻击！BT下载电影会导致服务器被投诉版权而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
 
 备用网址：https://tr1.freeair888.club/Goflyway免费账号 
 
 ***
 
-IP：45.63.52.200
+IP：142.4.123.183
 
 端口：12345
 
