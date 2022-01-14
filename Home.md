@@ -90,6 +90,8 @@
 
   * [梅林路由器翻墙教程](https://github.com/bannedbook/fanqiang/tree/master/router/Merlin.md)
   * [OpenWRT路由器翻墙教程](https://github.com/bannedbook/fanqiang/tree/master/router/OpenWRT.md)
+  
+## [Linux翻墙教程](https://github.com/bannedbook/fanqiang/tree/master/linux)
 
 <h2>点赞分享</h2>
 <strong>点赞：</strong>如果你喜欢本项目，如果您是github用户，请给我们“点个赞”，请点GitHub右上角的star。同时您还可以通过GitHub的Fork功能（点右上角Fork）备份和二次开发本项目。<br><br>
