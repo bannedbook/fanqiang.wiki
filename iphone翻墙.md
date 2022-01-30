@@ -13,8 +13,8 @@ V2free机场注册后免费获得1024M初始流量，每日[签到](https://raw.
 注册登录后，用个人邀请链接 邀请新用户注册还可获得流量奖励。
 
 **第二步、利用TestFlight安装免费Fair Plus VPN 并导入翻墙节点**
-<strike>
-**Fair VPN当前版本1.0.7，支持ssr、ss、trojan、v2ray，支持苹果手机iPhone和iPAD。**
+
+~~**Fair VPN当前版本1.0.7，支持ssr、ss、trojan、v2ray，支持苹果手机iPhone和iPAD。**
 
 安装方法1（推荐）：
 
@@ -51,8 +51,8 @@ Fair VPN安装步骤及使用方法：
 
 Fair Plus VPN安装方法2：
 
-用中国以外地区苹果帐号登录应用商店，然后安装[Fair VPN](https://apps.apple.com/us/app/id1533873488)，地址：https://apps.apple.com/us/app/id1533873488
-</strike>
+用中国以外地区苹果帐号登录应用商店，然后安装[Fair VPN](https://apps.apple.com/us/app/id1533873488)，地址：https://apps.apple.com/us/app/id1533873488~~
+
 
 **三、其它iOS翻墙教程**
 
