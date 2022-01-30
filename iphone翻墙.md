@@ -14,7 +14,9 @@ V2free机场注册后免费获得1024M初始流量，每日[签到](https://raw.
 
 **第二步、[注册苹果美区 Apple ID 帐号并购买APP指南](https://github.com/bannedbook/fanqiang/blob/master/ios/AppleID.md)**
 
-推荐购买小火箭APP，安装小火箭APP后添加机场订阅链接，导入节点。[Shadowrocket小火箭配置使用教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Shadowrocket.md)
+2022年起，为抵御防火墙主动探测，V2ray官方强制启用vmess aead加密。iOS平台目前仅小火箭、QuantumultX（需升级到最新版）、Surge（需升级到最新版）才能支持vmess aead加密。 ios平台其它app暂不支持vmess aead加密。
+
+这里推荐购买小火箭APP，安装小火箭APP后添加机场订阅链接，导入节点。[Shadowrocket小火箭配置使用教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Shadowrocket.md)
 
 
 **三、其它iOS翻墙教程**
@@ -34,7 +36,7 @@ V2free机场注册后免费获得1024M初始流量，每日[签到](https://raw.
   * [免费SS/SSR账号](https://github.com/bannedbook/fanqiang/wiki/%E5%85%8D%E8%B4%B9ss%E8%B4%A6%E5%8F%B7)
   * [免费v2ray账号](https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
-如果有美区AppleID的话，可以直接上AppStore下载Shadowrocket、Potatso Lite、Potatso、wingy、Kitsunebi等。美区AppleID可以淘宝购买，也可以自己注册，[iOS注册美区Apple ID教程](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)，需要花钱的话，需要购买美区礼品卡，可以到www.offgamers.com 购买支持微信、银联卡，或淘宝购买。shadowrocket正版美区商店2.99美元，offgamers.com美区礼品卡最低3美元，这点比淘宝好，淘宝礼品卡最低5美元 。
+如果有美区AppleID的话，可以直接上AppStore下载Shadowrocket、Potatso Lite(不支持v2ray，仅能使用ss)、QuantumultX、Surge 等。美区AppleID可以淘宝购买，也可以自己注册，[iOS注册美区Apple ID教程](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)，需要花钱的话，需要购买美区礼品卡，可以到www.offgamers.com 购买支持微信、银联卡，或淘宝购买。shadowrocket正版美区商店2.99美元，offgamers.com美区礼品卡最低3美元，这点比淘宝好，淘宝礼品卡最低5美元 。
 
 <h2>
 本页短网址：
