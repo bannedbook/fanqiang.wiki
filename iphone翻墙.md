@@ -18,6 +18,9 @@ V2free机场注册后免费获得1024M初始流量，每日[签到](https://raw.
 
 这里推荐购买小火箭APP，安装小火箭APP后添加机场订阅链接，导入节点。[Shadowrocket小火箭配置使用教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Shadowrocket.md)
 
+Fair+ 目前不支持vmess aead加密，使用了我们推荐的V2free机场的朋友，将无法使用机场的vmess节点，但仍然可以使用机场的SS节点。
+
+导入SS节点的方法是，从机场用户中心 拷贝全部SS节点URL ，导入到windows上的V2rayN软件中，然后再从V2rayN里 批量导出分享URL至剪贴板（多选），然后逐个逐个的导入到Fair+ 里面。
 
 **三、其它iOS翻墙教程**
 
@@ -36,7 +39,7 @@ V2free机场注册后免费获得1024M初始流量，每日[签到](https://raw.
   * [免费SS/SSR账号](https://github.com/bannedbook/fanqiang/wiki/%E5%85%8D%E8%B4%B9ss%E8%B4%A6%E5%8F%B7)
   * [免费v2ray账号](https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
-如果有美区AppleID的话，可以直接上AppStore下载Shadowrocket、Potatso Lite(不支持v2ray，仅能使用ss)、QuantumultX、Surge 等。美区AppleID可以淘宝购买，也可以自己注册，[iOS注册美区Apple ID教程](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)，需要花钱的话，需要购买美区礼品卡，可以到www.offgamers.com 购买支持微信、银联卡，或淘宝购买。shadowrocket正版美区商店2.99美元，offgamers.com美区礼品卡最低3美元，这点比淘宝好，淘宝礼品卡最低5美元 。
+如果有美区AppleID的话，可以直接上AppStore下载Shadowrocket（小火箭）、Potatso Lite(不支持v2ray，仅能使用ss)、QuantumultX、Surge 等。美区AppleID可以淘宝购买，也可以自己注册，[iOS注册美区Apple ID教程](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)，需要花钱的话，需要购买美区礼品卡，可以到www.offgamers.com 购买支持微信、银联卡，或淘宝购买。shadowrocket正版美区商店2.99美元，offgamers.com美区礼品卡最低3美元，这点比淘宝好，淘宝礼品卡最低5美元 。
 
 <h2>
 本页短网址：
