@@ -8,10 +8,6 @@ https://w1.ddnsgo.xyz/auth/register?code=cd79
 教育网的网友如果打不开上面的链接，请使用这个链接：
 https://cdn.v2free.net/auth/register?code=cd79
 
-**部分付费节点截图**
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/v2ray-001.PNG)
-
 **价格**
 
 月付20元、年付A套餐168元、年付B套餐258元、年付C套餐338元，[套餐购买](https://w1.ddnsgo.xyz/auth/register?code=cd79)
