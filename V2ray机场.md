@@ -22,7 +22,7 @@ https://cdn.ddnsgo.xyz/auth/register?code=cd79
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/3.jpg)
 
-**购买相应的套餐后，在 用户中心 的 快速使用 处，点对应操作系统名称， 看相应教程和软件APP下载链接。 **
+** 购买相应的套餐后，在 用户中心 的 快速使用 处，点对应操作系统名称， 看相应教程和软件APP下载链接。**
 
 ![](https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/qstart.jpg)
 
