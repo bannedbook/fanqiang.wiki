@@ -28,12 +28,7 @@
 </div>
 
 ### 安卓翻墙APP下载
-* <a href="https://github.com/bannedbook/fanqiang/wiki/%E7%A6%81%E9%97%BB%E7%BD%91%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E6%96%B0%E9%97%BBAPP">安卓翻墙新闻APP(FQNews APP)</a>
-* <a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99-%E7%A6%81%E9%97%BB%E6%B5%8F%E8%A7%88%E5%99%A8">禁闻浏览器</a>
-* <a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssvpn">SS VPN</a>
-* <a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#ssrvpn">SpeedUp VPN</a>
 * <a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#v2vpn">V2ray VPN</a>
-* <a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#dtwapp">动网新闻APP</a>
 
 <a name="allsoft"></a><h2>自建翻墙服务器教程</h2>
 

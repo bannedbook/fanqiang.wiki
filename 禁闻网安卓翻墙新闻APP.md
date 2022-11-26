@@ -6,12 +6,10 @@
 
 由于大陆网络封锁情况复杂，不保证任何网络环境都可用，请大家尽量帮我们反馈使用情况，谢谢！<br>
 
-**禁闻网安卓翻墙新闻APP下载**
+**禁闻网安卓翻墙新闻APP下载(由于封锁的原因，此APP暂时失效了)**
 <blockquote>
 <ul >
-<li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=jww.feed.fqnews">翻墙新闻（FQNews）</a></li>
-<li>Google Play下载：<a href="https://play.google.com/store/apps/details?id=jwproxy.browser.bnews">禁闻浏览器</a></li>
-<li><a href="https://github.com/bannedbook/fanqiang/wiki/%E5%AE%89%E5%8D%93%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6#FQNews" target="_blank">更多下载</a></li>
+<li><a href="https://github.com/bannedbook/v2ray.vpn" target="_blank">推荐安卓翻墙VPN:v2ray vpn</a></li>
 </ul>
 </blockquote>
 
