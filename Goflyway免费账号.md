@@ -33,6 +33,8 @@
 
 备用网址：https://tr1.freeair888.club/Goflyway免费账号/ （记得前面加https） 
 
+备用网址：https://a1.trump2023.org/Alvin9999/new-pac/wiki/Goflyway免费账号
+
 ***
 
 IP：185.216.72.159
