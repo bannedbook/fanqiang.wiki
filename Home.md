@@ -23,7 +23,9 @@
 <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/TorBrowser%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">TorBrowser一键翻墙包</a></strong> 
     </li>
-
+<li>
+      <strong><a href="https://github.com/bannedbook/fanqiang/blob/master/signup-chatgpt.md#%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E6%B3%A8%E5%86%8Cchatgpt%E6%95%99%E7%A8%8B">中国大陆注册ChatGPT教程</a></strong> 
+    </li>
   </ul>
 </div>
 
