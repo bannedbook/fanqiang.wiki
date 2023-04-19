@@ -2,7 +2,7 @@
 
 New users will receive 1G free traffic for registration,  If they need more traffic, they can purchase a package. Invite new users to get 1G traffic reward , and 20% lifetime commission reward of the amount paid by the invited user.
 
-[V2free机场](https://w1.v2free.top/auth/register?code=cd79)是海外人士运营的高速翻墙服务，支持Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙：支持访问openAI ChatGPT，解锁大多数流媒体，1080P高清视频、4K高清视频秒开，超低延迟。普通无限流量节点+高速倍率流量优质节点二者相配合，可很好的平衡用户的预算和高端需求。时间就是金钱，花一点小钱，[提升翻墙体验](https://w1.v2free.top/auth/register?code=cd79)非常划算，也可节省大把时间。注册也可获得免费V2ray/vmess翻墙节点。
+[V2free机场](https://w1.v2free.top/auth/register?code=cd79)是海外人士运营的高速翻墙服务，支持Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙：支持访问 **openAI ChatGPT**，解锁大多数流媒体，1080P高清视频、4K高清视频秒开，超低延迟。普通无限流量节点+高速倍率流量优质节点二者相配合，可很好的平衡用户的预算和高端需求。时间就是金钱，花一点小钱，[提升翻墙体验](https://w1.v2free.top/auth/register?code=cd79)非常划算，也可节省大把时间。注册也可获得免费V2ray/vmess翻墙节点。
 
 请大家使用我们的引荐链接：
 https://w1.v2free.top/auth/register?code=cd79
