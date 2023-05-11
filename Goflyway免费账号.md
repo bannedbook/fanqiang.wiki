@@ -33,7 +33,6 @@
 
 备用网址：https://a1.freegithub.site/Alvin9999/new-pac/wiki/Goflyway免费账号
 
-备用网址：https://tr4.freeair888.club/Goflyway免费账号/ （记得前面加https） 
 
 ***
 
