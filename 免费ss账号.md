@@ -1,4 +1,4 @@
-## SS/SSR免费账号（长期更新）
+## SS免费账号（长期更新）
 
 <b>推荐：</b><br>
 <a href="https://github.com/bannedbook/fanqiang/wiki/V2ray%E6%9C%BA%E5%9C%BA"><img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/v2ss/images/v2free.jpg" height="300" alt="V2free翻墙-不限流量、高速稳定、性价比超强"></a>
@@ -11,7 +11,7 @@
 https://cdn.v2free.top/auth/register?code=cd79  
 
 
-### 推荐免费翻墙软件（内置免费高速SSR服务器，长期更新）
+### 推荐免费翻墙软件
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、SSR在内的N种翻墙软件及免费高速服务器；
 
