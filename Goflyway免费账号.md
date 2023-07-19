@@ -33,7 +33,7 @@
 
 备用网址：[https://a1.freeku7.xyz/Goflyway免费账号](https://a1.freeku7.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 备用网址：[https://a1.freeku4.xyz/Goflyway免费账号](https://a1.freeku4.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
-备用网址：[https://t1.freego1.xyz/Goflyway免费账号](https://t1.freego1.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 备用网址：[https://t1.freeku9.xyz/Goflyway免费账号](https://t1.freeku9.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+备用网址：[https://t1.freego1.xyz/Goflyway免费账号](https://t1.freego1.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
 
 ***
 
