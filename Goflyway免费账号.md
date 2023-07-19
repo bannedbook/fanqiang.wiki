@@ -31,9 +31,9 @@
 
 **北京时间2023年6月22日17点30分更新。节点单用户限速250kb/s。如果想拥有自己的账号，可以考虑根据教程自己搭建节点或者购买推荐的付费节点。禁止使用BT下载电影、滥发垃圾邮件、DDOS攻击！BT下载电影会导致服务器被投诉版权而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
 
-备用网址：[https://a1.freeku7.xyz/Goflyway免费账号](https://a1.freeku7.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 备用网址：[https://a1.freeku4.xyz/Goflyway免费账号](https://a1.freeku4.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+备用网址：https://a1.freeku7.xyz/Goflyway免费账号   备用网址：https://a1.freeku4.xyz/Goflyway免费账号    
 
-备用网址：[https://t1.freego1.xyz/Goflyway免费账号](https://t1.freego1.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 备用网址：[https://t1.freego2.xyz/Goflyway免费账号](https://t1.freego2.xyz/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
+备用网址：https://t1.freego1.xyz/Goflyway免费账号   备用网址：https://t1.freego2.xyz/Goflyway免费账号 
 
 
 ***
