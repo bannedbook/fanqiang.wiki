@@ -12,8 +12,6 @@
 <li>
 <p>虽然是CN网站，但是挂了"google"这个敏感词，所以会经常抽风。那么下面就多提供2个下载地址。</p>
 <ul>
-<li>chrome离线包：<a href="https://api.shuax.com/tools/getchrome" rel="nofollow">https://api.shuax.com/tools/getchrome</a>
-</li>
 <li>新浪软件中心：<a href="http://tech.sina.com.cn/down/" rel="nofollow">http://tech.sina.com.cn/down/</a> 
 </li>
 </ul>
