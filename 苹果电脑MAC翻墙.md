@@ -1,5 +1,7 @@
 <h1>苹果电脑MAC翻墙方法</h1>
 
+## [Chrome一键翻墙包 Mac版](https://github.com/bannedbook/fanqiang/tree/master/ChromeGoMac#chromegomacchrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85-mac%E7%89%88)
+
 ## 第一步：获取免费v2ray/SS翻墙节点
 
 [![免费公益机场-不限流量](https://v2free.org/images/fbyt2.jpg)](https://w1.v2ai.top/auth/register?code=cd79)
