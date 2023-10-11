@@ -110,5 +110,7 @@ https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
 
 <h2>
-本页面短网址：https://git.io/jww  或  https://bit.ly/jinnews 、https://x.co/fqiang
+本页面短网址：
+`https://git.io/jww`
+`https://bit.ly/jinnews`
 </h2>
