@@ -29,17 +29,14 @@ Fair+ 目前不支持vmess aead加密，使用了我们推荐的V2free机场的�
   * [iphone翻墙](https://github.com/bannedbook/fanqiang/wiki/iphone%E7%BF%BB%E5%A2%99)
   * [注册苹果美区 Apple ID 帐号并购买APP指南](https://github.com/bannedbook/fanqiang/blob/master/ios/AppleID.md)
   * [Iphone/iPad通过电脑局域网共享翻墙](https://github.com/bannedbook/fanqiang/blob/master/ios/fqByLan.md)
-  * [Potatso Lite 教程](https://github.com/bannedbook/fanqiang/blob/master/ios/PotatsoLite.md)
+  * [Potatso教程](https://github.com/bannedbook/fanqiang/blob/master/ios/PotatsoLite.md)
   * [Shadowrocket小火箭配置使用教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Shadowrocket.md)
-  * [Kitsunebi 教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Kitsunebi.md)
   * [Quantumult X 配置使用简易教程](https://github.com/bannedbook/fanqiang/blob/master/ios/QuantumultX.md)
   * [iOS翻墙之Surge教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Surge.md)
-  * [iOS翻墙之Quantumult教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Quantumult_sub.md)
-  * [iOS翻墙之导入 Quantumult 完整配置教程](https://github.com/bannedbook/fanqiang/blob/master/ios/Quantumult_conf.md)
   * [免费SS/SSR账号](https://github.com/bannedbook/fanqiang/wiki/%E5%85%8D%E8%B4%B9ss%E8%B4%A6%E5%8F%B7)
   * [免费v2ray账号](https://github.com/bannedbook/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
-如果有美区AppleID的话，可以直接上AppStore下载Shadowrocket（小火箭）、Potatso Lite(不支持v2ray，仅能使用ss)、QuantumultX、Surge 等。美区AppleID可以淘宝购买，也可以自己注册，[iOS注册美区Apple ID教程](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)，需要花钱的话，需要购买美区礼品卡，可以到www.offgamers.com 购买支持微信、银联卡，或淘宝购买。shadowrocket正版美区商店2.99美元，offgamers.com美区礼品卡最低3美元，这点比淘宝好，淘宝礼品卡最低5美元 。
+如果有美区AppleID的话，可以直接上AppStore下载Shadowrocket（小火箭）、Potatso(不支持v2ray，仅能使用ss)、QuantumultX、Surge 等。美区AppleID可以淘宝购买，也可以自己注册，[iOS注册美区Apple ID教程](https://github.com/bannedbook/fanqiang/tree/master/ios/AppleID.md)，需要花钱的话，需要购买美区礼品卡，可以到www.offgamers.com 购买支持微信、银联卡，或淘宝购买。shadowrocket正版美区商店2.99美元，offgamers.com美区礼品卡最低3美元，这点比淘宝好，淘宝礼品卡最低5美元 。
 
 <h2>
 本页短网址：
