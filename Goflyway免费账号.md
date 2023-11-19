@@ -31,12 +31,6 @@
 
 ***
 
-**电影推荐**：
-
-《再次成为神》 [预告片](https://www.ganjingworld.com/zh-CN/video/1g7272dsvi27AsvCHhqqW5hRB1lo1c) [正片](https://www.ganjingworld.com/zh-CN/live/1ga584cost16DTwPG6POfyKEz1ed1c)
-
-***
-
 **北京时间2023年10月29日18点30分更新。节点单用户限速500kb/s。如果想拥有自己的账号，可以考虑根据教程自己搭建节点或者购买推荐的付费节点。禁止使用BT下载电影、滥发垃圾邮件、DDOS攻击！BT下载电影会导致服务器被投诉版权而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
 
 ***
