@@ -112,7 +112,7 @@
 
 <b>本页二维码、短网址：</b> <br>
 <img src="https://raw.githubusercontent.com/bannedbook/fanqiang/master/deprecated/jw/qr.jpg" /><br>
-https://git.io/jww 或 https://bit.ly/jinnews  或  https://x.co/bnews<br>
+https://git.io/jww 或 https://bit.ly/jinnews<br>
 http后一定要跟s，如果微信里直接打不开，请先点击微信右上角三个点，选择在浏览器中打开
 
 <h2>本页面短网址</h2>
