@@ -23,10 +23,7 @@
       <strong><a href="https://github.com/bannedbook/fanqiang/tree/master/FirefoxFqLinux">Firefox一键翻墙包Linux版</a></strong> 
     </li> 
  <li>
-      <strong><a href="https://git.io/fgp" target="_blank">最新自由门PC版</a></strong> 
-    </li> 
- <li>
-      <strong><a href="https://git.io/vEJlj" target="_blank">最新无界PC版</a></strong> 
+      <strong><a href="https://github.com/wujieliulan/forum" target="_blank">最新无界PC版</a></strong> 
     </li>
 <li>
       <strong><a href="https://github.com/bannedbook/fanqiang/wiki/TorBrowser%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85">TorBrowser一键翻墙包</a></strong> 
