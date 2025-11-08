@@ -5,10 +5,10 @@
 
 ***
 
-### [注册机场，获取免费V2ray翻墙节点，有10来个免费翻墙节点](https://w1.v2ai.top/auth/register?code=cd79)
+### [注册机场，获取免费V2ray翻墙节点，有10来个免费翻墙节点](https://w1.maxo.top/auth/register?code=cd79)
 
 教育网的网友如果打不开上面的链接，请使用这个链接：
-https://cdn.v2ai.top/auth/register?code=cd79  
+https://cdn.maxo.top/auth/register?code=cd79  
 
 如果您使用Windows电脑翻墙，推荐直接下载我们免费提供的[ChromeGo翻墙软件](https://github.com/bannedbook/fanqiang/wiki/Chrome%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%8C%85)，内置包括V2ray、SSR在内的N种翻墙软件及免费高速服务器；
 
